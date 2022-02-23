@@ -10,8 +10,8 @@ The Open AD Kit working group is responsible for the specification and developme
 # Working group goals
 
 The goals of the Open AD Kit working group are:
-* [Vision and Mission](/autowarefoundation/autoware-foundation/-/wikis/open%20ad%20kit/Vision-and-Mission-statement)
-* [Scope](/autowarefoundation/autoware-foundation/-/wikis/open%20ad%20kit/Scope)
+* [Vision and Mission](open-ad-kit/vision-and-mission)
+* [Scope](open-ad-kit/Scope)
 
 <details><summary>Click to expand</summary>
 ![The_purpose_of_Open_AD_Kit_and_Reference_Design__2_.svg](uploads/876f9499e24972387749b74f0a3a5089/The_purpose_of_Open_AD_Kit_and_Reference_Design__2_.svg)
