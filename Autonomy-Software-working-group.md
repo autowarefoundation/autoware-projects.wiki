@@ -41,9 +41,12 @@ The Autonomy Software working group drives development of Autoware.Auto to achie
 
 
 # Meeting minutes
+See the discussions with the [Meeting:as_wg](https://github.com/autowarefoundation/autoware/discussions/categories/workgroup-meetings?discussions_q=category%3A%22Workgroup+Meetings%22+label%3A%22Meeting%3A+as_wg%22) label 
 
-For the latest meeting minutes, please look at the [issues with the `aswg_meeting` label](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues?scope=all&state=all&label_name[]=aswg_meeting).
+<details>
+<summary>Archived Meeting minutes from Gitlab</summary>
 
+- For further minutes see the [issues with the `aswg_meeting` label](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues?scope=all&state=all&label_name[]=aswg_meeting).
 - [2020/01/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20200114)
 - [2020/01/07](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20200107)
 - [2019/12/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20191217)
@@ -56,6 +59,7 @@ For the latest meeting minutes, please look at the [issues with the `aswg_meetin
 - [2019/08/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/autoware-wg-minutes-20190822)
 - [2019/08/07](https://discourse.ros.org/t/autoware-working-group-meeting-20190807/10169/4)
 - [2019/07/16](https://discourse.ros.org/t/autoware-working-group-call-for-participation/9786/2)
+</details>
 
 
 # How to participate in the working group
