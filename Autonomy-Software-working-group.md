@@ -44,16 +44,16 @@ The Autonomy Software working group drives development of Autoware.Auto to achie
 
 For the latest meeting minutes, please look at the [issues with the `aswg_meeting` label](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues?scope=all&state=all&label_name[]=aswg_meeting).
 
-- [2020/01/14](ASWG-minutes-20200114)
-- [2020/01/07](ASWG-minutes-20200107)
-- [2019/12/17](ASWG-minutes-20191217)
-- [2019/12/03](ASWG-minutes-20191203)
-- [2019/11/27](ASWG-minutes-20191127)
-- [2019/11/06](Autoware-working-group-minutes-20191106)
-- [2019/11/01 (ROSCon meeting)](Autoware-working-group-minutes-20191101)
-- [2019/09/18](autoware-wg-minutes-20190918)
-- [2019/09/04](autoware-wg-minutes-20190904)
-- [2019/08/22](autoware-wg-minutes-20190822)
+- [2020/01/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20200114)
+- [2020/01/07](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20200107)
+- [2019/12/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20191217)
+- [2019/12/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20191203)
+- [2019/11/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/ASWG-minutes-20191127)
+- [2019/11/06](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Autoware-working-group-minutes-20191106)
+- [2019/11/01 (ROSCon meeting)](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Autoware-working-group-minutes-20191101)
+- [2019/09/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/autoware-wg-minutes-20190918)
+- [2019/09/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/autoware-wg-minutes-20190904)
+- [2019/08/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/autoware-wg-minutes-20190822)
 - [2019/08/07](https://discourse.ros.org/t/autoware-working-group-meeting-20190807/10169/4)
 - [2019/07/16](https://discourse.ros.org/t/autoware-working-group-call-for-participation/9786/2)
 
