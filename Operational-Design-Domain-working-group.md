@@ -9,17 +9,16 @@
 
 # Working group goals
 
-- The goals of the Operational Design Domain Working Group are:
-
-    - Design process for defining Operational Design Domain and its scenarios
-    - Investigate literature on ODD definition and ODD based development
-    - Create and agree upon the ODD definition template
-    - Fill in the ODD template with appropriate parameters  
-    - Design process for defining supporting scenarios for the ODD 
-    - Investigate literature on ODD based development and Continuous Integration
-    - Understand existing scenario examples and build a more comprehensive deck
-    - Reach consensus on machine readable format of the scenarios
-    - Write all the necessary scenarios in the machine readable format
+The goals of the Operational Design Domain Working Group are:
+- Design process for defining Operational Design Domain and its scenarios
+- Investigate literature on ODD definition and ODD based development
+- Create and agree upon the ODD definition template
+- Fill in the ODD template with appropriate parameters  
+- Design process for defining supporting scenarios for the ODD 
+- Investigate literature on ODD based development and Continuous Integration
+- Understand existing scenario examples and build a more comprehensive deck
+- Reach consensus on machine readable format of the scenarios
+- Write all the necessary scenarios in the machine readable format
 
 # Achievements since July, 2020
 
@@ -53,8 +52,7 @@
 
 # Meeting minutes
 
-- (The dates are in Japanese Standard Time.)
-
+(The dates are in Japanese Standard Time.)
 - [2022/02/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/216)
 - [2022/02/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/211)
 - [2022/02/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/208)
