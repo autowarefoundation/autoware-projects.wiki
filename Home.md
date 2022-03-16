@@ -66,6 +66,8 @@ In general, working groups will work via the ROS Discourse and via GitLab issues
 Most technical discussions are expected to happen in these locations (with a bias towards GitLab for more in-depth technical discussions and any decision making).
 Working groups can and do hold regular teleconferences as a way to speed up discussions and keep all interested parties up to date on recent activities.
 
+The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qEAmTBfrtKWPv4eo1yfzZbY3g7CJdfERs/edit?usp=sharing) document outlines a set of recommended best practices for running working groups. An overview of Autoware Core/Universe with useful links is available [here](https://docs.google.com/presentation/d/1ePcb9JCF0XMPBwqLzPZYUpfuEyvlsuwc-JdyOiptJdw/edit?usp=sharing).
+
 ## Working group list
 
 The currently active working groups are:
