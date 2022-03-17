@@ -16,11 +16,9 @@ The goals of the Open AD Kit working group are:
 * [Vision and Mission](open-ad-kit/vision-and-mission)
 * [Scope](open-ad-kit/Scope)
 
-<details><summary>Click to expand</summary>
+![The_purpose_of_Open_AD_Kit_and_Reference_Design__2_](https://user-images.githubusercontent.com/63835446/158716806-ce83f7e1-2692-4e97-8cb1-4bb130070158.svg)
 ![The_purpose_of_Open_AD_Kit_and_Reference_Design__1_](https://user-images.githubusercontent.com/63835446/158716485-9d6d0593-3549-4d02-a495-317abaf2cfae.svg)
 ![The_purpose_of_Open_AD_Kit_and_Reference_Design](https://user-images.githubusercontent.com/63835446/158716510-e867e22a-3df5-4476-bf1c-ae81c273d45f.svg)
-![The_purpose_of_Open_AD_Kit_and_Reference_Design](https://user-images.githubusercontent.com/63835446/158716584-cf985b97-b3fa-4e41-95a6-ac9554769f7c.svg)
-</details>
 
 
 ## Current activities
@@ -31,7 +29,7 @@ The goals of the Open AD Kit working group are:
 From March 10th 2022 onwards, meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_wg](https://github.com/autowarefoundation/autoware/discussions/categories/workgroup-meetings?discussions_q=category%3A%22Workgroup+Meetings%22+label%3A%22Meeting%3A+openadkit_wg%22) label.
 
 <details>
-<summary>Archived Meeting minutes from Gitlab</summary>
+<summary>Archived Meeting minutes from GitLab</summary>
 
 - [2022/02/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20220224)
 - [2022/02/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20220210)
