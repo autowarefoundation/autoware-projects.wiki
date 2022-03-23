@@ -3,6 +3,7 @@ The Open AD Kit working group is responsible for the specification and developme
 ## Working group leaders
 
 - David Walmroth (Ann Arbor Autonomous Vehicle Group)
+- Lalith Vipulananthan (Tier IV)
 
 <details>
 <summary>Former leaders</summary>
@@ -23,6 +24,7 @@ The goals of the Open AD Kit working group are:
 
 ## Current activities
 
+- Reimagining the mission, vision of goals of the group that will merge the Open AD Kit WG with the Hardware WG
 - Planning Open AD Kit 2.0
 
 ## Meeting minutes
