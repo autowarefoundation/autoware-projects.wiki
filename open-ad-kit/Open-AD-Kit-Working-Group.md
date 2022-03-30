@@ -2,6 +2,7 @@ The Open AD Kit working group is responsible for the specification and developme
 
 ## Working group leaders
 
+- Armağan Arslan (LeoDrive.ai)
 - David Walmroth (Ann Arbor Autonomous Vehicle Group)
 - Lalith Vipulananthan (Tier IV)
 
@@ -52,6 +53,11 @@ From March 10th 2022 onwards, meeting minutes can be found in GitHub discussions
 
 ## How to participate
 
-The Open AD Kit working group meets every two weeks at a time that rotates through three timezones. For meeting information, see the [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when upcoming meetings will be held. 
+The Open AD Kit working group meets every week on a rotating schedule as follows:
+- Slot 1: Wednesday 10pm UTC (chair: David)
+- Slot 2: Wednesday 3pm UTC  (chair: Armağan)
+- Slot 3: Thursday  6am UTC  (chair: Lalith)
+
+For meeting information, see the [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when upcoming meetings will be held. 
 
 If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will *not* add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
