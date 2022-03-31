@@ -52,6 +52,7 @@ For more information and current works-in-progress, see the milestones and corre
 
 
 # Meeting minutes
+* [2022/03/31](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20220331)
 * [2022/02/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20220210)
 * [2022/02/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20220203)
 * [2022/01/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20220127)
