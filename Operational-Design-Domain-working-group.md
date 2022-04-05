@@ -151,16 +151,18 @@ The goals of the Operational Design Domain Working Group are:
 The Operational Design Domain working group meets weekly.
 
 - [Pattern A] for the odd-numbered months
-    - 7:00am, every Tuesday (JST)
-    - 1:00am, every Tuesday (CET)
-    - 6:00pm, every Monday (EDT)
     - 3:00pm, every Monday (PDT)
+    - 6:00pm, every Monday (EDT)
+    - 1:00am, every Tuesday (CET)
+    - 6:00am, every Tuesday (TST)
+    - 7:00am, every Tuesday (JST)
 
 - [Pattern B] for the even-numbered months
-    - 0:00am, every Tuesday (JST)
-    - 6:00pm, every Monday (CET)
-    - 11:00pm, every Monday (EDT)
     - 8:00pm, every Monday (PDT)
+    - 11:00pm, every Monday (EDT)
+    - 6:00pm, every Monday (CET)
+    - 11:00pm, every Monday (TST)
+    - 0:00am, every Tuesday (JST)
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
 
