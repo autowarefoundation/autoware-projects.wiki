@@ -31,3 +31,5 @@ publish | vehicle status | /vehicle/status/velocity_status | autoware_auto_vehic
 ## Vehicle model ##
 
 ## Environment model ##
+
+## Scenarios ##
