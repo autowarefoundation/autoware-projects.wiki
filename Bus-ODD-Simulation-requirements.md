@@ -28,7 +28,7 @@ publish | vehicle status | /vehicle/status/velocity_status | autoware_auto_vehic
 
 ## Sensors ##
 
-Vehicle sensors :
+### Vehicle sensors ###
 - Ouster LIDAR OS1-64
 - RADAR Delphi ESR
 - GNSS + IMU Trimble BX992-INS
@@ -37,7 +37,7 @@ Vehicle sensors :
   - 2 x AC-AR0231-H120
   - 5 x AC-AR0231-H60
 
-Virtual / Ground Truth sensors : 
+### Virtual / Ground Truth sensors ### 
 - Ground Truth Localization
 - Ground Truth Instance Segmentation
 - Ground Truth 2D/3D Bounding Boxes 
