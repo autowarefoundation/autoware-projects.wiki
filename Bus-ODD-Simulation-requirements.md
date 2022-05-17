@@ -1,3 +1,9 @@
+## Vehicle model ##
+
+
+## Environment model ##
+
+
 ## Integration interface with Autoware Universe ##
 
 publish / subscribe | category | topic | msg | frame_id | hz
@@ -26,6 +32,7 @@ publish | vehicle status | /vehicle/status/turn_indicators_status | autoware_aut
 publish | vehicle status | /vehicle/status/hazard_lights_status | autoware_auto_vehicle_msgs/HazardLightsReport |   | 30
 publish | vehicle status | /vehicle/status/velocity_status | autoware_auto_vehicle_msgs/VehicleReport | base_link | 30
 
+
 ## Sensors ##
 
 ### Vehicle sensors ###
@@ -41,10 +48,6 @@ publish | vehicle status | /vehicle/status/velocity_status | autoware_auto_vehic
 - Ground Truth Localization
 - Ground Truth Instance Segmentation
 - Ground Truth 2D/3D Bounding Boxes 
-
-## Vehicle model ##
-
-## Environment model ##
 
 ## Scenarios ##
 
