@@ -2,6 +2,26 @@
 
 
 ## Environment model ##
+### Geographic Location
+- ITRI Campus
+- Hsinchu City (Not decided yet)
+
+
+### Accuracy
+- The environment model has to match lanelet2 data, which is used as a source for creating the model
+  - When a vehicle within the simulator is moving along the path defined by the lanelet2 data and the lateral tracking error is less than (TBD)m, the vehicle should not cross the lane
+- NOTE1: In case the lanelet2 data does NOT include information on the shape and color of the lane markings, lane markings in the model do NOT guarantee real-world positions
+- NOTE2: In case the lanelet2 data does NOT include information on the edge of the road or sidewalk, road edges and sidewalks in the model do NOT guarantee real-world positions
+
+
+### Optional Requirements (usually for perception algorithm testing)
+- Traffic Lights
+- Traffic signs (e.g. stop signs)
+- Road markings (e.g. arrows, texts)
+- Terrains
+- Buildings and Structures
+- Trees
+- Street Lamps
 
 
 ## Integration interface with Autoware Universe ##
