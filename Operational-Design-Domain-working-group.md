@@ -62,7 +62,7 @@ The goals of the Operational Design Domain Working Group are:
     - [2022/04/05](https://github.com/autowarefoundation/autoware/discussions/144)
     - [2022/03/29](https://github.com/autowarefoundation/autoware/discussions/123) 
     - [2022/03/22](https://github.com/autowarefoundation/autoware/discussions/91)
-<details><summary>Older Minutes　on Gitlab</summary><div>
+<details><summary>Older Minutes on Gitlab</summary><div>
     - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
     - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
     - [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
