@@ -1,5 +1,69 @@
 ## Vehicle model ##
 
+### Performance 
+From the bus odd document,
+- Acceleration: 1.75 m/s^2
+- Jerk: 2.5 m/s^3
+- Stopping distance from 60km/h: 78m (approx.)
+- Stopping distance from 50km/h: 54m (approx.)
+- Stopping distance from 40km/h: 34m (approx.)
+- Stopping distance from 30km/h: 19m (approx.)
+
+[RAC-300 medium bus](https://www.racev.com/product/k5)-specific values, which ITRI has used as a baseline model for building its autonomous driving bus
+- A few numbers from the website,
+  - Dimensions: 7000 x 2135 x 2603 mm
+  - Wheelbase: 3200 mm
+  - Vehicle Weight: 6010 kg (max. 7700 kg)
+  - Number of passengers (seats/stands): 19+1/10
+  - Top speed: 110 kph
+  - Motor type: AC servo air-cooled
+  - Motor power: Rated 75 / Max 150 (unit?)
+  - Motor torque: Rated 29 / Max 72 (unit?)
+  - Front / rear axle : 2500 / 5000
+  - Transmission: six-stage manual transmission
+
+- Other numbers from ITRI
+  - wheel_radius: 0.302875
+  - wheel_width: 0.215
+  - wheel_base: 3.81 # between front wheel center and rear-wheel center
+  - wheel_tread: 1.71 # between left wheel center and right wheel center
+  - front_overhang: 1.16 # between front wheel center and vehicle front
+  - rear_overhang: 2.01 # between rear wheel center and vehicle rear
+  - left_overhang: 0.12 # between left wheel center and vehicle left
+  - right_overhang: 0.12 # between right wheel center and vehicle right
+  - vehicle_height: 2.8
+
+
+### Dynamics (state variables and propagation)
+- Input
+  - autoware_auto_control_msgs/AckermannControlCommand
+  - autoware_auto_vehicle_msgs/GearCommand
+- Output 
+  - autoware_auto_vehicle_msgs/VehicleReport (WIP: VelocityReport maybe?)
+  - autoware_auto_vehicle_msgs/SteeringReport
+  - autoware_auto_vehicle_msgs/GearReport
+
+NOTE: Types for each input/output are subject to change, if interface between Autoware.Universe is changed
+
+
+### Auxiliary Features
+- Control Mode (WIP: command should be added maybe?)
+  - autoware_auto_vehicle_msgs/ControlModeReport
+
+- Turn Indicators
+  - autoware_auto_vehicle_msgs/TurnIndicatorsCommand
+  - autoware_auto_vehicle_msgs/TurnIndicatorsReport
+
+- Hazard Light
+  - autoware_auto_vehicle_msgs/HazardLightsCommand
+  - autoware_auto_vehicle_msgs/HazardLightsReport
+
+- Emergency (WIP)
+  - tier4_vehicle_msgs/msg/VehicleEmergencyStamped
+
+
+### Exterior (WIP)
+
 
 ## Environment model ##
 ### Geographic Location
