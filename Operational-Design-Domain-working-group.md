@@ -63,6 +63,7 @@ The goals of the Operational Design Domain Working Group are:
     - [2022/03/29](https://github.com/autowarefoundation/autoware/discussions/123) 
     - [2022/03/22](https://github.com/autowarefoundation/autoware/discussions/91)
 <details><summary>Older Minutes on Gitlab</summary><div>
+
     - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
     - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
     - [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
@@ -147,6 +148,7 @@ The goals of the Operational Design Domain Working Group are:
     - [2020/07/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/40)
     - [2020/07/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/39)
     - [2020/07/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/35)
+
 </div></details>
 
 * The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1nhHGuTkLIvmGyuD9dJpy-iqtxIodjwdn). Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there.
