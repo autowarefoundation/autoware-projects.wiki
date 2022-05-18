@@ -62,7 +62,7 @@ The goals of the Operational Design Domain Working Group are:
     - [2022/04/05](https://github.com/autowarefoundation/autoware/discussions/144)
     - [2022/03/29](https://github.com/autowarefoundation/autoware/discussions/123) 
     - [2022/03/22](https://github.com/autowarefoundation/autoware/discussions/91)
-<details><summary>Older Minutes on Gitlab</summary><div>  
+<details><summary>Older Minutes</summary><div>
     - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
     - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
     - [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
@@ -155,18 +155,18 @@ The goals of the Operational Design Domain Working Group are:
 
 ## Weekly meeting information
 
-The Operational Design Domain working group meets weekly.
+ODD WG meetings are held in the following two patterns flipping every month.
 
 - [Pattern A] for the odd-numbered months
-    - 3:00pm, every Monday (PDT)
-    - 6:00pm, every Monday (EDT)
+    - 3:00pm, every Monday (PDT) / 2:00pm, every Monday (PST)
+    - 6:00pm, every Monday (EDT) / 5:00pm, every Monday (EST)
     - 1:00am, every Tuesday (CET)
     - 6:00am, every Tuesday (TST)
     - 7:00am, every Tuesday (JST)
 
 - [Pattern B] for the even-numbered months
-    - 8:00pm, every Monday (PDT)
-    - 11:00pm, every Monday (EDT)
+    - 8:00pm, every Monday (PDT) / 7:00pm, every Monday (PST)
+    - 11:00pm, every Monday (EDT) / 10:00pm, every Monday (EST)
     - 6:00pm, every Monday (CET)
     - 11:00pm, every Monday (TST)
     - 0:00am, every Tuesday (JST)
