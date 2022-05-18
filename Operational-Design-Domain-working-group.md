@@ -5,7 +5,7 @@
 
 # Working group leaders
 
-- @Igata-ctrl Hiroshi IGATA (Tier IV)
+- @Igata-ctrl Hiroshi IGATA (TIER IV)
 
 # Working group goals
 
