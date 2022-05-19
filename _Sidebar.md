@@ -6,3 +6,4 @@
   - [Simulation working group](Simulation-working-group)
   - [Racing working group](Racing-working-group)
   - [Open AD Kit working group](Open-AD-Kit-working-group)
+  - [Architecture working group](Autoware-Architecture-Working-Group)
