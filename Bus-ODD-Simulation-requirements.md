@@ -121,7 +121,7 @@ publish | vehicle status | /vehicle/status/velocity_status | autoware_auto_vehic
 
 ### Vehicle sensors ###
 - Ouster LIDAR OS1-64
-- RADAR Delphi ESR
+- RADAR Delphi ESR (optional)
 - GNSS + IMU Trimble BX992-INS
 - Camera On Semi AR0231:
   - 1 x AC-AR0231-H30
