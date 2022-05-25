@@ -133,8 +133,9 @@ publish | vehicle status | /vehicle/status/velocity_status | autoware_auto_vehic
 ### Virtual / Ground Truth sensors ### 
 - Ground Truth Localization
 - Ground Truth Instance Segmentation
-- Ground Truth 2D/3D Bounding Boxes 
+- Ground Truth 2D/3D Bounding Boxes (Tracking Information)
 
 ## Scenarios ##
 
 ## Simulation based validation ##
+
