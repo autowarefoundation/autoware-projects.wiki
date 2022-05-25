@@ -90,6 +90,8 @@ NOTE: Types for each input/output are subject to change, if interface between Au
 
 ## Integration interface with Autoware Universe ##
 
+Interface is not fixed - will be updated in case of changes in the interfaces
+
 publish / subscribe | category | topic | msg | frame_id | hz
 -- | -- | -- | -- | -- | --
 publish | clock | /clock | rosgraph_msgs/Clock |   | 100~1000
