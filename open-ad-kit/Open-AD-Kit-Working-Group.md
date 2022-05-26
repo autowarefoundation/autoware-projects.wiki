@@ -28,10 +28,8 @@ The Open AD Kit working group is responsible for the specification and developme
 ## Meeting minutes
 Meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_wg](https://github.com/autowarefoundation/autoware/discussions/categories/workgroup-meetings?discussions_q=category%3A%22Workgroup+Meetings%22+label%3A%22Meeting%3A+openadkit_wg%22) label.
 
-Meetings held prior to March 10th 2022 can be found at GitLab:
-
 <details>
-<summary>Archived Meeting minutes from GitLab</summary>
+<summary>Minutes for meetings held prior to March 10th 2022 are archived at GitLab</summary>
 
 - [2022/02/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20220224)
 - [2022/02/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20220210)
