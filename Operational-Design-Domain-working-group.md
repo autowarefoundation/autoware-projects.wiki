@@ -45,7 +45,7 @@ The goals of the Operational Design Domain Working Group are:
 
 * [Scenario testing framework] local
     * For projects other than the official Autoware Foundation projects like Cargo Delivery
-    * [The documentation of the Scenario Testing Framework](https://tier4.github.io/scenario_simulator_v2-docs/) (OSSed from Tier IV) is on GitHub
+    * [The documentation of the Scenario Testing Framework](https://tier4.github.io/scenario_simulator_v2-docs/) (open sourced from Tier IV) is on GitHub
         * [The GUI Scenario editor](https://scenario.tier4.jp/scenario_editor/restricted/). (You can create and export scenarios with this web interface.)
 (You can test run (preview) the scenarios you created and exported using the scenario editor.)
         * You can install the framework (the primary tool for scenario generation in ODD working group) by following the tutorial page. ('**Build Instructions (Native mode)**' is recommended. One caveat is that you need Ubuntu 20.04 for this 'Native mode' installation of the scenario test runner, etc.)
