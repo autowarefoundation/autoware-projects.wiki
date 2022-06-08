@@ -39,16 +39,16 @@ The goals of the Operational Design Domain Working Group are:
 # Scenario Tool Summary
 
 * [CI/CD pipeline] cloud
-    - For the official Autoware Foundation projects like Cargo Delivery
-    - [The user guide](https://drive.google.com/drive/folders/1axmfeoi3jfERe21H3Ghd9Dgw5w5vQ2sj) in the ODD working group Google Driver
+    - For the official Autoware Foundation projects like Cargo Delivery and Public Road Bus
+    - [The user guide](https://drive.google.com/drive/folders/1axmfeoi3jfERe21H3Ghd9Dgw5w5vQ2sj) is available in the ODD working group Google Drive
     - As it consumes AWS resource, the (batch) execution of the scenario simulation is managed by the ASWG lead.
 
 * [Scenario testing framework] local
-    * For projects other than the official Autoware Foundation projects like Cargo Delivery
+    * For all projects 
     * [The documentation of the Scenario Testing Framework](https://tier4.github.io/scenario_simulator_v2-docs/) (open sourced from Tier IV) is on GitHub
         * [The GUI Scenario editor](https://scenario.tier4.jp/scenario_editor/restricted/). (You can create and export scenarios with this web interface.)
 (You can test run (preview) the scenarios you created and exported using the scenario editor.)
-        * You can install the framework (the primary tool for scenario generation in ODD working group) by following the tutorial page. ('**Build Instructions (Native mode)**' is recommended. One caveat is that you need Ubuntu 20.04 for this 'Native mode' installation of the scenario test runner, etc.)
+        * Newer tutorials are available [here](https://github.com/tier4/scenario_simulator_v2/tree/master/docs/tutorials).
 
 # Meeting minutes
 
