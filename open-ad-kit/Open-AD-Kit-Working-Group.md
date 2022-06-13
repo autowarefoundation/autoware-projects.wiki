@@ -1,6 +1,8 @@
-The Open AD Kit working group is responsible for the specification and development of the Open AD Kit, which is aimed at enabling efficient and scalable autonomous driving system (ADS) development.
+# Open AD Kit Working Group
 
-## Working group leaders
+Inspired by [Scalable Open Architecture For Embedded Edge’s (SOAFEE)](https://soafee.io/) take on how to enable the Software Defined Vehicle (SDV), Open Autonomous Drive Kit (Open AD Kit) aims to democratize autonomous drive (AD) systems by bringing the cloud and edge closer together. In doing so, Open AD Kit will lower the threshold for developing and deploying the Autoware software stack.
+
+## Working Group Leaders
 
 - Armağan Arslan (LeoDrive.ai)
 - David Walmroth (Ann Arbor Autonomous Vehicle Group)
@@ -12,24 +14,62 @@ The Open AD Kit working group is responsible for the specification and developme
 - Matt Spencer (Arm)
 </details>
 
-## Working group goals
+## Working Group Goals
 
-* [Vision and Mission](https://github.com/autowarefoundation/autoware-projects/wiki/Open-AD-Kit---Vision-and-Mission-statement)
+The Open AD Kit working group's main goals are to:
+- Introduce modern cloud-native development methodologies in Autoware's CI/CD
+- Add virtualization in the software stack
+    - Use a hypervisor to run multiple VMs with the required OS 
+    - Enable applications to be deployed in a container environment
+- Deploy Autoware as a microservices architecture
+    - Enable deployment both in the cloud and at the edge
+    - Use a mixed-critical aware orchestrator to manage containers
+- Provide a consistent production environment in which to deploy Autoware by leveraging [Edge Workload Abstraction and Orchestration Layer (EWAOL)](https://ewaol.sites.arm.com/meta-ewaol/overview.html), a hardware-agnostic custom Linux distro built using Yocto
 
-![The_purpose_of_Open_AD_Kit_and_Reference_Design__2_](https://user-images.githubusercontent.com/63835446/158716806-ce83f7e1-2692-4e97-8cb1-4bb130070158.svg)
-![The_purpose_of_Open_AD_Kit_and_Reference_Design__1_](https://user-images.githubusercontent.com/63835446/158716485-9d6d0593-3549-4d02-a495-317abaf2cfae.svg)
-![The_purpose_of_Open_AD_Kit_and_Reference_Design](https://user-images.githubusercontent.com/63835446/158716510-e867e22a-3df5-4476-bf1c-ae81c273d45f.svg)
+### Benefits of Open AD Kit
+- Developers will be able to include their software alongside Autoware
+- Ease of deployment of Autoware in a production environment
+- Reduce the need to test at the edge, as testing will be moved into the cloud
 
+### Open AD Kit Architecture
 
-## Current activities
+![Image](https://user-images.githubusercontent.com/30662532/170374473-694cc51a-4d80-41d3-a8b4-ce3de5201e42.png)
 
-- Planning Open AD Kit 2.0
+### Relationships between Autoware, Reference Designs, and Open AD Kit
 
-## Meeting minutes
-Meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_wg](https://github.com/autowarefoundation/autoware/discussions/categories/workgroup-meetings?discussions_q=category%3A%22Workgroup+Meetings%22+label%3A%22Meeting%3A+openadkit_wg%22) label.
+![AWF_OpenADKit-ReferenceDesign drawio](https://user-images.githubusercontent.com/63835446/172755493-ab693dcd-c8e3-469c-a5f9-95fff2db5b3f.png)
+
+- Autonomous Driving System (ADS) means a system installed in an autonomous vehicle
+- DevOps platform supports the ADS during its development and operation stages
+- Reference Design is a design document that exhibits the architecture of ADS and a usage guideline of DevOps Platform
+- Open AD Kit implements software tools and data pipelines of DevOps platform, provides hardware and system software, and supports Autoware
+
+### Out of Scope
+
+The Open AD Kit working group does not develop software features.
+
+## Current Activities
+
+### Overview
+- Planning the scope of Open AD Kit 2.0
+- Adding new features to Autoware's CI/CD to enable a multi-container build pipeline
+- Listing ROS packages and dependencies for each of Autoware's main components (Sensing, Localization, Mapping, Perception, Planning, Control, DBW interface)
+
+Refer to the [Open AD Kit project page](https://github.com/orgs/autowarefoundation/projects/6) for the status of on-going tasks.
+
+### Autoware and Open AD Kit roadmap
+
+- The ultimate goal is to achieve a Robotaxi MaaS platform:
+  - Level 4 autonomous driving in dense urban environments.
+  - A ride-hailing platform that allows riders to hail an autonomous car with their smartphone and take a trip.
+
+![AWF RoadMap drawio](https://user-images.githubusercontent.com/63835446/172755648-41f94eb4-59e6-49b8-b6a6-7d5d2224e231.png)
+
+## Meeting Minutes
+From March 10th 2022 onward, meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_wg](https://github.com/autowarefoundation/autoware/discussions/categories/workgroup-meetings?discussions_q=category%3A%22Workgroup+Meetings%22+label%3A%22Meeting%3A+openadkit_wg%22) label.
 
 <details>
-<summary>Minutes for meetings held prior to March 10th 2022 are archived at GitLab</summary>
+<summary>Archived Meeting minutes from GitLab</summary>
 
 - [2022/02/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20220224)
 - [2022/02/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20220210)
@@ -48,10 +88,11 @@ Meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_w
 - [2021/07/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/open-ad-kit/minutes/20210701)
 </details>
 
-## How to participate
-
+## How to Participate
 The Open AD Kit working group meets every week on a rotating schedule as follows:
-- Odd-numbered months: Wednesdays at 10pm UTC
-- Even-numbered months: Wednesdays at 3pm UTC
+- Even months: Wednesday 10pm UTC
+- Odd months: Wednesday 3pm UTC
 
-For information on when upcoming meetings will be held, refer to the [Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com). 
+For meeting information, see the [Autoware Foundation event calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when upcoming meetings will be held. 
+
+If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will *not* add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
