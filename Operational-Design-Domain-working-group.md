@@ -56,6 +56,7 @@ The goals of the Operational Design Domain Working Group are:
 # Meeting minutes
 
 - The dates are in (GMT+9:00) JST (Japan Standard Time)
+    - [2022/06/14](https://github.com/autowarefoundation/autoware/discussions/411)
     - [2022/06/07](https://github.com/autowarefoundation/autoware/discussions/396)
     - [2022/05/31](https://github.com/autowarefoundation/autoware/discussions/379)
     - [2022/05/24](https://github.com/autowarefoundation/autoware/discussions/337)
