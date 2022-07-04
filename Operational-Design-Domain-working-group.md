@@ -56,19 +56,7 @@ The goals of the Operational Design Domain Working Group are:
 # Meeting minutes
 
 - The dates are in (GMT+9:00) JST (Japan Standard Time)
-    - [2022/06/14](https://github.com/autowarefoundation/autoware/discussions/411)
-    - [2022/06/07](https://github.com/autowarefoundation/autoware/discussions/396)
-    - [2022/05/31](https://github.com/autowarefoundation/autoware/discussions/379)
-    - [2022/05/24](https://github.com/autowarefoundation/autoware/discussions/337)
-    - [2022/05/17](https://github.com/autowarefoundation/autoware/discussions/303)
-    - [2022/05/10](https://github.com/autowarefoundation/autoware/discussions/277)
-    - [2022/05/03](https://github.com/autowarefoundation/autoware/discussions/264)
-    - [2022/04/26](https://github.com/autowarefoundation/autoware/discussions/228)
-    - [2022/04/19](https://github.com/autowarefoundation/autoware/discussions/185)
-    - [2022/04/12](https://github.com/autowarefoundation/autoware/discussions/161)
-    - [2022/04/05](https://github.com/autowarefoundation/autoware/discussions/144)
-    - [2022/03/29](https://github.com/autowarefoundation/autoware/discussions/123) 
-    - [2022/03/22](https://github.com/autowarefoundation/autoware/discussions/91)
+    - [Minutes pages on and after 2022/03/22](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+odd_wg%22)
 <details><summary>Older Minutes</summary><div>
     - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
     - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
