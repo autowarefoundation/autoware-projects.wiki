@@ -73,7 +73,7 @@ The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qE
 The currently active working groups are:
 
 - [Autonomy software working group](autonomy-software-working-group) (core working group for software)
-- [Autonomy hardware working group](autonomy-hardware-working-group) (core working group for hardware)
+- [Autonomy hardware working group](autonomy-hardware-working-group) (was merged with the Open AD Kit WG)
 - [Operational Design Domain working group](operational-design-domain-working-group) (working group for specifying where and how Autoware can operate)
 - [Simulation working group](Simulation-working-group)
 - [Racing working group](Racing-working-group)
