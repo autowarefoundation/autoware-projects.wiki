@@ -25,7 +25,7 @@ The first completed ODD was the creation of Autonomous Valet Parking (AVP) funct
 For details of this activity, see [the dedicated AVP hackathon and demonstration wiki page](ASWG-Autonomous-Valet-Parking-hackathon-and-demonstration). To run the demos visit [our documentation page](https://autowarefoundation.gitlab.io/autoware.auto/AutowareAuto/avpdemo.html).
 
 ## Autonomous Cargo Delivery demonstration
-The main activity the ASWG is currently undertaking is the creation of Autonomous cargo delivery functionality, with the goal of demonstrating in December 2021. 
+The bus ODD was completed in December 2021 with a demonstration.  
 - Cargo ODD [vehicle platform progress](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1203)
 - Cargo ODD [data gathering progress](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1141)
 - Cargo ODD [simulation environment creation](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1365)
@@ -35,6 +35,13 @@ The main activity the ASWG is currently undertaking is the creation of Autonomou
 - Autoware.Auto [contributors list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 - Cargo ODD [pointcloud map](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/162#note_682809266) and [overhead route](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/162#note_682811734)
 
+## Autonomous Bus demonstration 
+The main activity of the ASWG is the [autonomous bus](https://github.com/autowarefoundation/autoware-projects/wiki/Bus-ODD-Project) project. 
+- Bus ODD [software architecture proposal](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1421)
+- Bus ODD [architecture design discussions](https://github.com/orgs/autowarefoundation/discussions)
+- Bus ODD [candidate simulator comparisons](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation-tools-review)
+- Bus ODD [milestone development plan](https://docs.google.com/document/d/1jwjyFmsIehjbQAtyDoMnI_EgGHR_bM7ht6wNd5C57MU/edit)
+- Bus ODD [Project Board](https://github.com/orgs/autowarefoundation/projects/17/views/1)
 ## ASWG Work Items
 
 The Autonomy Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones). For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
