@@ -79,6 +79,7 @@ The currently active working groups are:
 - [Racing working group](Racing-working-group)
 - [Open AD Kit working group](Open-AD-Kit-working-group)
 - [Autoware Architecture working group](Autoware-Architecture-Working-Group)
+- [Autoware Mapping working group](Autoware-Mapping-Working-Group)
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
