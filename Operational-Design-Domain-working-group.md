@@ -156,15 +156,15 @@ ODD WG meetings are held in the following two patterns flipping every month.
 - [Pattern A] for odd numbered month
     - 3:00pm, Monday (PDT) / 2:00pm, Monday (PST)
     - 6:00pm, Monday (EDT) / 5:00pm, Monday (EST)
-    - 1:00am, Tuesday (CET)
-    - 6:00am, Tuesday (TST)
+    - 1:00am, Tuesday (TRT) Istanbul time
+    - 6:00am, Tuesday (CST) Hsinchu time
     - 7:00am, Tuesday (JST)
 
 - [Pattern B] for even numbered month [New time from October 2022]
     - 7:00pm, Monday (PDT) / 6:00pm, Monday (PST)
     - 10:00am, Monday (EDT) / 9:00pm, Monday (EST)
-    - 5:00pm, Monday (CET)
-    - 10:00pm, Monday (TST)
+    - 5:00pm, Monday (TRT) Istanbul time
+    - 10:00pm, Monday (CST) Hsinchu time
     - 11:00pm, Monday (JST)
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
