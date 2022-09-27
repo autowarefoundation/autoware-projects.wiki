@@ -31,6 +31,22 @@ Mapping Working Group has divided its goals into 4 categories w.r.t. their prior
     - [4DMOS](https://github.com/PRBonn/4DMOS)
 - Add camera feature-based mapping & localization techniques
 
+## Long-Term Goals
+- Integrate [Eagleye](https://github.com/MapIV/eagleye) into Autoware to improve the ndt-based localization GNSS/INS-based localization 
+- Implement ortho-image map loader into Autoware to integrate [Hawkeye](https://github.com/MapIV/hawkeye)
+- Test and develop mapping techniques to be used for localization in [highway/high speed](https://www.semanticscholar.org/paper/L3-Net%3A-Towards-Learning-Based-LiDAR-Localization-Lu-Zhou/0df81be86926562d02048755e11ca7a6582aa6c5)
+- Development & Support for Autoware to use commercial (e.g. Tomtom) or other open source formats like [opendrive](https://gitlab.lrz.de/tum-cps/commonroad-scenario-designer)
+- Create semi-Automatic HD-Mapping
+- Developing Eagleeye to be used for post-processing to be used for Mobile Mapping System (MMS)
+- Create mapping software which uses RTK GNSS/INS and fuses NDT Mapping for geo-referenced indoor-outdoor point cloud and feature map generation
+- Create colorized point cloud for simulation & lanelet2 generation
+
+## Strech Goals
+- Create & publish a mapping database where people could reach to the point cloud map and HD-Map of cities
+- Create a mapping hardware kit which could be shipped to the selected ODD vehicles location
+- Contribute to Cloud-Compare (or similar open source projects) or invite to AWF for better synchronization with a point cloud editor.
+- Detect HD-Map changes on the move
+
 # Meeting minutes
 See the discussions with the [Meeting:mapping_wg](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+mapping_wg%22+) label 
 
