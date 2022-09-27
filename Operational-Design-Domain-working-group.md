@@ -58,20 +58,21 @@ The goals of the Operational Design Domain Working Group are:
 - The dates are in (GMT+9:00) JST (Japan Standard Time)
     - [Minutes pages on and after 2022/03/22](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+odd_wg%22)
 <details><summary>Older Minutes</summary><div>
-- [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
-- [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
-- [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
-- [2022/02/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/216)
-- [2022/02/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/211)
-- [2022/02/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/208)
-- [2022/02/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/205)
-- [2022/01/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/202)
-- [2022/01/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/199)
-- [2022/01/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/196)
-- [2022/01/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/194)
-- [2021/12/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/191)
-- [2021/12/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/187)
-- [2021/11/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/185)
+
+    - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
+    - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
+    - [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
+    - [2022/02/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/216)
+    - [2022/02/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/211)
+    - [2022/02/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/208)
+    - [2022/02/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/205)
+    - [2022/01/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/202)
+    - [2022/01/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/199)
+    - [2022/01/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/196)
+    - [2022/01/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/194)
+    - [2021/12/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/191)
+    - [2021/12/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/187)
+    - [2021/11/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/185)
     - [2021/11/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/182)
     - [2021/11/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/179)
     - [2021/11/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/177)
@@ -152,19 +153,19 @@ The goals of the Operational Design Domain Working Group are:
 
 ODD WG meetings are held in the following two patterns flipping every month.
 
-- [Pattern A] for the odd-numbered months
-    - 3:00pm, every Monday (PDT) / 2:00pm, every Monday (PST)
-    - 6:00pm, every Monday (EDT) / 5:00pm, every Monday (EST)
-    - 1:00am, every Tuesday (CET)
-    - 6:00am, every Tuesday (TST)
-    - 7:00am, every Tuesday (JST)
+- [Pattern A] for odd numbered month
+    - 3:00pm, Monday (PDT) / 2:00pm, Monday (PST)
+    - 6:00pm, Monday (EDT) / 5:00pm, Monday (EST)
+    - 1:00am, Tuesday (CET)
+    - 6:00am, Tuesday (TST)
+    - 7:00am, Tuesday (JST)
 
-- [Pattern B] for the even-numbered months
-    - 8:00pm, every Monday (PDT) / 7:00pm, every Monday (PST)
-    - 11:00pm, every Monday (EDT) / 10:00pm, every Monday (EST)
-    - 6:00pm, every Monday (CET)
-    - 11:00pm, every Monday (TST)
-    - 0:00am, every Tuesday (JST)
+- [Pattern B] for even numbered month [New time from October 2022]
+    - 7:00pm, Monday (PDT) / 6:00pm, Monday (PST)
+    - 10:00am, Monday (EDT) / 9:00pm, Monday (EST)
+    - 5:00pm, Monday (CET)
+    - 10:00pm, Monday (TST)
+    - 11:00pm, Monday (JST)
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
 
