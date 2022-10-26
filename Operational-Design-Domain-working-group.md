@@ -145,7 +145,7 @@ The goals of the Operational Design Domain Working Group are:
     - [2020/07/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/35)
 </div></details>
 
-* The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1nhHGuTkLIvmGyuD9dJpy-iqtxIodjwdn). Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there.
+* The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1DO2G_hYq_Skk7oodlF9ojpoPpX9NNiUV).[Restored on October 26, 2022.] Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there.
 
 # How to participate in the working group
 
