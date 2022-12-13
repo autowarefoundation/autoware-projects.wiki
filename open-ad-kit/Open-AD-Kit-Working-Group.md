@@ -6,7 +6,6 @@ Inspired by [Scalable Open Architecture For Embedded Edge’s (SOAFEE)](https://
 
 - Armağan Arslan (LeoDrive.ai)
 - David Walmroth (Ann Arbor Autonomous Vehicle Group)
-- Lalith Vipulananthan (Tier IV)
 
 <details>
 <summary>Former leaders</summary>
