@@ -6,16 +6,14 @@ The WG is open to anyone who wants to contribute and learn AV mapping technologi
 
 # Working group leaders
 
-The WG doesn't have a leader yet. The meetings are held by Armağan Arslan (Leo Drive). Candidate leaders are listed below:
-- Mert Yavuz (Adastec)
-- MapIV (Yuki Kitsukawa)
-- Tomtom
+- Yuki Kitsukawa & Patiphon Narksri (MapIV)
+- Armağan Arslan (Leo Drive)
 
 # Working group goals
 
 Mapping Working Group has divided its goals into 4 categories w.r.t. their priorities to be developed as Short, Mid, Long & Strech Goals. The mapping WG proposal presentation could be viewed here: [Mapping-WG Proposal](https://docs.google.com/presentation/d/1gWsj48LfvQ-2bYiqZlUNW5OSlGziUtGWsZcHMyncTXQ/edit#slide=id.g14643629316_0_132).
 
-## Short Term Goals
+## Short-Term Goals
 
 - Comparison of the ready open source tools and choosing or preferring a tool and giving support for one tool and creating tutorial [map documentation](https://autowarefoundation.github.io/autoware-documentation/main/how-to-guides/creating-maps-for-autoware/#creating-a-point-cloud-map)
 - Creating documentation for software and hardware tested/used by members as a reference to update the architecture page accordingly. [map architecture](https://autowarefoundation.github.io/autoware-documentation/main/design/autoware-architecture/map/)
@@ -38,12 +36,12 @@ Mapping Working Group has divided its goals into 4 categories w.r.t. their prior
 - Development & Support for Autoware to use commercial (e.g. Tomtom) or other open source formats like [opendrive](https://gitlab.lrz.de/tum-cps/commonroad-scenario-designer)
 - Create semi-Automatic HD-Mapping
 - Developing Eagleeye to be used for post-processing to be used for Mobile Mapping System (MMS)
-- Create mapping software which uses RTK GNSS/INS and fuses NDT Mapping for geo-referenced indoor-outdoor point cloud and feature map generation
+- Creating a mapping software that uses RTK GNSS/INS and fuses NDT Mapping for geo-referenced indoor-outdoor point cloud and feature map generation
 - Create colorized point cloud for simulation & lanelet2 generation
 
 ## Strech Goals
-- Create & publish a mapping database where people could reach to the point cloud map and HD-Map of cities
-- Create a mapping hardware kit which could be shipped to the selected ODD vehicles location
+- Create & publish a mapping database where people could reach the point cloud map and HD-Map of cities
+- Create a mapping hardware kit that could be shipped to the selected ODD vehicles location
 - Contribute to Cloud-Compare (or similar open source projects) or invite to AWF for better synchronization with a point cloud editor.
 - Detect HD-Map changes on the move
 
