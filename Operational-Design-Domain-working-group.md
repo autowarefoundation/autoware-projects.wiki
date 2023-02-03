@@ -36,7 +36,7 @@ The goals of the Operational Design Domain Working Group are:
 - Working group members have created the machine readable scenarios form the list and set them onto the [Gitlab repository](https://gitlab.com/autowarefoundation/operational-design-domains).
 - Tier IV has open-sourced [the scenario simulation framework](https://tier4.github.io/scenario_simulator_v2/) which is used in ODD WG including GUI scenario editor, scenario runner and the planning simulator.
 - Designed [ODD for public road bus service](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006).
-- Listed 100+ use cases and created machine readable scenarios from [the use case list](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt.
+- Listed 100+ use cases and created machine readable scenarios from [the use case list](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt).
 - The created scenarios have been uploaded to the CI/CD pipeline and being used for development of Autoware universe for public road bus ODD.
 
 # Scenario Tool Summary
@@ -58,7 +58,8 @@ The goals of the Operational Design Domain Working Group are:
 - The dates are in (GMT+9:00) JST (Japan Standard Time)
 
     - [Minutes pages on and after 2022/03/22](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+odd_wg%22)
-<details><summary>Older Minutes</summary><div>
+
+    <details><summary>Older Minutes</summary><div>
 
     - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
     - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
@@ -178,7 +179,7 @@ The Operational Design Domain working group may announce meetings on the [ROS Di
 
 Discussion for the Operational Design Domain working group happens in the following places.
 
-- [#autoware-odd-wg channel](https://autoware-developer.slack.com/archives/C01CD42DSP3) in Slack
+- [#autoware-odd-wg channel](https://autoware-developer.slack.com/archives/C01CD42DSP3) in Slack.
 - Technical discussion should be done in the GitLab issue tracker for the project and repository in question.
 - General discussion should be held in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
 - Note that the [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations) is not used for discussion. It is only used for managing event invitations. Discussion is disabled for this group.
