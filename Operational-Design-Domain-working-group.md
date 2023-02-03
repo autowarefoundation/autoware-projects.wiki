@@ -36,8 +36,8 @@ The goals of the Operational Design Domain Working Group are:
 - Working group members have created the machine readable scenarios form the list and set them onto the [Gitlab repository](https://gitlab.com/autowarefoundation/operational-design-domains).
 - Tier IV has open-sourced [the scenario simulation framework](https://tier4.github.io/scenario_simulator_v2/) which is used in ODD WG including GUI scenario editor, scenario runner and the planning simulator.
 - Designed [ODD for public road bus service](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006).
-- Listed 100+ use cases and created machine readable scenarios from [the use case list](https://docs.google.com/presentation/d/12c9V9aqn9fp8Fc5ScbfYdDAugQxRwqSG_w50qrGwyo0/edit?usp=sharing).
-- The created scenarios have been uploaded to the CI/CD pipeline and being used for development of Autoware universe for public road bus ODD  
+- Listed 100+ use cases and created machine readable scenarios from [the use case list](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt.
+- The created scenarios have been uploaded to the CI/CD pipeline and being used for development of Autoware universe for public road bus ODD.
 
 # Scenario Tool Summary
 
@@ -56,6 +56,7 @@ The goals of the Operational Design Domain Working Group are:
 # Meeting minutes
 
 - The dates are in (GMT+9:00) JST (Japan Standard Time)
+
     - [Minutes pages on and after 2022/03/22](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+odd_wg%22)
 <details><summary>Older Minutes</summary><div>
 
@@ -156,15 +157,15 @@ ODD WG meetings are held in the following two patterns flipping every month.
 - [Pattern A] for odd numbered month
     - 3:00pm, Monday (PDT) / 2:00pm, Monday (PST)
     - 6:00pm, Monday (EDT) / 5:00pm, Monday (EST)
-    - 1:00am, Tuesday (TRT) Istanbul time
-    - 6:00am, Tuesday (CST) Hsinchu time
+    - 1:00am, Tuesday (TRT) Turkey time
+    - 6:00am, Tuesday (CST) Taiwan time
     - 7:00am, Tuesday (JST)
 
 - [Pattern B] for even numbered month [New time from October 2022]
     - 7:00pm, Monday (PDT) / 6:00pm, Monday (PST)
     - 10:00am, Monday (EDT) / 9:00pm, Monday (EST)
-    - 5:00pm, Monday (TRT) Istanbul time
-    - 10:00pm, Monday (CST) Hsinchu time
+    - 5:00pm, Monday (TRT) Turkey time
+    - 10:00pm, Monday (CST) Taiwan time
     - 11:00pm, Monday (JST)
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
