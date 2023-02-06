@@ -158,13 +158,15 @@ ODD WG meetings are held in the following two patterns flipping every month.
 - [Pattern A] for odd numbered month
     - 3:00pm, Monday (PDT) / 2:00pm, Monday (PST)
     - 6:00pm, Monday (EDT) / 5:00pm, Monday (EST)
+    - 0:00am, Tuesday (CEST) Poland/South Africa time
     - 1:00am, Tuesday (TRT) Turkey time
     - 6:00am, Tuesday (CST) Taiwan time
     - 7:00am, Tuesday (JST)
 
-- [Pattern B] for even numbered month [New time from October 2022]
-    - 7:00pm, Monday (PDT) / 6:00pm, Monday (PST)
-    - 10:00am, Monday (EDT) / 9:00pm, Monday (EST)
+- [Pattern B] for even numbered month
+    - 7:00am, Monday (PDT) / 6:00am, Monday (PST)
+    - 10:00am, Monday (EDT) / 9:00am, Monday (EST)
+    - 4:00pm, Monday (CEST) Poland/South Africa time
     - 5:00pm, Monday (TRT) Turkey time
     - 10:00pm, Monday (CST) Taiwan time
     - 11:00pm, Monday (JST)
