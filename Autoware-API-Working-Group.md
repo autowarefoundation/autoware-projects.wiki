@@ -23,7 +23,7 @@ Mapping Working Group has divided its goals into 4 categories ....
 - 
 
 # Meeting minutes
-See the discussions with the [Meeting:api_wg](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+mapping_wg%22+) label 
+See the discussions with the [Meeting:api_wg](https://github.com/autowarefoundation/autoware/labels/Meeting%3A%20api_wg) label 
 
 
 </details>
