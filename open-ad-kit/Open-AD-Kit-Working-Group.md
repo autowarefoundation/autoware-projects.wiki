@@ -65,7 +65,7 @@ Refer to the [Open AD Kit project page](https://github.com/orgs/autowarefoundati
 ![AWF RoadMap drawio](https://user-images.githubusercontent.com/63835446/172755648-41f94eb4-59e6-49b8-b6a6-7d5d2224e231.png)
 
 ## Meeting Minutes
-From March 10th 2022 onward, meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_wg](https://github.com/autowarefoundation/autoware/discussions/categories/workgroup-meetings?discussions_q=category%3A%22Workgroup+Meetings%22+label%3A%22Meeting%3A+openadkit_wg%22) label.
+From March 10th 2022 onward, meeting minutes can be found in GitHub discussions with the [Meeting:openadkit_wg](https://github.com/autowarefoundation/autoware/discussions/categories/working-group-meetings?discussions_q=category%3A%22Working+group+Meetings%22+label%3A%22Meeting%3A+openadkit_wg%22) label.
 
 <details>
 <summary>Archived Meeting minutes from GitLab</summary>
