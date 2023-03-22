@@ -1,8 +1,8 @@
 # Autoware Foundation open-source projects
 
 The Autoware Foundation manages several projects related to self-driving vehicles.
-The most well-known is [Autoware.AI](https://github.com/Autoware-AI/), the first generation of the Autoware open-source framework for self-driving vehicles.
-[Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto) is the next generation of Autoware, built on ROS 2 and following best practices and standards with an eye to being as production-ready as possible for an open-source project.
+The most well-known is [Autoware.AI](https://github.com/Autoware-AI/), the first generation of the Autoware open-source framework for self-driving vehicles. This has been archived.
+[Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto) is the next generation of Autoware, built on ROS 2 and following best practices and standards with an eye to being as production-ready as possible for an open-source project. The latest (and recommended) software is the community maintained [Autoware.Universe](https://github.com/autowarefoundation/autoware.universe) and the more robust [Autoware.Core](https://github.com/autowarefoundation/autoware.core) which currently is under active development. 
 
 
 # Project structure
