@@ -44,7 +44,7 @@ The main activity of the ASWG is the [autonomous bus](https://github.com/autowar
 - Bus ODD [Project Board](https://github.com/orgs/autowarefoundation/projects/17/views/1)
 ## ASWG Work Items
 
-The Software working group drives development of Autoware.Auto to achieve the [project milestones defined by the Autoware Foundation's TSC](https://github.com/orgs/autowarefoundation/projects). For a general list of things being done for Autoware.Universe, see [the project's issues overview](https://github.com/autowarefoundation/autoware.universe/issues) and [pull requests overview](https://github.com/autowarefoundation/autoware.universe/pulls).
+The Software working group drives development of Autoware.Universe to achieve the [project milestones defined by the Autoware Foundation's TSC](https://github.com/orgs/autowarefoundation/projects). For a general list of things being done for Autoware.Universe, see [the project's issues overview](https://github.com/autowarefoundation/autoware.universe/issues) and [pull requests overview](https://github.com/autowarefoundation/autoware.universe/pulls).
 
 
 # Meeting minutes
@@ -83,6 +83,8 @@ Keep an eye on that category for meeting announcements, then simply join the mee
 Autoware.AI lives in a collection of GitHub repositories under [the Autoware.AI organisation](https://github.com/Autoware-AI).
 
 Autoware.Auto lives in a collection of GitLab repostories under [the Autoware.Auto group](https://gitlab.com/autowarefoundation/autoware.auto).
+
+Autoware.Universe lives in a collection of GitHub repositories under [the Autoware organisation](https://github.com/autowarefoundation/autoware.universe).
 
 Both projects are fully open-source and welcome contributions from anyone.
 Open an issue against the appropriate project to request a feature or open a merge request to add a new feature or fix a bug.
