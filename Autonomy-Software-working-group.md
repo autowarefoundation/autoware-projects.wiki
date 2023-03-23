@@ -10,11 +10,11 @@ The Software Working Group is responsible for the overall architecture of Autowa
 
 The goals of the Software Working Group are:
 
-1. Manage the development of Autoware.Auto, the reference implementation of the Autoware Specification.
+1. Manage the development of Autoware.Universe, the reference implementation of the Autoware Specification.
    - Manage the code quality maintenance processes, such as code reviews and test coverage.
    - Coordinate cross-functionality infrastructure, such as release processes, Docker images, continuous integration infrastructure, etc.
    - Coordinate the implementations produced by the various contributors and working groups.
-1. Manage Autoware.AI through to the end of its life.
+1. Manage Autoware.Auto and Autoware.AI through to the end of its life.
 
 
 # Current activities and how to contribute
