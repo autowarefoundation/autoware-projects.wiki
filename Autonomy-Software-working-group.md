@@ -1,14 +1,14 @@
-The Autonomy Software Working Group is responsible for the overall architecture of Autoware, managing the Autoware Specification creation process, and providing a venue for discussion of topics that do not fit in another working group.
+The Software Working Group is responsible for the overall architecture of Autoware, managing the Autoware Specification creation process, and providing a venue for discussion of topics that do not fit in another working group.
 
 # Working group leaders
 
--  Ryohsuke Mitsudome (The Autoware Foundation, TSC Chair)
+- Ryohsuke Mitsudome (The Autoware Foundation, TSC Chair)
 - Bonolo Mathibela (The Autoware Foundation, Project Manager)
 - Autoware contributors [list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 
 # Working group goals
 
-The goals of the Autonomy Software Working Group are:
+The goals of the Software Working Group are:
 
 1. Manage the development of Autoware.Auto, the reference implementation of the Autoware Specification.
    - Manage the code quality maintenance processes, such as code reviews and test coverage.
@@ -44,7 +44,7 @@ The main activity of the ASWG is the [autonomous bus](https://github.com/autowar
 - Bus ODD [Project Board](https://github.com/orgs/autowarefoundation/projects/17/views/1)
 ## ASWG Work Items
 
-The Autonomy Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones). For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
+The Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones). For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
 
 
 # Meeting minutes
@@ -73,9 +73,9 @@ See the discussions with the [Meeting:as_wg](https://github.com/autowarefoundati
 
 ## Weekly meeting information
 
-The Autonomy Software working group meets weekly in a time that rotates through three timezones. For meeting information, see the [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will *not* add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
+The Software working group meets weekly in a time that rotates through three timezones. For meeting information, see the [the Autoware Foundation's events calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when the upcoming meetings will be held. If you use Google Calendar, you can subscribe to this calendar directly to have it displayed alongside your own calendar events. To do this, click the "+ Google Calendar" link in the bottom right corner of that site. Note that this will *not* add the events to your own calendar, meaning you may not receive notifications about meetings starting soon. For those not using Google Calendar, you can add the calendar to your own by downloading it as an ICS file and importing that into your calendar software.
 
-The Autonomy Software working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
+The Software working group may announce meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
 Keep an eye on that category for meeting announcements, then simply join the meeting to participate.
 
 ## Software projects
@@ -89,7 +89,7 @@ Open an issue against the appropriate project to request a feature or open a mer
 
 ## Discussion
 
-Discussion for the Autonomy Software working group happens in the following places.
+Discussion for the Software working group happens in the following places.
 
 - Technical discussion about particular features and bugs should be done in the GitLab issue tracker for the project and repository in question. See [the software project groups](#software-projects) for where these live.
 - General discussion should be held in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
