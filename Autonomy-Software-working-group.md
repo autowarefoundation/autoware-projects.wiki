@@ -44,7 +44,7 @@ The main activity of the ASWG is the [autonomous bus](https://github.com/autowar
 - Bus ODD [Project Board](https://github.com/orgs/autowarefoundation/projects/17/views/1)
 ## ASWG Work Items
 
-The Software working group drives development of Autoware.Auto to achieve the [milestones defined by the Autoware Foundation's TSC](https://gitlab.com/groups/autowarefoundation/-/milestones). For a general list of things being done for Autoware.Auto, see [the project's issues overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/issues) and [merge requests overview](https://gitlab.com/groups/autowarefoundation/autoware.auto/-/merge_requests).
+The Software working group drives development of Autoware.Auto to achieve the [project milestones defined by the Autoware Foundation's TSC](https://github.com/orgs/autowarefoundation/projects). For a general list of things being done for Autoware.Universe, see [the project's issues overview](https://github.com/autowarefoundation/autoware.universe/issues) and [pull requests overview](https://github.com/autowarefoundation/autoware.universe/pulls).
 
 
 # Meeting minutes
