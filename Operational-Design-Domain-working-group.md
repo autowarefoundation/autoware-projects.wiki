@@ -181,7 +181,7 @@ The Operational Design Domain working group may announce meetings on the [ROS Di
 
 Discussion for the Operational Design Domain working group happens in the following places.
 
-- [#autoware-odd-wg channel](https://autoware-developer.slack.com/archives/C01CD42DSP3) in Slack.
+- #odd channel on the Autoware Discord
 - Technical discussion should be done in the GitLab issue tracker for the project and repository in question.
-- General discussion should be held in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
+- General discussion should be held on [Gitlab Discussions](https://github.com/orgs/autowarefoundation/discussions/) or in the [dedicated Autoware category at the ROS Discourse](https://discourse.ros.org/c/autoware).
 - Note that the [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations) is not used for discussion. It is only used for managing event invitations. Discussion is disabled for this group.
