@@ -55,5 +55,5 @@ See the discussions with the [Meeting:simulation_wg](https://github.com/orgs/aut
 
 # How to participate
 
-The Simulation Working Group announces its meetings on the [ROS Discourse in the Autoware category](https://discourse.ros.org/c/autoware).
-Keep an eye on that category for the next meeting announcement, then simply join the meeting to participate.
+The Simulation Working Group announces its meetings on the Autoware Discord and [Autoware Calendar](https://www.autoware.org/join-a-work-group). 
+Simply join the meeting to participate.
