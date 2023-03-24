@@ -1,4 +1,5 @@
 THIS WG IS CURRENTLY ON PAUSE
+
 The Autoware Architecture Working Group is responsible for designing overall architecture of Autoware.
 
 # Working Group Chair
