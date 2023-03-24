@@ -15,7 +15,7 @@ The goals of the Autoware Architecture Working Group are:
 Once we achieve the goals, we will suspend the working group until major architecture change is required.
 
 # Meeting minutes
-See the discussions with the [Meeting:architecture_wg](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3Aarchitecture_wg) label 
+See the discussions with the [Meeting:architecture_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+architecture_wg%22) label 
 # How to participate in the working group
 ## Weekly meeting information
 
