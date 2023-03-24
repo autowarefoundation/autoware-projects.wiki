@@ -46,7 +46,7 @@ Mapping Working Group has divided its goals into 4 categories w.r.t. their prior
 - Detect HD-Map changes on the move
 
 # Meeting minutes
-See the discussions with the [Meeting:mapping_wg](https://github.com/autowarefoundation/autoware/discussions?discussions_q=label%3A%22Meeting%3A+mapping_wg%22+) label 
+See the discussions with the [Meeting:mapping_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+mapping_wg%22) label 
 
 
 </details>
