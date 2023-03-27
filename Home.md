@@ -51,22 +51,22 @@ The calendar is [also available in iCal format for import into most calendar too
 # Working groups
 
 The Autoware Foundation's activities are managed at a low level by several working groups.
-They guide and contribute to development of the [Autoware reference implementation, Autoware.Auto](https://gitlab.com/autowarefoundation/autoware.auto).
+They guide and contribute to development of the [Autoware reference implementation](https://github.com/orgs/autowarefoundation/repositories).
 
 There is no formal membership of a working group.
 If you wish to participate, choose a working group from the list below and join its next meeting.
 
 Each working group has two leaders.
 The leaders are there to act as facilitators and administrators.
-They are responsible for organising working group meetings, taking minutes, and ensuring that each meeting proceeds smoothly.
+They are responsible for organising working group meetings, taking minutes, updating the WG Wiki page, and ensuring that each meeting proceeds smoothly.
 Working group leaders will not act as dictators.
 Technical decisions are taken by consensus, not by the leaders making a decision for all.
 
-In general, working groups will work via the ROS Discourse and via GitLab issues and merge requests.
-Most technical discussions are expected to happen in these locations (with a bias towards GitLab for more in-depth technical discussions and any decision making).
+In general, working groups will work via the GitHub Discussions, Issues and Pull Requests as well as using ROS Discourse or Discord where appropriate.
+
 Working groups can and do hold regular teleconferences as a way to speed up discussions and keep all interested parties up to date on recent activities.
 
-The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qEAmTBfrtKWPv4eo1yfzZbY3g7CJdfERs/edit?usp=sharing) document outlines a set of recommended best practices for running working groups. An overview of Autoware Core/Universe with useful links is available [here](https://docs.google.com/presentation/d/1ePcb9JCF0XMPBwqLzPZYUpfuEyvlsuwc-JdyOiptJdw/edit?usp=sharing).
+The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qEAmTBfrtKWPv4eo1yfzZbY3g7CJdfERs/edit?usp=sharing) document outlines a set of recommended best practices for running working groups. An initial overview of Autoware Core/Universe with useful links is available [here](https://docs.google.com/presentation/d/1ePcb9JCF0XMPBwqLzPZYUpfuEyvlsuwc-JdyOiptJdw/edit?usp=sharing).
 
 ## Working group list
 
