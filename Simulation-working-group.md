@@ -3,7 +3,7 @@ The Simulation Working Group was established to lead the development of referenc
 # Working group leaders
 
 - Wojciech Jaworski (Robotec.AI)
-- Sugwan Lee (MORAI)
+- Hyeongseok Jeon (MORAI)
 
 
 # Working group goals
