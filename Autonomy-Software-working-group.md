@@ -3,6 +3,7 @@ The Software Working Group is responsible for the overall architecture of Autowa
 # Working group leaders
 
 - Ryohsuke Mitsudome (The Autoware Foundation, TSC Chair)
+- M. Fatih Cırıt (The Autoware Foundation, Software Architect)
 - Bonolo Mathibela (The Autoware Foundation, Project Manager)
 - Autoware contributors [list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 
@@ -14,8 +15,6 @@ The goals of the Software Working Group are:
    - Manage the code quality maintenance processes, such as code reviews and test coverage.
    - Coordinate cross-functionality infrastructure, such as release processes, Docker images, continuous integration infrastructure, etc.
    - Coordinate the implementations produced by the various contributors and working groups.
-1. Manage Autoware.Auto and Autoware.AI through to the end of its life.
-
 
 # Current activities and how to contribute
 
