@@ -44,13 +44,14 @@ The goals of the Racing Working Group are:
 
 * [Racing in SVL Simulator](https://www.svlsimulator.com/): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
-* [WORK IN PROGRESS: Autoware.Universe for F1TENTH](https://gitlab.com/f1tenth-official/AutowareAuto/-/tree/f1tenth_dev): This is the development repository for Autoware.Universe on F1TENTH that includes all necessary files. This repository is under heavy development and currently in the Status "Work in Progress".
+* [EV Grand Prix](https://engineering.purdue.edu/evGrandPrix/): The first autonomous gokart competition held at Purdue University, West Lafayette with participants from top universities such as University of California San Diego, Georgia Tech, Purdue University, Kennesaw State University, and the University of Pennsylvania. 
 
 * Talks and Workshop: The topic of autonomous racing is increasing its popularity over time and different researchers organized workshops on this particular topic. You can see what is going in the community here:
   *  [1st Workshop on Autonomous Racing - ICRA 2021](https://linklab-uva.github.io/icra-autonomous-racing)
   *  [2nd Workshop on Autonomous Racing - ICRA 2022](https://icra2022.f1tenth.org/)
-
-
+  *  [Autoware Workshop - IEEE MOST 2023](http://ieeemobility.org/2023/workshop.html)
+  *  [Autoware Workshop - IEEE IV 2023](https://2023.ieee-iv.org/workshops/)
+ 
 # Meeting minutes
 See the discussions with the [Meeting:racing_wg](https://github.com/autowarefoundation/autoware/discussions/categories/working-group-meetings?discussions_q=category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+racing_wg%22) label 
 
