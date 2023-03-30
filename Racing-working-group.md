@@ -35,6 +35,11 @@ The goals of the Racing Working Group are:
 * Software-Gokart: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the autonomous gokart. This includes the development of all relevant ROS2 drivers for the gokart (perception, localization, planning, control), the development of a containerized environment, and the testing of Autoware.Universe on the vehicle.
 * Software-IAC: The Racing Working Group is currently working on the development of the Autoware.Universe, particularly the perception module integration on the Indy Autonomous Challenge race car. Next competition will be held summer 2023 in Mozan, Italy.
 
+# Ongoing Competitions
+* [F1Tenth Competition CPS Week 2023](https://cps2023-race.f1tenth.org/): May 8th - 9th 2023, San Antonio, Texas USA.
+* [F1Tenth Competition ICRA 2023](https://icra2023-race.f1tenth.org/): May 29th - June 1st 2023, Excel London, UK.
+* [F1Tenth Competition IEEE IV 2023](https://iv2023-race.f1tenth.org/): June 4th - June 7th 2023, Anchorage, Alaska, USA.
+* [Autonomous Karting Series](https://engineering.purdue.edu/evGrandPrix/): May 2023, West Lafayette, Indiana, USA.
 
 # Results and Achievements:
 
@@ -44,7 +49,7 @@ The goals of the Racing Working Group are:
 
 * [Racing in SVL Simulator](https://www.svlsimulator.com/): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
-* [EV Grand Prix](https://engineering.purdue.edu/evGrandPrix/): The first autonomous gokart competition held at Purdue University, West Lafayette with participants from top universities such as University of California San Diego, Georgia Tech, Purdue University, Kennesaw State University, and the University of Pennsylvania. 
+* [EV Grand Prix](https://engineering.purdue.edu/evGrandPrix/): The first autonomous gokart competition held at Purdue University, West Lafayette with participants from top universities such as University of California San Diego, Georgia Tech, Purdue University, etc.
 
 * Talks and Workshop: The topic of autonomous racing is increasing its popularity over time and different researchers organized workshops on this particular topic. You can see what is going in the community here:
   *  [1st Workshop on Autonomous Racing - ICRA 2021](https://linklab-uva.github.io/icra-autonomous-racing)
