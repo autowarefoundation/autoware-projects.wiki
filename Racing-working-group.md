@@ -1,37 +1,36 @@
-The Racing Working Group was established to lead the development of the integration of Autoware.Auto to autonomous racing environments. This working group is open to anyone that is related to autonomous racing and provides knowledge in this field, including those who are not members of the Autoware Foundation.
+The Racing Working Group was established to lead the development of the integration of Autoware.Universe to autonomous racing environments. This working group is open to anyone that is related to autonomous racing and provides knowledge in this field, including those who are not members of the Autoware Foundation.
 
 # Working group leaders
 
 * [Christian John](https://www.linkedin.com/in/christianjohn1/) (Tier.IV)
-* [Johannes Betz](https://joebetz.science/) (University of Pennsylvania)
+* [Zhijie Qiao](https://www.linkedin.com/in/zhijie-qiao-876b1514a/) (Autoware CoE @ UPenn)
 
 # Working group goals
 
 The goals of the Racing Working Group are:
 
-1. Bring the Autoware.Auto autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge (IAC) racecar](https://www.indyautonomouschallenge.com/).
+1. Bring the Autoware.Universe autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge (IAC) racecar](https://www.indyautonomouschallenge.com/).
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.  
-3. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
+3. Develop new algorithms for the Autoware.Universe software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
     * Object detections for speeds up to 300 km/h
     * Visual localization methods for localize the vehicle on racetracks with little landmarks for speeds up to 300 km/h
     * Multi Vehicle path planning
-4. Develop new algorithms for the Autoware.Auto software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
+4. Develop new algorithms for the Autoware.Universe software that operate an autonomous vehicle at the limits of handling at high speeds in adversarial scenarios. This includes the following:
     * Raceline generation (Minimum curvature, minimum time)
     * Behavior planner that reacts to race rules
-    * High dynamic path planner for overtaking manoeuvres hat high speeds and high accelerations
+    * High dynamic path planner for overtaking maneuvers hat high speeds and high accelerations
     * Multi vehicle Interaction and aggressive driving
     * Balancing safety and performance
-5. Evaluate Autoware.Auto on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.  
-6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Auto and its functionalities faster than on classical passenger cars.  
-7. Create University training programs that will teach ROS2 and Autoware.Auto in the context of autonomous racing. These programs are open source and will provided on the openEDX platform [F1TENTH Courses](https://courses.f1tenth.org/dashboard).  
+5. Evaluate Autoware.Universe on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.  
+6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Universe and its functionalities faster than on classical passenger cars.  
+7. Create University training programs that will teach ROS2 and Autoware.Universe in the context of autonomous racing. These programs are open source and will provided on the openEDX platform [F1TENTH Courses](https://courses.f1tenth.org/dashboard).  
 8. Provide support for international hackathons and racing events where small-scale vehicles race against each other.
 
 
 # Current activities
 
-* Software: The Racing Working Group is currently working on the development of the Autoware.Auto integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle, the development of the Autoware.Auto Interface for F1TENTh and the testing of Autoware.Auto on the vehicle. 
+* Software: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle, the development of the Autoware.Universe  Interface for F1TENTh and the testing of Autoware.Universe on the vehicle. 
 * Hardware: The Racing Working Group is currently working on the development of a cheaper version of the 1:10 scale vehicles. This includes the integration and testing of cheaper hardware on a new 1:10 scale platform.
-* Autoware Hackathon: 
 
 For more information and current works-in-progress, see the milestones and corresponding Issues on [Gitlab](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones).
 
@@ -39,16 +38,15 @@ For more information and current works-in-progress, see the milestones and corre
 
 * [F1TENTH vehicle as Standard Platform](https://f1tenth.org/build.html): We provide the Bill of Material and an in-depth build manual (slides, videos) to set up a small-scale autonomous racing vehicle. This vehicle is the standard testing platform for Autoware.Auto, is allowed to race in racing events and is the baseline for further developments.
 
-* [Racing ODD Definition](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Auto. We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Auto ODDs and creates a machine readable file for the automatic generation of test scenarios. 
+* [Racing ODD Definition](https://drive.google.com/file/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/view?usp=sharing): This file includes a high level definition of what we need to take care about when it comes to autonomous racing with Autoware.Universe . We define the possible physical infrastructures, operation limits, possible objects to detect etc. This is compliant to other Autoware.Universe ODDs and creates a machine readable file for the automatic generation of test scenarios. 
 
 * [Racing in SVL Simulator](https://www.svlsimulator.com/): The SVL simulator enables the simulation of racing vehicles (F1TENTH, IAC racecar) as well es different racetrack environments (Indianapolis Motor Speedway, Indianapolis Motor Speedway 1:10 scale, DiY Robocar Circuit Launch)
 
-* [WORK IN PROGRESS: Autoware.Auto for F1TENTH](https://gitlab.com/f1tenth-official/AutowareAuto/-/tree/f1tenth_dev): This is the development repository for Autoware.Auto on F1TENTH that includes all necessary files. This repository is under heavy development and currently in the Status "Work in Progress".
+* [WORK IN PROGRESS: Autoware.Universe for F1TENTH](https://gitlab.com/f1tenth-official/AutowareAuto/-/tree/f1tenth_dev): This is the development repository for Autoware.Universe on F1TENTH that includes all necessary files. This repository is under heavy development and currently in the Status "Work in Progress".
 
 * Talks and Workshop: The topic of autonomous racing is increasing its popularity over time and different researchers organized workshops on this particular topic. You can see what is going in the community here:
   *  [1st Workshop on Autonomous Racing - ICRA 2021](https://linklab-uva.github.io/icra-autonomous-racing)
   *  [2nd Workshop on Autonomous Racing - ICRA 2022](https://icra2022.f1tenth.org/)
-
 
 
 # Meeting minutes
