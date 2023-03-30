@@ -9,7 +9,7 @@ The Racing Working Group was established to lead the development of the integrat
 
 The goals of the Racing Working Group are:
 
-1. Bring the Autoware.Universe autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/) or the [Indy Autonomous Challenge (IAC) racecar](https://www.indyautonomouschallenge.com/).
+1. Bring the Autoware.Universe autonomous driving software stack to autonomous race vehicles like the [F1TENTH racecar](https://f1tenth.org/), [Indy Autonomous Challenge (IAC) racecar](https://www.indyautonomouschallenge.com/), and [Autonomous Gokart](https://engineering.purdue.edu/evGrandPrix/autonomous/).
 2. Create Simulation environments (race vehicles, race tracks) that enable virtual testing of autonomous racecars.  
 3. Develop new algorithms for the Autoware.Universe software that operate an autonomous vehicle at at high speeds in racetrack environments. This includes the following:
     * Object detections for speeds up to 300 km/h
@@ -22,17 +22,19 @@ The goals of the Racing Working Group are:
     * Multi vehicle Interaction and aggressive driving
     * Balancing safety and performance
 5. Evaluate Autoware.Universe on high performance autonomous vehicles that operate on the limits of the vehicle dynamics at high speeds in adversarial scenarios.  
-6. Create new small-scale hardware platforms (1:10 scale) that enable testing of Autoware.Universe and its functionalities faster than on classical passenger cars.  
+6. Create new small-scale hardware platforms (1:10 scale and 1:3 scale) that enable testing of Autoware.Universe and its functionalities faster than on classical passenger cars.
 7. Create University training programs that will teach ROS2 and Autoware.Universe in the context of autonomous racing. These programs are open source and will provided on the openEDX platform [F1TENTH Courses](https://courses.f1tenth.org/dashboard).  
 8. Provide support for international hackathons and racing events where small-scale vehicles race against each other.
 
 
 # Current activities
 
-* Software: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle, the development of the Autoware.Universe  Interface for F1TENTh and the testing of Autoware.Universe on the vehicle. 
-* Hardware: The Racing Working Group is currently working on the development of a cheaper version of the 1:10 scale vehicles. This includes the integration and testing of cheaper hardware on a new 1:10 scale platform.
+* Software: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle (perception, localization, planning, control), the development of the Autoware.Universe interface for F1TENTh and the testing of Autoware.Universe on the vehicle.
+* Hardware: The Racing Working Group is currently working on the development of a newer version of the 1:10 scale vehicles. This includes an update from the Jetson Xavier computing devices to more flexible platforms and a resign of the mechatronic and sensing layout.
 
-For more information and current works-in-progress, see the milestones and corresponding Issues on [Gitlab](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/milestones).
+
+* Software: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle (perception, localization, planning, control), the development of the Autoware.Universe interface for F1TENTh and the testing of Autoware.Universe on the vehicle.
+* Hardware: The Racing Working Group is currently working on the development of a newer version of the 1:10 scale vehicles. This includes an update from the Jetson Xavier computing devices to more flexible platforms and a resign of the mechatronic and sensing layout.
 
 # Results and Achievements:
 
