@@ -52,6 +52,10 @@ For more information and current works-in-progress, see the milestones and corre
 # Meeting minutes
 See the discussions with the [Meeting:racing_wg](https://github.com/autowarefoundation/autoware/discussions/categories/working-group-meetings?discussions_q=category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+racing_wg%22) label 
 
+* [2023/03/30](https://github.com/orgs/autowarefoundation/discussions/3388)
+* [2023/03/16](https://github.com/orgs/autowarefoundation/discussions/3326)
+* [2023/03/02](https://github.com/orgs/autowarefoundation/discussions/3296)
+* [2023/02/16](https://github.com/orgs/autowarefoundation/discussions/3284)
 * [2022/04/28](https://github.com/orgs/autowarefoundation/discussions/253)
 * [2022/03/31](https://github.com/autowarefoundation/autoware/discussions/140)
 * [2022/02/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/RacingWG-minutes-20220210)
