@@ -29,12 +29,12 @@ The goals of the Racing Working Group are:
 
 # Current activities
 
-* Software: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle (perception, localization, planning, control), the development of the Autoware.Universe interface for F1TENTh and the testing of Autoware.Universe on the vehicle.
-* Hardware: The Racing Working Group is currently working on the development of a newer version of the 1:10 scale vehicles. This includes an update from the Jetson Xavier computing devices to more flexible platforms and a resign of the mechatronic and sensing layout.
+* Hardware-F1Tenth: The Racing Working Group is currently working on the development of a newer version of the 1:10 scale vehicles. This includes an update from the Jetson Xavier computing devices to more flexible platforms and a resign of the mechatronic and sensing layout.
+* Hardware-Gokart: The Racing Working Group is currently working on the development of a standardized 1:3 scale EV Autonomous gokart. This will complement the F1Tenth as a larger scale vehicle to support the testing of more complex modules and algorithms.
+* Software-F1Tenth: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle (perception, localization, planning, control), the development of the Autoware.Universe interface for F1TENTh and the testing of Autoware.Universe on the vehicle.
+* Software-Gokart: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the autonomous gokart. This includes the development of all relevant ROS2 drivers for the gokart (perception, localization, planning, control), the development of a containerized environment, and the testing of Autoware.Universe on the vehicle.
+* Software-IAC: The Racing Working Group is currently working on the development of the Autoware.Universe, particularly the perception module integration on the Indy Autonomous Challenge race car. Next competition will be held summer 2023 in Mozan, Italy.
 
-
-* Software: The Racing Working Group is currently working on the development of the Autoware.Universe integration on the F1TENTH vehicle. This includes the development of all relevant ROS2 drivers for the F1TENTH vehicle (perception, localization, planning, control), the development of the Autoware.Universe interface for F1TENTh and the testing of Autoware.Universe on the vehicle.
-* Hardware: The Racing Working Group is currently working on the development of a newer version of the 1:10 scale vehicles. This includes an update from the Jetson Xavier computing devices to more flexible platforms and a resign of the mechatronic and sensing layout.
 
 # Results and Achievements:
 
