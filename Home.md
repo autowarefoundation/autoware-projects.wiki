@@ -81,6 +81,9 @@ The currently active working groups are:
 - [Autoware Architecture working group](Autoware-Architecture-Working-Group)
 - [Autoware Mapping working group](Autoware-Mapping-Working-Group)
 - [Autoware API working group](Autoware-API-Working-Group)
+- [Planning & Control working group](Autoware-Planning-Control-Working-Group)
+- [Sensing & Perception API working group](Autoware-Sensing-Perception-Working-Group)
+
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
 A working group may be reactivated if its topics begin swamping another working group's time.
