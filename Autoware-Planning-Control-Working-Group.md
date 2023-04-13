@@ -23,7 +23,7 @@ Planning & Control Working Group has divided its goals into 4 categories ....
 - 
 
 # Meeting minutes
-See the discussions with the [Meeting:planning_control](https://github.com/autowarefoundation/autoware/labels/Meeting%3A%20planning_control_wg) label 
+See the discussions with the [Meeting:planning_control](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+planning_control_wg%22) label 
 
 
 </details>
