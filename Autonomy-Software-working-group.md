@@ -47,7 +47,7 @@ The Software working group drives development of Autoware.Universe to achieve th
 
 
 # Meeting minutes
-See the discussions with the [Meeting:as_wg](https://github.com/autowarefoundation/autoware/discussions/categories/working-group-meetings?discussions_q=category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+software_wg%22) label 
+See the discussions with the [Meeting:as_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+software_wg%22) label 
 
 <details>
 <summary>Archived Meeting minutes from Gitlab</summary>
