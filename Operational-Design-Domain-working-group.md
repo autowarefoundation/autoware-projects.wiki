@@ -153,23 +153,14 @@ The goals of the Operational Design Domain Working Group are:
 
 ## Weekly meeting information
 
-ODD WG meetings are held in the following two patterns flipping every month.
+* ODD WG meetings are held in the following single time slot. **[new]**
 
-- [Pattern A] for odd numbered month
-    - 3:00pm, Monday (PDT) / 2:00pm, Monday (PST)
-    - 6:00pm, Monday (EDT) / 5:00pm, Monday (EST)
-    - 0:00am, Tuesday (CEST) Poland/South Africa time
-    - 1:00am, Tuesday (TRT) Turkey time
-    - 6:00am, Tuesday (CST) Taiwan time
-    - 7:00am, Tuesday (JST)
-
-- [Pattern B] for even numbered month
-    - 7:00am, Monday (PDT) / 6:00am, Monday (PST)
-    - 10:00am, Monday (EDT) / 9:00am, Monday (EST)
-    - 4:00pm, Monday (CEST) Poland/South Africa time
+    - 7:00am, Monday (PDT) / 6:00am, Monday (PST) US Pacific Time
+    - 10:00am, Monday (EDT) / 9:00am, Monday (EST) US Eastern Time
+    - 4:00pm, Monday (CEDT) / 3:00pm, Monday (CEST) Poland time
     - 5:00pm, Monday (TRT) Turkey time
     - 10:00pm, Monday (CST) Taiwan time
-    - 11:00pm, Monday (JST)
+    - 11:00pm, Monday (JST) Japan Time
 
 To receive calendar invites to the working group's meetings, join the Operational Design Domain working group's [meeting invite group](https://groups.google.com/a/autoware.org/d/forum/operational-design-domain-working-group-meeting-invitations). Being a member of this group will ensure you receive calendar invites for all working group meetings. However you do not need to be a member of this group to participate in meetings or working group activities.
 
