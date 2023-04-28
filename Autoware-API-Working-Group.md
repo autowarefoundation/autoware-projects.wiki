@@ -3,7 +3,7 @@ Autoware API WG is .....
 # Working group leaders
 
 - David Cole (Danlaw Inc)
-- Leader
+- Daniel ()
 
 # Working group goals
 
