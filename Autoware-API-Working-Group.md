@@ -2,25 +2,31 @@ Autoware API WG is .....
 
 # Working group leaders
 
-- Leader
+- David Cole (Danlaw Inc)
 - Leader
 
 # Working group goals
 
-Mapping Working Group has divided its goals into 4 categories ....
+API Working Group has divided its goals into 4 categories ....
 
 ## Short-Term Goals
-- 
-
+- Identify the V2X requirements that must be applicable to the Autonoumous software 
+- Create and Define the APIs for these requirements 
+- Identify the Infotainment requirements that must be applicable to the Autonoumous software 
+- Create and Define the APIs for these requirements 
 
 ## Mid-Term Goals
-- 
+- Implement the V2X APIs in AUTOWARE 
+- Implement the V2X APIs in a V2X product 
+- Test and Verify the V2X APIs 
 
 ## Long-Term Goals
-- 
+- Implement the Infotainment APIs in AUTOWARE 
+- Implement the Infotainment APIs in a V2X product 
+- Test and Verify the Infotainment APIs 
 
 ## Future Work
-- 
+- Standardize these APIs across various other foundations like COVESA, MIH etc. 
 
 # Meeting minutes
 See the discussions with the [Meeting:api_wg](https://github.com/autowarefoundation/autoware/labels/Meeting%3A%20api_wg) label 
