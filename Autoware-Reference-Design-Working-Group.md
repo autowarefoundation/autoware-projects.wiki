@@ -4,6 +4,13 @@ The Reference Design  WG is responsible to drive AWF toward a reference Electric
 - Daniel Chi-Sheng SHIH (National Taiwan University)
 - Stephen Li (AutoCore)
 
+# Scope of the WG
+
+The scope of this WG covers the architecture, OS/RTOS, and middleware to address requirements for Auto and Safety. 
+![WGScopeOverview](https://github.com/autowarefoundation/autoware-projects/assets/1097884/193d4362-673c-4ed7-af40-2de67e32bdae)
+
+This WG will collaborate with other WGs to enable Software-Defined Vehicles. In particular, the WG will collaborate with Open AD Kit WG and API WG much more closely. 
+
 # Working group goals
 
 The reference AD WG can get off the ground quicker by setting minimal viable outputs.
