@@ -4,7 +4,6 @@ The Reference Design  WG is responsible to drive AWF toward a reference Electric
 - Daniel Chi-Sheng SHIH (National Taiwan University)
 - Stephen Li (AutoCore)
 
-
 # Working group goals
 
 The reference AD WG can get off the ground quicker by setting minimal viable outputs.
@@ -27,7 +26,9 @@ The reference AD WG can get off the ground quicker by setting minimal viable out
 The reference AD WG will coordinate with other WGs
 
 # Repository:
-Find all the design documents at [doc repo](https://github.com/autowarefoundation/RefDesignWG)
+- [Home page](https://github.com/autowarefoundation/RefDesignWG/wiki/) of the WG
+- Find all the design documents at [doc repo](https://github.com/autowarefoundation/RefDesignWG)
+
 
 # Meeting minutes
 See the discussions with the [Meeting:reference_design_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+reference_design_wg%22) label 
