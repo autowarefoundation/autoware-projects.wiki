@@ -1,26 +1,30 @@
-Autoware Reference Design WG is .....
+The Reference Design  WG is responsible to drive AWF toward a reference Electric and Electronic Architecture for autonomous mobility platforms. The WG can come up with a reference platform that is best suited to run Autoware Core or extended to run Autoware Universe.
 
 # Working group leaders
+- Daniel Chi-Sheng SHIH (National Taiwan University)
+- Stephen Li (AutoCore)
 
-- Leader
-- Leader
 
 # Working group goals
 
-Reference Design Working Group has divided its goals into 4 categories ....
+The reference AD WG can get off the ground quicker by setting minimal viable outputs.
 
-## Short-Term Goals
-- 
+## Short-Term Goals (Within the first year, i.e., 2023-May to 2024-April)
+- With the help of participants who had a good experience with automotive hardware, arrive at an E/E Architecture that can support Autoware Core on an existing target demo vehicle.
 
+## Long-Term Goals (in a time span of two years, i.e., mid of 2025)
+- Examine the approaches of domain controller architecture and zonal architecture, and propose how or if Autoware should be configured to handle both architecture trends.
 
-## Mid-Term Goals
-- 
-
-## Long-Term Goals
-- 
+## Expected participants:
+- Autoware developers
+- Leading sensor suppliers who had experience on a physical vehicle and datasets collected for their sensors that can be shared for simulation testing or training
+- SoC/ECU suppliers
 
 ## Future Work
-- 
+- Initial draft of demo E/E Architecture by June 2023
+- The reference platform is an abstraction of the EEA, and with a demonstration Autoware running on a physical demo vehicle by December 2023
+
+The reference AD WG will coordinate with other WGs
 
 # Repository:
 Find all the design documents at [doc repo](https://github.com/autowarefoundation/RefDesignWG)
