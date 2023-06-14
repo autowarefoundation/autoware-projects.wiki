@@ -3,7 +3,7 @@ Autoware API WG is .....
 # Working group leaders
 
 - David Cole (Danlaw Inc)
-- Daniel (National Taiwan University/Tier IV)
+- Daniel SHIH (National Taiwan University/Tier IV)
 
 # Working group goals
 
