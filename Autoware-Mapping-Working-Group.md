@@ -15,7 +15,7 @@ Mapping Working Group has divided its goals into 4 categories w.r.t. their prior
 
 ## Short-Term Goals
 
-- Comparison of the ready open source tools and choosing or preferring a tool and giving support for one tool and creating tutorial [map documentation](https://autowarefoundation.github.io/autoware-documentation/main/how-to-guides/creating-maps-for-autoware/#creating-a-point-cloud-map)
+- Comparison of the ready open source tools and choosing or preferring a tool and giving support for one tool and creating tutorial [map documentation](https://autowarefoundation.github.io/autoware-documentation/main/how-to-guides/integrating-autoware/creating-maps/)
 - Creating documentation for software and hardware tested/used by members as a reference to update the architecture page accordingly. [map architecture](https://autowarefoundation.github.io/autoware-documentation/main/design/autoware-architecture/map/)
 
 - Add geo-referencing to NDT Mapping (any other open source tool) so that separate maps could be added to each other to create large area point cloud maps
