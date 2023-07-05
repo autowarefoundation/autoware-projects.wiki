@@ -11,7 +11,7 @@ The WG is open to anyone who wants to contribute and learn AV mapping technologi
 
 # Working group goals
 
-Mapping Working Group has divided its goals into 4 categories w.r.t. their priorities to be developed as Short, Mid, Long & Strech Goals. The mapping WG proposal presentation could be viewed here: [Mapping-WG Proposal](https://docs.google.com/presentation/d/1gWsj48LfvQ-2bYiqZlUNW5OSlGziUtGWsZcHMyncTXQ/edit#slide=id.g14643629316_0_132).
+Mapping Working Group has divided its goals into 4 categories w.r.t. their priorities are to be developed as Short, Mid, Long & Strech Goals. The mapping WG proposal presentation could be viewed here: [Mapping-WG Proposal](https://docs.google.com/presentation/d/1gWsj48LfvQ-2bYiqZlUNW5OSlGziUtGWsZcHMyncTXQ/edit#slide=id.g14643629316_0_132).
 
 ## Short-Term Goals
 
@@ -24,7 +24,7 @@ Mapping Working Group has divided its goals into 4 categories w.r.t. their prior
 ## Mid-Term Goals
 - Test the calibration techniques of IMU-Camera-Lidar, further develop or use the techniques for mapping
 [Related Issue](https://github.com/orgs/autowarefoundation/discussions/2727)
-- Remove all the vehicles & pedestrians from the point cloud map using perception
+- Remove all the vehicles & pedestrians from the point cloud map using the perception
     - [Dynamic point remover](https://github.com/irapkaist/removert) 
     - [4DMOS](https://github.com/PRBonn/4DMOS)
 - Add camera feature-based mapping & localization techniques
@@ -46,7 +46,7 @@ Mapping Working Group has divided its goals into 4 categories w.r.t. their prior
 - Detect HD-Map changes on the move
 
 # Meeting minutes
-See the discussions with the [Meeting:mapping_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+mapping_wg%22) label 
+See the discussions with the [Meeting:localization_mapping_wg](https://github.com/orgs/autowarefoundation/discussions?discussions_q=is%3Aopen+label%3A%22Meeting%3A+localization_mapping_wg%22) label 
 
 
 </details>
