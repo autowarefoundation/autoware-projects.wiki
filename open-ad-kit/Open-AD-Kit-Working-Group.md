@@ -1,42 +1,44 @@
 # Open AD Kit Working Group
 
-Inspired by [Scalable Open Architecture For Embedded Edge’s (SOAFEE)](https://soafee.io/) take on how to enable the Software Defined Vehicle (SDV), Open Autonomous Drive Kit (Open AD Kit) aims to democratize autonomous drive (AD) systems by bringing the cloud and edge closer together. In doing so, Open AD Kit will lower the threshold for developing and deploying the Autoware software stack.
+Inspired by [Scalable Open Architecture For Embedded Edge’s (SOAFEE)](https://soafee.io/) take on how to enable the Software Defined Vehicle (SDV), Open Autonomous Drive Kit (Open AD Kit) aims to democratize autonomous drive systems (ADS) by bringing the cloud and edge closer together. In doing so, Open AD Kit will lower the threshold for developing and deploying the Autoware software stack.
 
 ## Working Group Leaders
 
-- Armağan Arslan (LeoDrive.ai)
+- Oğuz Kağan Öztürk (Leo Drive)
 - David Walmroth (Ann Arbor Autonomous Vehicle Group)
 
 <details>
 <summary>Former leaders</summary>
 
+- Armağan Arslan (Leo Drive)
 - Matt Spencer (Arm)
 </details>
 
 ## Vision
 
-Accelerate software defined vehicle trend by adopting and extending cloud native technology whilst creating a one stop shop of secure autonomous drive modules that can be used across commercial, ecosystem and research applications.
+Accelerate the SDV trend by adopting and extending cloud native technology whilst creating a one stop shop of autonomous drive modules that can be used across commercial, ecosystem and research applications.
 
 ## Mission
 
-Deliver a cloud-native workflow which delivers containerised components for autonomous solutions utilising modern software defined methodologies.  Open AD Kit will provide a starter kit to enable the ecosystem to bootstrap adoption of cloud native paradigms for developing secure, safe, composable and updateable automotive applications in the cloud which are then deployable to the automotive edge.
+Deliver a cloud-native workflow which delivers virtualized components for autonomous solutions utilizing modern software defined methodologies. Open AD Kit will provide a starter kit to enable the ecosystem to bootstrap adoption of cloud native paradigms for developing composable and updateable automotive applications in the cloud which are then deployable to the automotive edge.
 
 ## Working Group Goals
 
 The Open AD Kit working group's main goals are to:
-- Introduce modern cloud-native development methodologies in Autoware's CI/CD
+- Introduce modern cloud-native development methodologies in the Autoware software stack and CI/CD
 - Add virtualization in the software stack
-    - Use a hypervisor to run multiple VMs with the required OS 
-    - Enable applications to be deployed in a container environment
+    - Use a hypervisor to run multiple VMs with the desired OS 
+    - Enable applications to be deployed in a containerized environment
 - Deploy Autoware as a microservices architecture
-    - Enable deployment both in the cloud and at the edge
+    - Enable ease of deployment both in the cloud and at the edge
     - Use a mixed-critical aware orchestrator to manage containers
-- Provide a consistent production environment in which to deploy Autoware by leveraging [Edge Workload Abstraction and Orchestration Layer (EWAOL)](https://ewaol.sites.arm.com/meta-ewaol/overview.html), a hardware-agnostic custom Linux distro built using Yocto
+- Provide a consistent production environment in which to deploy Autoware by leveraging [Edge Workload Abstraction and Orchestration Layer (EWAOL)](https://ewaol.sites.arm.com/meta-ewaol/overview.html), a hardware-agnostic custom Linux distribution built using Yocto
 
 ### Benefits of Open AD Kit
 - Developers will be able to include their software alongside Autoware
 - Ease of deployment of Autoware in a production environment
-- Reduce the need to test at the edge, as testing will be moved into the cloud
+- Reduce the need to test at the edge, as testing will be moved into the cloud,
+  - Also referred to as "shift-left testing"
 
 ### Open AD Kit Architecture
 
@@ -46,8 +48,8 @@ The Open AD Kit working group's main goals are to:
 
 ![AWF_OpenADKit-ReferenceDesign drawio](https://user-images.githubusercontent.com/63835446/172755493-ab693dcd-c8e3-469c-a5f9-95fff2db5b3f.png)
 
-- Autonomous Driving System (ADS) means a system installed in an autonomous vehicle
-- DevOps platform supports the ADS during its development and operation stages
+- Autonomous Driving System (ADS) refers to a system installed in an autonomous vehicle which is capable of driving the vehicle without a driver
+- DevOps platform supports the ADS during its development, testing and production stages
 - Reference Design is a design document that exhibits the architecture of ADS and a usage guideline of DevOps Platform
 - Open AD Kit implements software tools and data pipelines of DevOps platform, provides hardware and system software, and supports Autoware
 
@@ -55,17 +57,22 @@ The Open AD Kit working group's main goals are to:
 
 The Open AD Kit working group does not develop new ADS features.
 
-## Current Activities
+## Activities
 
-### Overview
-- Planning the scope of Open AD Kit 2.0
-- Adding new features to Autoware's CI/CD to enable a multi-container build pipeline
+### Overview On-going
+- Adding new features to Autoware's CI/CD
+  - Schema and parameter files testing through GitHub actions
+  - Reducing the development environment (DE) container size
+  - Enable a multi-stage container build pipeline
 - Listing ROS packages and dependencies for each of Autoware's main components (Sensing, Localization, Mapping, Perception, Planning, Control, DBW interface)
 - DevOps Dojo: ROS Node Configuration - see [step-by-step instructions](https://docs.google.com/document/d/10DQezFZ0XAjO2S0IG_6O36p1WhZI7be68QRhNirzdac/edit#heading=h.z8xipsmunki6) for more details
 
 Refer to the [Open AD Kit project page](https://github.com/orgs/autowarefoundation/projects/6) for the status of on-going tasks.
 
-### Autoware and Open AD Kit roadmap
+### Overview Past
+- Planning the scope of Open AD Kit 2.0
+
+### Autoware roadmap
 
 - The ultimate goal is to achieve a Robotaxi MaaS platform:
   - Level 4 autonomous driving in dense urban environments.
