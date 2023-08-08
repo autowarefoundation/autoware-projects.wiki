@@ -61,6 +61,7 @@ The Open AD Kit working group does not develop software features.
 - Planning the scope of Open AD Kit 2.0
 - Adding new features to Autoware's CI/CD to enable a multi-container build pipeline
 - Listing ROS packages and dependencies for each of Autoware's main components (Sensing, Localization, Mapping, Perception, Planning, Control, DBW interface)
+- DevOps Dojos - see [contributors guide](https://docs.google.com/document/d/10DQezFZ0XAjO2S0IG_6O36p1WhZI7be68QRhNirzdac/edit#heading=h.z8xipsmunki6)
 
 Refer to the [Open AD Kit project page](https://github.com/orgs/autowarefoundation/projects/6) for the status of on-going tasks.
 
