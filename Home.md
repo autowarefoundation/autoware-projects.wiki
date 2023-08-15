@@ -79,7 +79,7 @@ The currently active working groups are:
 - [Racing working group](Racing-working-group)
 - [Open AD Kit working group](Open-AD-Kit-working-group)
 - [Autoware Architecture working group](Autoware-Architecture-Working-Group)
-- [Mapping working group](Autoware-Mapping-Working-Group)
+- [Localisation & Mapping working group](Autoware-Mapping-Working-Group)
 - [API working group](Autoware-API-Working-Group)
 - [Planning & Control working group](Autoware-Planning-Control-Working-Group)
 - [Sensing & Perception working group](Autoware-Sensing-Perception-Working-Group)
