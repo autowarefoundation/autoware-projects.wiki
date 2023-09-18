@@ -104,9 +104,8 @@ From March 10th 2022 onward, meeting minutes can be found in GitHub discussions 
 </details>
 
 ## How to Participate
-The Open AD Kit working group meets every week on a rotating schedule as follows:
-- Even months: Wednesday 10pm UTC
-- Odd months: Wednesday 3pm UTC
+The Open AD Kit working group meets every week:
+- Wednesday 1pm UTC
 
 For meeting information, see the [Autoware Foundation event calendar](https://calendar.google.com/calendar/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30%40group.calendar.google.com&ctz=Asia%2FTokyo) for when upcoming meetings will be held. 
 
