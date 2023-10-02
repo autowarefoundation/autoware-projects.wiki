@@ -4,6 +4,7 @@
   - [Autonomy hardware working group](autonomy-hardware-working-group)
   - [Operational Design Domain working group](operational-design-domain-working-group)
   - [Simulation working group](Simulation-working-group)
+    - [Autoware and AWSIM verification](Autoware---AWSIM-verification)
   - [Racing working group](Racing-working-group)
   - [Open AD Kit working group](Open-AD-Kit-working-group)
   - [Autoware Architecture working group](Autoware-Architecture-Working-Group)
