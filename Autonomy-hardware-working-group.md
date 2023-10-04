@@ -1,3 +1,5 @@
+THIS WG WAS MERGED WITH THE OPEN AD KIT WG. 
+
 The Autonomy Hardware working wroup is responsible for the definition of hardware platforms capable of running Autoware Software. It is a forum for aligning partners, providing information to the community and documenting existing platforms. This working group is open to anyone, including those who are not members of the Autoware Foundation.   
 
 Welcome !
