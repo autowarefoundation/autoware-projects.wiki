@@ -22,7 +22,8 @@ The goals of the Operational Design Domain Working Group are:
 
 # Achievements since July, 2020
 
-- Identified [AWF document which describes the importance of ODD based development](https://drive.google.com/drive/folders/1nhHGuTkLIvmGyuD9dJpy-iqtxIodjwdn). 
+- Identified [AWF document which describes the importance of ODD based development](https://drive.google.com/drive/folders/18n6Pcu6KG8ifLQbg1jCbL3NnPNWvO0DV
+). 
 - Literature search for ODD definition and its process.
     - One of the most important literatures was [A Framework for Automated Driving System Testable Cases and Scenarios](https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/documents/13882-automateddrivingsystems_092618_v1a_tag.pdf).
 - Designed [ODD for Cargo Delivery and AVP](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006), for comparison.
