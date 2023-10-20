@@ -1,7 +1,10 @@
 # Operational Design Domain working group
 
-- The Operational Design Domain Working Group is responsible for defining the Operational Design Domain (ODD) and its scenarios.
-- “Building-to-building transport of cargo that will include indoor travel” was selected by TSC as the next ODD to work on.
+- The Operational Design Domain Working Group is responsible for defining the Operational Design Domain (ODD), use cases and scenarios.
+- The group has been working on the following ODDs and use cases.
+    - Building-to-building transport of cargo that will include indoor travel (2020)
+    - Public road bus transportation (2021-2022)
+    - Use cases based on the collective feature/task list by AWf working groups (2023)  
 
 # Working group leaders
 
@@ -25,9 +28,9 @@ The goals of the Operational Design Domain Working Group are:
 - Identified [AWF document which describes the importance of ODD based development](https://drive.google.com/drive/folders/18n6Pcu6KG8ifLQbg1jCbL3NnPNWvO0DV). 
 - Literature search for ODD definition and its process.
     - One of the most important literatures was [A Framework for Automated Driving System Testable Cases and Scenarios](https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/documents/13882-automateddrivingsystems_092618_v1a_tag.pdf).
-- Designed [ODD for Cargo Delivery and AVP](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006), for comparison.
+- Designed [ODD for Cargo Delivery and AVP](https://docs.google.com/spreadsheets/d/1MzewAaauy1v3se8xKYj8uyPBUKRZxL_XYb63SSU69j4/edit#gid=2106477006), for comparison.
 - [Compared scenario description formats](https://docs.google.com/spreadsheets/d/1T974NPZdB3g_ntaWnyAGHQiUhEPUSz8y_QmGqenBo0Q/edit#gid=0).
-- Reached consensus on the [simulation road map](https://drive.google.com/drive/folders/1Lwph7vy89VrDYP1x_wSS1KphEqRfP1w6) and the usage in cargo delivery development.
+- Reached consensus on the [simulation road map](https://drive.google.com/drive/folders/1bNtKvfjyZ24-dMjkzfqlRZ5RpNI9-neh) and the usage in cargo delivery development.
     - First step : Adopt Tier IV's GUI scenario editor, test runner, and planning simulator.
         - Tier IV format is based on OpenScenario 1.0 with some enhancements.
         - These tools are being made open sourced for use in Autoware community.
