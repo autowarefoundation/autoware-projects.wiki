@@ -1,12 +1,9 @@
 # Operational Design Domain working group
 
 - The Operational Design Domain Working Group is responsible for defining the Operational Design Domain (ODD), use cases and scenarios.
-- The group has been working on the following ODDs and use cases.
-    - Building-to-building transport of cargo that will include indoor travel (2020)
-    - Public road bus transportation (2021-2022)
-    - Use cases based on the collective feature/task list by AWf working groups (2023)  
+- The group has been working on the following ODDs and use cases for Autoware.
 
-# Working group leaders
+# Working group leader(s)
 
 - @Igata-ctrl Hiroshi IGATA (TIER IV)
 
@@ -41,20 +38,24 @@ The goals of the Operational Design Domain Working Group are:
 - Designed [ODD for public road bus service](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006).
 - Listed 100+ use cases and created machine readable scenarios from [the use case list](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt).
 - The created scenarios have been uploaded to the CI/CD pipeline and being used for development of Autoware universe for public road bus ODD.
+- Started discussion for the use cases based on the collective feature/task list by AWF working groups (2023).  
 
 # Scenario Tool Summary
 
-* [CI/CD pipeline] cloud
-    - For the official Autoware Foundation projects like Cargo Delivery and Public Road Bus
-    - [The user guide](https://drive.google.com/drive/folders/1axmfeoi3jfERe21H3Ghd9Dgw5w5vQ2sj) is available in the ODD working group Google Drive
-    - As it consumes AWS resource, the (batch) execution of the scenario simulation is managed by the ASWG lead.
+* [CI/CD pipeline (Autoware Evaluator)]
+    - Cloud-based DevOps system for Autoware 
+    - For the official Autoware Foundation ODD projects like Cargo Delivery and Public Road Bus
+    - [The user guide](https://docs.web.auto/en/user-manuals/evaluator/introduction) is available in the ODD working group Google Drive.
+    - The GUI Scenario Editor is integrated with the Evaluator.
+    - As it consumes AWS resource, the (batch) execution of the scenario simulation is managed by the ODD and ODD WG leads.
 
-* [Scenario testing framework] local
-    * For all projects 
-    * [The documentation of the Scenario Testing Framework](https://tier4.github.io/scenario_simulator_v2-docs/) (open sourced from Tier IV) is on GitHub
-        * [The GUI Scenario editor](https://scenario.tier4.jp/scenario_editor/restricted/). (You can create and export scenarios with this web interface.)
-(You can test run (preview) the scenarios you created and exported using the scenario editor.)
-        * Newer tutorials are available [here](https://github.com/tier4/scenario_simulator_v2/tree/master/docs/tutorials).
+* [Scenario simulator v2]
+    * On premise, stand alone scenario simulation tool 
+    * For any Autoware project 
+    * [The documentation](https://tier4.github.io/scenario_simulator_v2-docs/) (open sourced from Tier IV) is on GitHub
+    * [The GUI Scenario editor](https://docs.web.auto/en/user-manuals/scenario-editor/introduction) is available.
+        - You can create and export scenarios with this web interface.
+        - You can test run the scenarios you created and exported using the scenario editor.
 
 # Meeting minutes
 
