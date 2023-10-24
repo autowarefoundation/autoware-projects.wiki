@@ -42,20 +42,26 @@ The goals of the Operational Design Domain Working Group are:
 
 # Scenario Tool Summary
 
-* [CI/CD pipeline (Autoware Evaluator)]
-    - Cloud-based DevOps system for Autoware 
-    - For the official Autoware Foundation ODD projects like Cargo Delivery and Public Road Bus
-    - [The user guide](https://docs.web.auto/en/user-manuals/evaluator/introduction) is available in the ODD working group Google Drive.
-    - The GUI Scenario Editor is integrated with the Evaluator.
-    - As it consumes AWS resource, the (batch) execution of the scenario simulation is managed by the ODD and ODD WG leads.
+* [Autoware Evaluator (CI/CD pipeline)]
+    - Cloud based DevOps (integration of the development tools including the scenario editor and the scenario simulator below)
+    - A product from TIER IV and offered for the official Autoware Foundation projects like Cargo Delivery and Public Road Bus, etc.
+    - [The user guide](https://docs.web.auto/en/user-manuals/evaluator/introduction) is available TIER IV document site
+    - As it consumes AWS resource, the (batch) weekly execution of the scenario simulation is managed by the Software/ODD WG leads
 
-* [Scenario simulator v2]
-    * On premise, stand alone scenario simulation tool 
-    * For any Autoware project 
-    * [The documentation](https://tier4.github.io/scenario_simulator_v2-docs/) (open sourced from Tier IV) is on GitHub
-    * [The GUI Scenario editor](https://docs.web.auto/en/user-manuals/scenario-editor/introduction) is available.
-        - You can create and export scenarios with this web interface.
-        - You can test run the scenarios you created and exported using the scenario editor.
+* [Scenario Simulator V2 (Scenario testing framework)]
+    - Stand alone scenario simulation tool
+    - An OSS from TIER IV freely available for any Autoware developer/researcher
+    - [The documentation of the Scenario Testing Framework](https://tier4.github.io/scenario_simulator_v2-docs/) (open sourced from Tier IV) is on GitHub
+
+* [The GUI Scenario editor](https://scenario.ci.tier4.jp/)
+    - Web based GUI scenario editor freely available from TIER IV
+    - You can create and export scenarios with this web interface
+    - [The user guide](https://docs.web.auto/en/user-manuals/scenario-editor/introduction) is available TIER IV document site
+
+* [TIER IV account]
+    - The working group members who are interested in creating and testing scenarios are advised to create a free TIER IV account [here](https://account.tier4.jp/).
+    - Once you have created your account, please let @Igata-ctrl know the (long) User ID which appears on your login page. After @Igata-ctrl registered you to the AWF group in the Evaluator (CI/CD pipeline), you can go to [AWF Autoware Evaluator page](https://evaluation.tier4.jp/evaluation/reports?project_id=awf) to see the simulation results, create/edit scenarios, etc.
+     - If you already have a TIER IV account, your 4-digit User ID continues to work, so you do not need to register to TIER IV account again.
 
 # Meeting minutes
 
