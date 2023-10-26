@@ -3,7 +3,7 @@ The Racing Working Group was established to lead the development of the integrat
 # Working group leaders
 
 * [Christian John](https://www.linkedin.com/in/christianjohn1/) (Tier.IV)
-* [Zhijie Qiao](https://www.linkedin.com/in/zhijie-qiao-876b1514a/) (Autoware CoE @ UPenn)
+* [Po-Jen Wang](https://www.linkedin.com/in/pojen-wang/) (Autoware CoE @ UPenn)
 
 # Working group goals
 
