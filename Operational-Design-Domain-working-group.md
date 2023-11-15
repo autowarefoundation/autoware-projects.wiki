@@ -1,6 +1,7 @@
 # Operational Design Domain working group
 
 - The Operational Design Domain Working Group is responsible for defining the Operational Design Domain (ODD), use cases and scenarios.
+- ODD use cases specify where and how Autoware can operate.
 - The group has been working on the following ODDs and use cases for Autoware.
 
 # Working group leader(s)
