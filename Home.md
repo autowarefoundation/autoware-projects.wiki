@@ -78,7 +78,7 @@ The currently active working groups are:
 - [Racing working group](Racing-working-group)
 - [Autonomy hardware working group](autonomy-hardware-working-group) (was merged with the Open AD Kit WG)
 - [Open AD Kit working group](Open-AD-Kit-working-group)
-- [Autoware Architecture working group](Autoware-Architecture-Working-Group)
+- [Autoware Architecture working group](Autoware-Architecture-Working-Group) (currently on pause)
 - [Localisation & Mapping working group](Autoware-Mapping-Working-Group)
 - [API working group](Autoware-API-Working-Group)
 - [Planning & Control working group](Autoware-Planning-Control-Working-Group)
