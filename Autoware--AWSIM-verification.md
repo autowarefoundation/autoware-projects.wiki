@@ -18,5 +18,5 @@ The scenarios are available in (link to repo) [WIP]
 For tests purposes is used
 - [Autoware](https://github.com/autowarefoundation/autoware/tree/awsim-stable) on `awsim-stable` branch
 - [AWSIM](https://github.com/tier4/AWSIM) on `main` branch
-- [Nishinjuku map](https://github.com/tier4/AWSIM/releases/download/v1.2.0/nishishinjuku_autoware_map.zip)
+- [Nishinjuku map](https://github.com/tier4/AWSIM/releases/download/v1.1.0/nishishinjuku_autoware_map.zip)
 
