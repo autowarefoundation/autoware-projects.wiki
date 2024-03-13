@@ -25,7 +25,7 @@ The WG is open to anyone who wants to contribute and learn about AV sensing and 
 - [Goals](https://docs.google.com/presentation/d/1MujD8dof3Qci6A9eH6-J_feQ3D7iI4OcTd4Ey3iTL6c/edit?usp=drive_link)
 
 # Meeting minutes
-See the discussions with the [meeting:perception-sensing-wg](https://github.com/orgs/autowarefoundation/discussions?discussions_q=label%3Ameeting%3Aperception-sensing-wg) label.
+See the discussions with the [meeting:sensing-perception-wg ](https://github.com/orgs/autowarefoundation/discussions?discussions_q=label:meeting:sensing-perception-wg) label.
 
 
 </details>
