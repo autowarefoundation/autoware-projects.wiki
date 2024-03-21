@@ -45,7 +45,7 @@ Requirements for metrics :
 
 # Meeting minutes
 
-See the discussions with the [Meeting:simulation_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+simulation_wg%22) label for the latest meeting minutes.  
+See the discussions with the [meeting:simulation-wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22meeting%3Asimulation-wg%22+) label for the latest meeting minutes.  
 
 
 - [2022/01/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/214)
