@@ -1,7 +1,7 @@
 The Safety Assurance  WG is responsible to drive AWF toward...
 
 # Working group leaders
-- Rodrigo Queiroz (Huawei)
+- Mohammad Musa (Deepen AI)
 - Junfeng Zhao (Arizona State University)
 
 # Scope of the WG
