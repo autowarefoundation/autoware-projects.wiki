@@ -15,18 +15,25 @@ This WG will collaborate with other WGs to enable safety assured vehicles. In pa
 The Safety Assurance WG goals are as follows:
 
 ## Short-Term Goals (current ongoing work)
-- Goal 
-- Goal 
-- Goal
+- Align with all team members on top of mind and how they can contribute
+- Start engaging with WMG / Safety Pool Database for Autoware CICD pipeline 
+- Agree on roadmap to achieve long term goals 
+- Work with at least one commercial partner 
+
 
 ## Long-Term Goals (next 1-2 years)
-- Goal
-- Goal
-- Goal
+- Establish a framework for quantifying and evaluating the safety of autonomous systems in a transparent manner
+- Enable apples to apples comparison of safety metrics across different systems 
+- Work towards a framework to have universal safety metrics that can apply across ODDs while also allowing for ODD specific customizations. 
+- Work with at least 3 commercial partners on an ongoing basis
+
 
 ## Future Work
-- A
-- B
+- Compare safety assurance implications for 
+* > LLM/Transformer based AV stacks
+* > End to end AV stacks like Tesla FSD 12.x, Wayve & Waabi 
+* > Traditional AV stacks like Waymo, Cruise, Zoox 
+
 
 # Repository
 - Github [Project Page](https://github.com/orgs/autowarefoundation/projects/30) of the WG
