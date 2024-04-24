@@ -30,9 +30,9 @@ The Safety Assurance WG goals are as follows:
 
 ## Future Work
 - Compare safety assurance implications for 
-* > LLM/Transformer based AV stacks
-* > End to end AV stacks like Tesla FSD 12.x, Wayve & Waabi 
-* > Traditional AV stacks like Waymo, Cruise, Zoox 
+> * > LLM/Transformer based AV stacks
+> * > End to end AV stacks like Tesla FSD 12.x, Wayve & Waabi 
+> * > Traditional AV stacks like Waymo, Cruise, Zoox 
 
 
 # Repository
