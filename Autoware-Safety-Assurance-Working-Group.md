@@ -19,16 +19,20 @@ The Safety Assurance WG goals are as follows:
 - Start engaging with WMG / Safety Pool Database for Autoware CICD pipeline 
 - Agree on roadmap to achieve long term goals 
 - Work with at least one commercial partner 
-
+- Hold an annual research workshop around Safety of ADAS/AV systems 
 
 ## Long-Term Goals (next 1-2 years)
 - Establish a framework for quantifying and evaluating the safety of autonomous systems in a transparent manner
+- Impact the standardization of safety across the globe (such as ISO NWIP8800)
 - Enable apples to apples comparison of safety metrics across different systems 
 - Work towards a framework to have universal safety metrics that can apply across ODDs while also allowing for ODD specific customizations. 
 - Work with at least 3 commercial partners on an ongoing basis
 
 
 ## Future Work
+- Evaluate different strategies for a safety monitoring system
+> * > Evaluate state of the art 
+
 - Compare safety assurance implications for 
 > * > LLM/Transformer based AV stacks
 > * > End to end AV stacks like Tesla FSD 12.x, Wayve & Waabi 
