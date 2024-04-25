@@ -38,7 +38,7 @@ The reference AD WG will coordinate with other WGs
 
 
 # Meeting minutes
-See the discussions with the [Meeting:reference_design_wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3A%22Meeting%3A+reference_design_wg%22) label 
+See the discussions with the [meeting:reference-design-wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=label%3Ameeting%3Areference-design-wg+category%3A%22Working+group+meetings%22) label 
 
 
 </details>
