@@ -1,4 +1,4 @@
-Autoware API WG is .....
+Autoware API WG focuses on V2X related technologies.
 
 # Working group leaders
 
@@ -6,8 +6,6 @@ Autoware API WG is .....
 - Huei-Ru Tseng (ITRI)
 
 # Working group goals
-
-API Working Group has divided its goals into 4 categories ....
 
 ## Short-Term Goals
 - Identify the V2X requirements that must be applicable to the Autonoumous software 
