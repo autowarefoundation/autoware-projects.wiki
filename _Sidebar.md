@@ -2,6 +2,7 @@
 - Working Groups
   - [Autonomy software working group](autonomy-software-working-group)
   - [Autonomy hardware working group](autonomy-hardware-working-group)
+  - [Privately Owned Vehicles working group](https://github.com/autowarefoundation/autoware-projects/wiki/Privately-Owned-Vehicles-%E2%80%90-Work-Group)
   - [Operational Design Domain working group](operational-design-domain-working-group)
   - [Simulation working group](Simulation-working-group)
     - [Autoware and AWSIM verification](Autoware--AWSIM-verification)
