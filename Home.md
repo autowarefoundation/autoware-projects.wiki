@@ -85,6 +85,7 @@ The currently active working groups are:
 - [Sensing & Perception working group](Autoware-Sensing-Perception-Working-Group)
 - [Reference Design working group](Autoware-Reference-Design-Working-Group)
 - [Safety Assurance working group](Autoware-Safety-Assurance-Working-Group)
+- [Privately Owned Vehicles working group](Privately-Owned-Vehicles-Working-Group)
 
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
