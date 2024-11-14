@@ -5,7 +5,7 @@ The WG members mainly work with the modules under Autoware to improve the perfor
 # Working group leaders
 
 - Takamasa Horibe
-- Mehmet Dogru (mdogru@leodrive.ai)
+- Maxime Clement
 
 # Working group goals
 
