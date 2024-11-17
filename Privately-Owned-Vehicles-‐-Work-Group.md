@@ -2,7 +2,7 @@
 Muhammad Zain Khawaja - Senior Tech Lead at Autoware Foundation
 
 # Scope of the Work Group
-This work group aims to develop technologies for autonomous driving functions of privately owned vehicles. The technology focus is for hands-off, eyes-off autonomy (SAE L3 and above), primarily on highways. 
+This work group aims to develop technologies for autonomous driving functions of privately owned vehicles. The technology focus is for hands-off, eyes-off autonomy (SAE L3 and above), primarily on highways. Please visit the [Github repository](https://github.com/autowarefoundation/autoware.privately-owned-vehicles) of this project to learn more.
 
 # Goal of the Work Group
 The goal of this work group is to develop technology along a path to production, in a way that it can eventually be integrated as an automotive grade product within the automotive supply chain and power OEM autonomous driving applications. The technology stack will rely upon a vision-first approach, supplemented by 4D Radar and without any reliance on LIDAR of 3D High Definition Maps.
