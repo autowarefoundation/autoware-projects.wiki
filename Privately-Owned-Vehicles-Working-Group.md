@@ -14,7 +14,7 @@ The work group aims to build a demo-ready proof of concept of a highway driving 
 Current and planned development Q1 2025 involves completion of the vision-based pipeline component technologies for DrivePilot as specified in the [AutoSeg Repository](https://github.com/autowarefoundation/AutoSeg)
 
 # Meeting Minutes
-Meeting minutes are available in the github discussions under [meeting:privately-owned-vehicle](https://github.com/orgs/autowarefoundation/discussions?discussions_q=label%3Ameeting%3Aprivately-owned-vehicle-wg). You can also access meeting minutes in this google drive folder [link to meeting minutes doc](https://drive.google.com/drive/folders/1EQdPvRSuzawKgzK8m8ypsx-rbduUJUho?usp=sharing)
+Meeting minutes are available in the github discussions under [meeting:privately-owned-vehicle](https://github.com/orgs/autowarefoundation/discussions?discussions_q=label%3Ameeting%3Aprivately-owned-vehicle-wg).
 
 
 ## Weekly meeting information
