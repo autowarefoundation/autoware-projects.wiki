@@ -31,13 +31,13 @@ The goals of the Operational Design Domain Working Group are:
 - Designed [ODD for Cargo Delivery and AVP](https://docs.google.com/spreadsheets/d/1MzewAaauy1v3se8xKYj8uyPBUKRZxL_XYb63SSU69j4/edit#gid=2106477006), for comparison.
 - [Compared scenario description formats](https://docs.google.com/spreadsheets/d/1T974NPZdB3g_ntaWnyAGHQiUhEPUSz8y_QmGqenBo0Q/edit#gid=0).
 - Reached consensus on the [simulation road map](https://drive.google.com/drive/folders/1bNtKvfjyZ24-dMjkzfqlRZ5RpNI9-neh) and the usage in cargo delivery development.
-    - First step : Adopt Tier IV's GUI scenario editor, test runner, and planning simulator.
-        - Tier IV format is based on OpenScenario 1.0 with some enhancements.
+    - First step : Adopt TIER IV's GUI scenario editor, test runner, and planning simulator.
+        - TIER IV format is based on OpenScenario 1.0 with some enhancements.
         - These tools are being made open sourced for use in Autoware community.
     - Second step : Integrate LGSVL via ZeroMQ adapter and discuss more abstract scenario formats. 
-- Shared [use case scenario list](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=1448275877) from Tier IV-Yamaha factory parts delivery project ([video](https://www.youtube.com/watch?v=RvEMZ0EBYts)).
+- Shared [use case scenario list](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=1448275877) from TIER IV-Yamaha factory parts delivery project ([video](https://www.youtube.com/watch?v=RvEMZ0EBYts)).
 - Working group members have created the machine readable scenarios form the list and set them onto the [Gitlab repository](https://gitlab.com/autowarefoundation/operational-design-domains).
-- Tier IV has open-sourced [the scenario simulation framework](https://tier4.github.io/scenario_simulator_v2/) which is used in ODD WG including GUI scenario editor, scenario runner and the planning simulator.
+- TIER IV has open-sourced [the scenario simulation framework](https://tier4.github.io/scenario_simulator_v2/) which is used in ODD WG including GUI scenario editor, scenario runner and the planning simulator.
 - Designed [ODD for public road bus service](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006).
 - Listed 100+ use cases and created machine readable scenarios from [the use case list](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt).
 - The created scenarios have been uploaded to the CI/CD pipeline and being used for development of Autoware universe for public road bus ODD.
