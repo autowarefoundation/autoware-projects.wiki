@@ -2,6 +2,7 @@
 
 - The Operational Design Domain Working Group is responsible for defining the Operational Design Domain (ODD), use cases and scenarios.
 - ODD use cases specify where and how Autoware can operate.
+- The scenarios are tested weekly on TIER IV's CI/CD pipeline (Evaluator). 
 - The group has been working on the following ODDs and use cases for Autoware.
 
 # Working group leader(s)
@@ -20,6 +21,7 @@ The goals of the Operational Design Domain Working Group are:
 - Understand existing scenario examples and build a more comprehensive deck
 - Reach consensus on machine readable format of the scenarios
 - Write all the necessary scenarios in the machine readable format
+- Conduct scenario simulation weekly and feedback the result to the software working group
 
 # Achievements since July, 2020
 
@@ -39,7 +41,8 @@ The goals of the Operational Design Domain Working Group are:
 - Designed [ODD for public road bus service](https://docs.google.com/spreadsheets/d/1ksGOQ9U5y19nQmZ5Vx73CHHhgTwFX2fq/edit#gid=2106477006).
 - Listed 100+ use cases and created machine readable scenarios from [the use case list](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt).
 - The created scenarios have been uploaded to the CI/CD pipeline and being used for development of Autoware universe for public road bus ODD.
-- Started discussion for the use cases based on the collective feature/task list by AWF working groups (2023).  
+- Worked on the use cases based on the collective feature/task list by AWF working groups including pull out ODD (2023).
+- Worked on the dense urban ODD which is the focus of the Autoware Labs tsk force (2024).
 
 # Scenario Tool Summary
 
@@ -60,9 +63,8 @@ The goals of the Operational Design Domain Working Group are:
     - [The user guide](https://docs.web.auto/en/user-manuals/scenario-editor/introduction) is available TIER IV document site
 
 * [TIER IV account]
-    - The working group members who are interested in creating and testing scenarios are advised to create a free TIER IV account [here](https://account.tier4.jp/).
-    - Once you have created your account, please let @Igata-ctrl know the (long) User ID which appears on your login page. After @Igata-ctrl registered you to the AWF group in the Evaluator (CI/CD pipeline), you can go to [AWF Autoware Evaluator page](https://evaluation.tier4.jp/evaluation/reports?project_id=awf) to see the simulation results, create/edit scenarios, etc.
-     - If you already have a TIER IV account, your 4-digit User ID continues to work, so you do not need to register to TIER IV account again.
+    - The working group members who are interested in creating and testing scenarios are advised to create a free TIER IV account [here](https://account.tier4.jp/). If you already have a TIER IV account, you cn skip this step.
+    - Once you have created your TIER IV account, please let @Igata-ctrl know the e-mail address used for the registration and first/last names. After @Igata-ctrl registered your TIER IV account to the AWF ODD group in the Evaluator (CI/CD pipeline), you can go to [AWF Autoware Evaluator page](https://evaluation.tier4.jp/evaluation/reports?project_id=awf) to see the simulation results, create/edit scenarios, etc.
 
 # Meeting minutes
 
@@ -159,6 +161,8 @@ The goals of the Operational Design Domain Working Group are:
 </div></details>
 
 * The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1DO2G_hYq_Skk7oodlF9ojpoPpX9NNiUV).[Restored on October 26, 2022.] Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there.
+
+* We have another shared folder to publicly share the discussion result, use cases, ODDs [here](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt)   
 
 # How to participate in the working group
 
