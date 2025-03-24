@@ -7,7 +7,7 @@
 
 # Working group leader(s)
 
-- @Igata-ctrl Hiroshi IGATA (TIER IV)
+- @diegoyabuki Diego YABUKI (TIER IV)
 
 # Working group goals
 
