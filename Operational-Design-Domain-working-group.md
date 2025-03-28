@@ -1,9 +1,9 @@
 # Operational Design Domain working group
 
-- The Operational Design Domain Working Group is responsible for defining the Operational Design Domain (ODD), use cases and scenarios.
-- ODD use cases specify where and how Autoware can operate.
-- The scenarios are tested weekly on TIER IV's CI/CD pipeline (Evaluator). 
-- The group has been working on the following ODDs and use cases for Autoware.
+The Operational Design Domain Working Group (ODD WG) is responsible for defining the Operational Design Domain, its use cases and test scenarios. This Working Group collaborates with the core autonomous driving development Working Groups to generate the following work products tailored to each application domain:
+- ODD definition: the conditions under which Autoware should operate safely
+- ODD use cases: specific operational situations that can happen within the intended ODD.
+- Test scenarios: sequences of events that compose an ODD use case. Test scenarios are tested weekly on TIER IV's CI/CD pipeline (Evaluator). 
 
 # Working group leader(s)
 
@@ -12,18 +12,22 @@
 # Working group goals
 
 The goals of the Operational Design Domain Working Group are:
-- Design process for defining Operational Design Domain and its scenarios
-- Investigate literature on ODD definition and ODD based development
-- Create and agree upon the ODD definition template
-- Fill in the ODD template with appropriate parameters  
-- Design process for defining supporting scenarios for the ODD 
-- Investigate literature on ODD based development and Continuous Integration
-- Understand existing scenario examples and build a more comprehensive deck
-- Reach consensus on machine readable format of the scenarios
-- Write all the necessary scenarios in the machine readable format
-- Conduct scenario simulation weekly and feedback the result to the software working group
+1. Establish the design process for defining Operational Design Domain and its scenarios
+    - Investigate literature on ODD definition and ODD based development
+    - Create and agree upon the ODD definition template
+    - Design process for defining supporting scenarios for the ODD
+    - Reach consensus on machine readable format of the scenarios
+2. Support the application domain Working Groups in the definition of ODDs and use cases
+    - Fill in the ODD template with appropriate parameters
+    - Investigate literature on ODD based development and Continuous Integration
+3. Create test scenarios based on the ODDs to be validated
+    - Understand existing scenario examples and build a more comprehensive deck
+    - Write all the necessary scenarios in the machine readable format
+    - Conduct scenario simulation weekly and feedback the result to the relevant working groups
 
-# Achievements since July, 2020
+# Current activities and how to contribute (WIP)
+
+## Achievements since July, 2020
 
 - Identified [AWF document which describes the importance of ODD based development](https://drive.google.com/drive/folders/18n6Pcu6KG8ifLQbg1jCbL3NnPNWvO0DV). 
 - Literature search for ODD definition and its process.
@@ -44,7 +48,7 @@ The goals of the Operational Design Domain Working Group are:
 - Worked on the use cases based on the collective feature/task list by AWF working groups including pull out ODD (2023).
 - Worked on the dense urban ODD which is the focus of the Autoware Labs tsk force (2024).
 
-# Scenario Tool Summary
+## Scenario Tool Summary
 
 * [Autoware Evaluator (CI/CD pipeline)]
     - Cloud based DevOps (integration of the development tools including the scenario editor and the scenario simulator below)
@@ -68,107 +72,107 @@ The goals of the Operational Design Domain Working Group are:
 
 # Meeting minutes
 
-- The dates are in (GMT+9:00) JST (Japan Standard Time)
+See the discussions ith the [meeting:odd-wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=category%3A%22Working+group+meetings%22+label%3Ameeting%3Aodd-wg) label. Dates are in (GMT+9:00) JST (Japan Standard Time).
 
-    - [Minutes pages on and after 2022/03/22](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=category%3A%22Working+group+meetings%22+label%3Ameeting%3Aodd-wg)
+<details><summary>Archived Meeting minutes from Gitlab</summary>
 
-    <details><summary>Older Minutes</summary><div>
+* [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
+* [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
+* [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
+* [2022/02/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/216)
+* [2022/02/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/211)
+* [2022/02/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/208)
+* [2022/02/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/205)
+* [2022/01/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/202)
+* [2022/01/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/199)
+* [2022/01/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/196)
+* [2022/01/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/194)
+* [2021/12/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/191)
+* [2021/12/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/187)
+* [2021/11/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/185)
+* [2021/11/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/182)
+* [2021/11/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/179)
+* [2021/11/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/177)
+* [2021/11/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/175)
+* [2021/10/26](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/174)
+* [2021/10/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/171)
+* [2021/10/12](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/169)
+* [2021/10/05](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/167)
+* [2021/09/28](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/165)
+* [2021/09/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/163)
+* [2021/09/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/161)
+* [2021/09/07](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/159)
+* [2021/08/31](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/157)
+* [2021/08/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/155)
+* [2021/08/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/153)
+* [2021/08/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/151)
+* [2021/08/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/149)
+* [2021/07/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/148)
+* [2021/07/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/145)
+* [2021/07/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/143)
+* [2021/06/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/140)
+* [2021/06/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/139)
+* [2021/06/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/136)
+* [2021/06/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/133)
+* [2021/06/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/132)
+* [2021/05/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/129)
+* [2021/05/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/126)
+* [2021/05/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/124)
+* [2021/04/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/121)
+* [2021/04/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/119)
+* [2021/04/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/117)
+* [2021/04/06](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/115)
+* [2021/03/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/113)
+* [2021/03/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/111)
+* [2021/03/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/108)
+* [2021/03/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/106)
+* [2021/03/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/104)
+* [2021/02/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/102)
+* [2021/02/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/100)
+* [2021/02/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/98)
+* [2021/02/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/96)
+* [2021/01/26](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/95)
+* [2021/01/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/93)
+* [2021/01/12](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/91)
+* [2021/01/05](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/88)
+* [2020/12/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/87)
+* [2020/12/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/84)
+* [2020/12/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/82)
+* [2020/12/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/80)
+* [2020/11/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/79)
+* [2020/11/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/76)
+* [2020/11/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/75)
+* [2020/11/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/72)
+* [2020/10/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/69)
+* [2020/10/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/67)
+* [2020/10/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/65)
+* [2020/10/06](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/64)
+* [2020/09/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/61)
+* [2020/09/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/58)
+* [2020/09/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/56)
+* [2020/09/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/53)
+* [2020/08/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/51)
+* [2020/08/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/50)
+* [2020/08/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/48)
+* [2020/08/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/46)
+* [2020/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/43)
+* [2020/07/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/42)
+* [2020/07/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/40)
+* [2020/07/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/39)
+* [2020/07/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/35)
+</details>
 
-    - [2022/03/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/222)
-    - [2022/03/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/221)
-    - [2022/03/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/220)
-    - [2022/02/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/216)
-    - [2022/02/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/211)
-    - [2022/02/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/208)
-    - [2022/02/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/205)
-    - [2022/01/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/202)
-    - [2022/01/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/199)
-    - [2022/01/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/196)
-    - [2022/01/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/194)
-    - [2021/12/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/191)
-    - [2021/12/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/187)
-    - [2021/11/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/185)
-    - [2021/11/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/182)
-    - [2021/11/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/179)
-    - [2021/11/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/177)
-    - [2021/11/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/175)
-    - [2021/10/26](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/174)
-    - [2021/10/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/171)
-    - [2021/10/12](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/169)
-    - [2021/10/05](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/167)
-    - [2021/09/28](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/165)
-    - [2021/09/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/163)
-    - [2021/09/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/161)
-    - [2021/09/07](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/159)
-    - [2021/08/31](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/157)
-    - [2021/08/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/155)
-    - [2021/08/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/153)
-    - [2021/08/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/151)
-    - [2021/08/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/149)
-    - [2021/07/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/148)
-    - [2021/07/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/145)
-    - [2021/07/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/143)
-    - [2021/06/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/140)
-    - [2021/06/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/139)
-    - [2021/06/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/136)
-    - [2021/06/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/133)
-    - [2021/06/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/132)
-    - [2021/05/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/129)
-    - [2021/05/18](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/126)
-    - [2021/05/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/124)
-    - [2021/04/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/121)
-    - [2021/04/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/119)
-    - [2021/04/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/117)
-    - [2021/04/06](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/115)
-    - [2021/03/30](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/113)
-    - [2021/03/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/111)
-    - [2021/03/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/108)
-    - [2021/03/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/106)
-    - [2021/03/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/104)
-    - [2021/02/23](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/102)
-    - [2021/02/16](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/100)
-    - [2021/02/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/98)
-    - [2021/02/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/96)
-    - [2021/01/26](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/95)
-    - [2021/01/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/93)
-    - [2021/01/12](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/91)
-    - [2021/01/05](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/88)
-    - [2020/12/22](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/87)
-    - [2020/12/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/84)
-    - [2020/12/08](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/82)
-    - [2020/12/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/80)
-    - [2020/11/24](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/79)
-    - [2020/11/17](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/76)
-    - [2020/11/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/75)
-    - [2020/11/03](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/72)
-    - [2020/10/27](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/69)
-    - [2020/10/20](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/67)
-    - [2020/10/13](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/65)
-    - [2020/10/06](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/64)
-    - [2020/09/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/61)
-    - [2020/09/15](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/58)
-    - [2020/09/09](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/56)
-    - [2020/09/01](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/53)
-    - [2020/08/25](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/51)
-    - [2020/08/19](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/50)
-    - [2020/08/11](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/48)
-    - [2020/08/04](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/46)
-    - [2020/07/29](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/43)
-    - [2020/07/21](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/42)
-    - [2020/07/14](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/40)
-    - [2020/07/10](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/39)
-    - [2020/07/02](https://gitlab.com/autowarefoundation/autoware-foundation/-/issues/35)
-</div></details>
+* The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1DO2G_hYq_Skk7oodlF9ojpoPpX9NNiUV). Please click the "ask for permission" button or contact [Diego Yabuki](mailto:diegoken.yabuki@tier4.jp) if you do not have access to the folder and/or any of the files in there.
 
-* The ODD working group shared folder for discussion material is [here](https://drive.google.com/drive/folders/1DO2G_hYq_Skk7oodlF9ojpoPpX9NNiUV).[Restored on October 26, 2022.] Please click the ask for permission button or contact [Hiroshi Igata](mailto:hiroshi.igata@tier4.jp) if you do not have access to the folder and/or any of the files in there.
-
-* We have another shared folder to publicly share the discussion result, use cases, ODDs [here](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt)   
+* We have another shared folder to publicly share the discussion result, use cases, ODD definitions [here](https://drive.google.com/drive/folders/18sfeCyp6piVbypuyCTVj50HI5kEr0YFt)   
 
 # How to participate in the working group
 
 ## Weekly meeting information
 
-* ODD WG meetings are held in the following single time slot. **[new]**
+The ODD working group meets weekly on a fixed time slot. Depending on the circumstances of contributors, we can discuss new time slots or change to a flexible schedule.
+
+* ODD WG meetings are held in the following single time slot.
 
     - 7:00am, Monday (PDT) / 6:00am, Monday (PST) US Pacific Time
     - 10:00am, Monday (EDT) / 9:00am, Monday (EST) US Eastern Time
