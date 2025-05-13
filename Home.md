@@ -75,17 +75,18 @@ The currently active working groups are:
 - [Software working group](autonomy-software-working-group)
 - [Operational Design Domain working group](operational-design-domain-working-group)
 - [Simulation working group](Simulation-working-group)
-- [Racing working group](Racing-working-group)
-- [Autonomy hardware working group](autonomy-hardware-working-group) (was merged with the Open AD Kit WG)
+- [Off-road (Racing) working group](Racing-working-group)
+- [Autonomy hardware working group](autonomy-hardware-working-group) (merged with Open AD Kit WG)
 - [Open AD Kit working group](Open-AD-Kit-working-group)
 - [Autoware Architecture working group](Autoware-Architecture-Working-Group) (currently on pause)
 - [Localisation & Mapping working group](Autoware-Mapping-Working-Group) (merged with Software WG)
-- [API working group](Autoware-API-Working-Group)
+- [API working group](Autoware-API-Working-Group) (merged with Software WG)
 - [Planning & Control working group](Autoware-Planning-Control-Working-Group) (merged with Software WG)
 - [Sensing & Perception working group](Autoware-Sensing-Perception-Working-Group) (merged with Software WG)
 - [Reference Design working group](Autoware-Reference-Design-Working-Group)
 - [Safety Assurance working group](Autoware-Safety-Assurance-Working-Group)
 - [Privately Owned Vehicles working group](Privately-Owned-Vehicles-Working-Group)
+- [Low Speed Autonomy working group](Low-Speed-Autonomy-Working-Group)
 
 
 Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
