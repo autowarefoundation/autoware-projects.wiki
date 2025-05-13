@@ -1,3 +1,5 @@
+THIS WG WAS MERGED WITH THE SOFTWARE WG.
+
 Autoware Mapping WG is responsible for all activities related to creating and sharing details of mapping hardware systems, mapping software packages, creating point cloud maps and HD-Maps for the selected ODDs, sensor calibration techniques for Lidar, GNSS/INS, Camera and aligning with members who have experience in the field and encouraging sharing of knowledge in the related technologies.
 
 The group’s main goal is to improve the current mapping pipeline and support companies who are new to this domain for them to deploy autonomous vehicles using Autoware software. 
