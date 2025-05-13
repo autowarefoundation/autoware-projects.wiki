@@ -1,3 +1,5 @@
+THIS WG WAS MERGED WITH THE SOFTWARE WG.
+
 Autoware API WG focuses on V2X related technologies.
 
 # Working group leaders
