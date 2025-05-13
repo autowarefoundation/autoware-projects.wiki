@@ -1,3 +1,5 @@
+THIS WG WAS MERGED WITH THE SOFTWARE WG.
+
 Autoware Sensing & Perception WG is responsible for activities relating to sensor hardware, synchronization, pre-processing, perception, and sensor fusion. This development includes (but is not limited to):
 - Sensor hardware compatibility and selection
 - Sensor synchronization and calibration
