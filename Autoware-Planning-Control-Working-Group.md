@@ -1,3 +1,5 @@
+THIS WG WAS MERGED WITH THE SOFTWARE WG.
+
 Autoware Planning & Control WG is focused on ideas/issues/features related to motion planning and control modules for autonomous ground vehicles. 
 
 The WG members mainly work with the modules under Autoware to improve the performance and address/resolve the issues/bugs as well as introducing and implementing new ideas/approaches to Autoware.
