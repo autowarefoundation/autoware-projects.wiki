@@ -27,9 +27,10 @@ simulation and safety assessment
     - May 2025  
       - Latest Autoware working with AWSIM
       - Latest Autoware working with CARLA 0.10.0
+      - New map for AWSIM Labs for vehicle gas/brake calibration: Flatlands
     - June 2025
-      - Vehicle Physics Pro Integration ported to AWSIM
-      - Graphics Quality Settings ported to AWSIM
+      - Spawning of ego with Rviz ported to AWSIM
+      - Spawning of NPCs with Rviz ported to AWSIM
   - **P2 (2025 Q3): PoV/Off-Road/LSA sim environment and vehicle models**
     - July 2025
       - Define requirements for new environment(s) and vehicle model(s)
