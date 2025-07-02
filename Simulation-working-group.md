@@ -2,9 +2,8 @@ The Simulation Working Group was established to lead the development of referenc
 
 # Working group leaders
 
-- Wojciech Jaworski (Robotec.AI)
-- Hyeongseok Jeon (MORAI)
-
+- Adam Gotlib (Robotec.AI)
+- Mete Fatih Cırıt (AWF)
 
 # Working group goals
 
@@ -19,29 +18,46 @@ simulation and safety assessment
 1. Application and optimization of E2E pipeline tools and solutions to efficiently utilize compute resources
 1. Enable tracking and reporting of simulation results
 
+# Roadmap
 
-# Current activities
-
-The Simulation Working Group is currently working on design of overall architecture of Simulation Pipeline and selection and design of components of the system. The group will closely cooperate with ODD group in terms of defining requirements/testcases/metrics/ etc. for specific ODD created in Autoware Foundation. 
-
-For more information and current works-in-progress, see Discussion tasks on Gitlab:
-
-- [Architecture discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1194)
-- [Scenario runner discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1195)
-- [Metrics discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1196)
-- [Scenario formats discussion](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/issues/1199)
-
-Wiki page with review of available solutions/tools:
-- [Simulation tools review](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation-tools-review)
-
-Defined list of scenarios for CargoODD:
-
-- [Use cases definitions](https://docs.google.com/spreadsheets/d/1aXBVfG2ZS0ZpdrXneD9oKcIVJPP_2C3MuwQoo0uIPTU/edit#gid=114147103)
-- [Scenarios](https://gitlab.com/autowarefoundation/operational-design-domains/-/tree/master/cargo_delivery/scenarios)
-
-Requirements for metrics :
-
-- [Metrics requirements](https://gitlab.com/autowarefoundation/autoware-foundation/-/wikis/Simulation---metrics)
+  - **P1 (2025 Q2): Autoware integration with CARLA Latest Release / AWSIM Labs -> AWSIM sync**
+    - April 2025
+      - Start review process for porting features from AWSIM Labs to AWSIM
+      - Identify changes required to run Autoware with CARLA 0.10.0
+    - May 2025  
+      - Latest Autoware working with AWSIM
+      - Latest Autoware working with CARLA 0.10.0
+    - June 2025
+      - Vehicle Physics Pro Integration ported to AWSIM
+      - Graphics Quality Settings ported to AWSIM
+  - **P2 (2025 Q3): PoV/Off-Road/LSA sim environment and vehicle models**
+    - July 2025
+      - Define requirements for new environment(s) and vehicle model(s)
+      - Evaluate potential to reuse existing assets / environments
+      - Simulation environment for Privately-Owned Vehicle
+    - August 2025  
+      - Simulation environment for Privately-Owned Vehicle (cont.)
+    - September 2025
+      - Simulation environment for Low-Speed Autonomy
+      - Start Autoware evaluation with OpenDriveLabs Challenge
+  - **P3 (2025 Q4): PoV/Off-Road/LSA sim environment and vehicle models**
+    - October 2025
+      - Simulation environment for Low-Speed Autonomy (cont.)
+    - November 2025  
+      - Simulation environment for Off-Road Vehicle
+    - December 2025
+      - Simulation environment for Off-Road Vehicle (cont.)
+      - Continue Autoware Evaluation with OpenDriveLabs Challenge
+  - **P4 (2026 Q1): Autoware to leaderboard of OpenDriveLabs Challenge (Autoware Universe) and support ODD WG in Verification/Testing** 
+    - January 2026
+      - Autoware Evaluation with OpenDriveLabs Challenge
+      - Support ODD WG for verification pipeline with CARLA Simulator
+    - February 2026
+      - Autoware Evaluation with OpenDriveLabs Challenge
+      - Support ODD WG for verification pipeline with CARLA Simulator
+    - March 2026
+      - Autoware Evaluation with OpenDriveLabs Challenge
+      - Support ODD WG for verification pipeline with CARLA Simulator
 
 # Meeting minutes
 
