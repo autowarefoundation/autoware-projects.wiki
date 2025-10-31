@@ -18,7 +18,8 @@ The Truck WG goals are as follows:
 ## Short-Term Goals (current ongoing work)
 - Reference designs
 - Vehicle interface and requirements
-- 
+- Basic planning and control
+- Benchmark and Fine tune vision-only NN's
 
 ## Long-Term Goals (next 1-2 years)
 - Land a PoC with Vision-only, light-weight highway autonomous trucking
