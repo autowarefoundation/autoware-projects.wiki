@@ -1,12 +1,13 @@
 The Truck WG is responsible to drive AWF toward...
 
 # Working group leaders
-- Placeholder 1
-- Placeholder 2
+- Shengqi Zhang: shengqi.zhang@inceptio.ai
+- Dexin Li: dexin.li.inceptio.ai
+- Gordon Pan: 
 
 # Scope of the WG
 
-The scope of this WG covers autonomous truck driving.
+The scope of this WG covers the specific autonomous truck driving.
 
 This WG will collaborate with other WGs to enable autonomous truck driving at low speeds.
 
@@ -15,11 +16,13 @@ This WG will collaborate with other WGs to enable autonomous truck driving at lo
 The Truck WG goals are as follows:
 
 ## Short-Term Goals (current ongoing work)
-- A
+- Reference designs
+- Vehicle interface and requirements
+- 
 
 ## Long-Term Goals (next 1-2 years)
-- E
-
+- Land a PoC with Vision-only, light-weight highway autonomous trucking
+- Bridge the gap bewtween academy and industry on datasets, algorithms and benchmarking
 
 ## Future Work
 - E
