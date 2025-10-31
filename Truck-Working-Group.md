@@ -29,7 +29,7 @@ The Truck WG goals are as follows:
 
 
 # Repository
-- Github [Project Page](https://github.com/orgs/autowarefoundation/projects/51) of the WG
+- https://github.com/autowarefoundation/autoware.trucks
 
 # Meeting minutes
 See the discussions with the [meeting:truck-wg](https://github.com/orgs/autowarefoundation/discussions/categories/working-group-meetings?discussions_q=is%3Aopen+category%3A%22Working+group+meetings%22+label%3Ameeting%3Atruck-wg) label 
