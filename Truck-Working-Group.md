@@ -18,7 +18,7 @@ The Truck WG goals are as follows:
 ## Short-Term Goals (current ongoing work)
 - Reference designs
 - Vehicle interface and requirements
-- Basic planning and control
+- Specific planning and control for trucks
 - Benchmark and Fine tune vision-only NN's
 
 ## Long-Term Goals (next 1-2 years)
