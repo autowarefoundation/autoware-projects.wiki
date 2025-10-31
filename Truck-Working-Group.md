@@ -3,7 +3,7 @@ The Truck WG is responsible to drive AWF toward...
 # Working group leaders
 - Shengqi Zhang: shengqi.zhang@inceptio.ai
 - Dexin Li: dexin.li@inceptio.ai
-- Gordon Pan: gordon.pan@tier4.com
+- Gordon Pan: gordon.pan@tier4.jp
 
 # Scope of the WG
 
