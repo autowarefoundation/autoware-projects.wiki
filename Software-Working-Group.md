@@ -40,15 +40,13 @@ See the discussions with the [meeting:software-wg](https://github.com/orgs/autow
 
 ## Weekly meetings
 
-Join [this google group](https://groups.google.com/a/autoware.org/g/autoware-software-wg-invites) to automatically receive meeting invites.
+⭐ Join [this google group](https://groups.google.com/a/autoware.org/g/autoware-software-wg-invites) to automatically receive meeting invites.
 
 Meetings rotate weekly across 2 timezones. Check the [Autoware Foundation events calendar](https://calendar.google.com/calendar/u/0/embed?src=autoware.org_6lol0ho5ft0217h8c60pi1fm30@group.calendar.google.com) for upcoming times.
 
 **To subscribe to the calendar:**
 - **Google Calendar:** Click "+ Google Calendar" in the bottom-right corner of the calendar page.
 - **Other calendar apps:** Download the calendar as an ICS file and import it.
-
-> Note: Subscribing via Google Calendar won't add events to your personal calendar, so you may not get meeting reminders.
 
 ## Useful Links
 
