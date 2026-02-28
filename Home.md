@@ -72,7 +72,7 @@ The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qE
 
 The currently active working groups are:
 
-- [Software working group](autonomy-software-working-group)
+- [Software Working Group](Software-Working-Group)
 - [Operational Design Domain working group](operational-design-domain-working-group)
 - [Simulation working group](Simulation-working-group)
 - [Off-road (Racing) working group](Racing-working-group)
