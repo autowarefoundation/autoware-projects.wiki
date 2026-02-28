@@ -68,7 +68,7 @@ Working groups can and do hold regular teleconferences as a way to speed up disc
 
 The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qEAmTBfrtKWPv4eo1yfzZbY3g7CJdfERs/edit?usp=sharing) document outlines a set of recommended best practices for running working groups. An initial overview of Autoware Core/Universe with useful links is available [here](https://docs.google.com/presentation/d/1ePcb9JCF0XMPBwqLzPZYUpfuEyvlsuwc-JdyOiptJdw/edit?usp=sharing).
 
-## Working group list
+## 👥 Working group list
 
 See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
 
@@ -83,7 +83,7 @@ See [this page](working-group-leader-responsibilities) for a description of the 
 - [Low Speed Autonomy working group](Low-Speed-Autonomy-Working-Group)
 - [Truck working group](Truck-Working-Group)
 
-### Archived working groups
+### 🗃️ Archived working groups
 
 Some working groups are currently archived. While archived, their subject area is covered by one of the existing working groups.
 A working group may be unarchived if its topics begin swamping another working group's time.
