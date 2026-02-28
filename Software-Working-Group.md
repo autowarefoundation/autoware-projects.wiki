@@ -2,8 +2,8 @@ The Software Working Group is responsible for the overall architecture of Autowa
 
 ## Working group leaders
 
-- Ryohsuke Mitsudome (The Autoware Foundation, TSC Chair)
-- Mete Fatih Cırıt (The Autoware Foundation, Software Architect)
+- [Ryohsuke Mitsudome](https://github.com/mitsudome-r) (The Autoware Foundation, TSC Chair)
+- [Mete Fatih Cırıt](https://github.com/xmfcx) (The Autoware Foundation, Software Architect)
 - Autoware Contributors [list](https://docs.google.com/spreadsheets/d/1j0SeCbPr3Kh1dY1n0P96QFP-CJLfZcBFTEp1g9nXE2c/edit?usp=sharing)
 
 ## Working group goals
