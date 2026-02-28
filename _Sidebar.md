@@ -1,11 +1,11 @@
 - [[Home]]
 - Working Groups
   - [Software Working Group](software-working-group)
-  - [Autonomy hardware working group](autonomy-hardware-working-group)
-  - [Privately Owned Vehicles working group](https://github.com/autowarefoundation/autoware-projects/wiki/Privately-Owned-Vehicles-%E2%80%90-Work-Group)
-  - [Operational Design Domain working group](operational-design-domain-working-group)
-  - [Simulation working group](Simulation-working-group)
+  - [Hardware Working Group](autonomy-hardware-working-group)
+  - [Privately Owned Vehicles Working Group](https://github.com/autowarefoundation/autoware-projects/wiki/Privately-Owned-Vehicles-%E2%80%90-Work-Group)
+  - [Operational Design Domain Working Group](operational-design-domain-working-group)
+  - [Simulation Working Group](Simulation-working-group)
     - [Autoware and AWSIM verification](Autoware--AWSIM-verification)
-  - [Racing working group](Racing-working-group)
-  - [Open AD Kit working group](Open-AD-Kit-working-group)
-  - [Autoware Architecture working group](Autoware-Architecture-Working-Group)
+  - [Racing Working Group](Racing-working-group)
+  - [Open AD Kit Working Group](Open-AD-Kit-working-group)
+  - [Autoware Architecture Working Group](Autoware-Architecture-Working-Group)
