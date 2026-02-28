@@ -70,34 +70,32 @@ The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qE
 
 ## Working group list
 
-The currently active working groups are:
+See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
 
-- [Software Working Group](Software-Working-Group)
+- [Software working group](software-working-group)
 - [Operational Design Domain working group](operational-design-domain-working-group)
 - [Simulation working group](Simulation-working-group)
 - [Off-road (Racing) working group](Racing-working-group)
-- [Autonomy hardware working group](autonomy-hardware-working-group) (merged with Open AD Kit WG)
 - [Open AD Kit working group](Open-AD-Kit-working-group)
-- [Autoware Architecture working group](Autoware-Architecture-Working-Group) (currently on pause)
-- [Localisation & Mapping working group](Autoware-Mapping-Working-Group) (merged with Software WG)
-- [API working group](Autoware-API-Working-Group) (merged with Software WG)
-- [Planning & Control working group](Autoware-Planning-Control-Working-Group) (merged with Software WG)
-- [Sensing & Perception working group](Autoware-Sensing-Perception-Working-Group) (merged with Software WG)
 - [Reference Design working group](Autoware-Reference-Design-Working-Group)
 - [Safety Assurance working group](Autoware-Safety-Assurance-Working-Group)
 - [Privately Owned Vehicles working group](Privately-Owned-Vehicles-Working-Group)
 - [Low Speed Autonomy working group](Low-Speed-Autonomy-Working-Group)
 - [Truck working group](Truck-Working-Group)
 
+### Archived working groups
 
-Some working groups are currently inactive. While inactive, their subject area is covered by one of the existing working groups.
-A working group may be reactivated if its topics begin swamping another working group's time.
-The currently inactive working groups are:
+Some working groups are currently archived. While archived, their subject area is covered by one of the existing working groups.
+A working group may be unarchived if its topics begin swamping another working group's time.
 
+- [Hardware working group](autonomy-hardware-working-group) (merged with Open AD Kit WG)
 - [Maps and routing working group](maps-and-routing-working-group) (special-topic working group)
 - [Vehicle interfaces working group](vehicle-interfaces-working-group)
-
-See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
+- [Planning & Control working group](Autoware-Planning-Control-Working-Group) (merged with Software WG)
+- [Sensing & Perception working group](Autoware-Sensing-Perception-Working-Group) (merged with Software WG)
+- [Localisation & Mapping working group](Autoware-Mapping-Working-Group) (merged with Software WG)
+- [Autoware Architecture working group](Autoware-Architecture-Working-Group) (currently on pause)
+- [API working group](Autoware-API-Working-Group) (merged with Software WG)
 
 ## Working group meetings calendar
 
