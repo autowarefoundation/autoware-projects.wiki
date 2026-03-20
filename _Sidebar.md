@@ -6,6 +6,7 @@
   - [Operational Design Domain WG](operational-design-domain-working-group)
   - [Simulation WG](Simulation-working-group)
     - [Autoware and AWSIM verification](Autoware--AWSIM-verification)
+  - [Reference Design WG](https://github.com/autowarefoundation/autoware-projects/wiki/Autoware-Reference-Design-Working-Group)
   - [Racing WG](Racing-working-group)
   - [Open AD Kit WG](Open-AD-Kit-working-group)
   - [Autoware Architecture WG](Autoware-Architecture-Working-Group)
