@@ -18,10 +18,18 @@ Until the above is complete, the overall recommendation is to use CARLA 0.9.x as
 
 ## Choosing the integration path with Autoware
 
-There are two main integration methods with Autoware, which have been outlined in the support matrix shown below. There is an established method to communicate both with CARLA 0.9.16 and CARLA 0.10.0 using a dedicated bridge. This method is considered easier to set up and more stable, although with the potential performance disadvantage of passing all heavy sensor messages through the Python-based bridge. On the other hand, it is possible to publish (and subscribe to) all relevant Autoware messages directly from CARLA using a recently-added native ROS2 interface. However, in order to fully integrate that interface with Autoware the official version of CARLA is not sufficient, and a dedicated fork has been set up to support this approach. Because of this limitation, this method can be considered experimental.
+There are two main integration methods with Autoware, which have been outlined in the support matrix shown below. There is an established method to communicate with CARLA 0.9.16 using a dedicated bridge. This method is considered easier to set up and more stable, although with the potential performance disadvantage of passing all heavy sensor messages through the Python-based bridge. On the other hand, it is possible to publish (and subscribe to) all relevant Autoware messages directly from CARLA using a recently-added native ROS2 interface. However, in order to fully integrate that interface with Autoware the official version of CARLA is not sufficient, and a dedicated fork has been set up to support this approach. Because of this limitation, this method can be considered experimental.
 
 
 | Integration method | CARLA 0.9.16 | CARLA 0.10.0 |
 |---|---|---|
-| Bridge | :white_check_mark: | :white_check_mark:  |
+| Bridge | :white_check_mark: | :grey_question: (unverified)  |
 | Native ROS2 | :x: | :white_check_mark: (custom fork) |
+
+### Using a dedicated bridge
+
+The bridge can be set up according to the following instruction:
+
+https://autowarefoundation.github.io/autoware_universe/main/simulator/autoware_carla_interface/
+
+Although the documentation page mentions 0.9.15, it can also be used with 0.9.16 without modifications. The support for 0.10.0 has not been confirmed yet.
