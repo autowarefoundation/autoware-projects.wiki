@@ -36,3 +36,13 @@ The bridge can be set up according to the following instruction:
 https://autowarefoundation.github.io/autoware_universe/main/simulator/autoware_carla_interface/
 
 Although the documentation page mentions 0.9.15, it can also be used with 0.9.16 without modifications. The support for 0.10.0 has not been confirmed yet.
+
+### Using native ROS2 communications
+
+The main difficulty of using the ROS2 interface lies with the requirement to build your own binary of CARLA. The fork containing the functionality required to run CARLA with Autoware is located under the following repository:
+
+https://github.com/tier4/carla-autoware-native
+
+The instruction on how to build the binary can be found below:
+
+https://carla-ue5.readthedocs.io/en/latest/build_linux_ue5/
