@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This page is currently under construction. Upon completion, it will be added to the index of autoware-projects wiki.
+
 ## Choosing the CARLA version to use
 
 There are currently two versions of CARLA actively maintained by the community:
