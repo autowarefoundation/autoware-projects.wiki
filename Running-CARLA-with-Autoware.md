@@ -8,6 +8,14 @@ The advantages of 0.10.x include support for modern Unreal Engine features and g
 
 https://docs.google.com/spreadsheets/d/1eMcnUYIO-eED0LLs70I-Z-kpP3kOnx5wEQY3tIpd8J8/edit?gid=1299544423#gid=1299544423
 
+### Status of porting of features to CARLA 0.10.x
+
+The following issue has been set up to track the progress of migrating features of CARLA 0.9.x to CARLA 0.10.x:
+
+https://github.com/carla-simulator/carla/issues/9583
+
+Until the above is complete, the overall recommendation is to use CARLA 0.9.x as the more stable version, unless the visual improvements from 0.10.x are desired. In time it is expected that 0.10.x will catch up, and can therefore be considered as a long-term solution.
+
 ## Choosing the integration path with Autoware
 
 | Integration method | CARLA 0.9.16 | CARLA 0.10.0 |
