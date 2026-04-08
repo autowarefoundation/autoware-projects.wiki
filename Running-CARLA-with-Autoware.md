@@ -37,7 +37,7 @@ https://autowarefoundation.github.io/autoware_universe/main/simulator/autoware_c
 
 Although the documentation page mentions 0.9.15, it can also be used with 0.9.16 without modifications. The support for 0.10.0 has not been confirmed yet.
 
-### Using native ROS2 communications
+### Using native ROS2 interface
 
 The main difficulty of using the ROS2 interface lies with the requirement to build your own binary of CARLA. The fork containing the functionality required to run CARLA with Autoware is located under the following repository:
 
