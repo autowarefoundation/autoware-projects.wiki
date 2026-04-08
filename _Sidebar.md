@@ -5,7 +5,7 @@
   - [Privately Owned Vehicles WG](https://github.com/autowarefoundation/autoware-projects/wiki/Privately-Owned-Vehicles-%E2%80%90-Work-Group)
   - [Operational Design Domain WG](operational-design-domain-working-group)
   - [Simulation WG](Simulation-working-group)
-    - [Autoware and AWSIM verification](Autoware--AWSIM-verification)
+    - [Running CARLA with Autoware](https://github.com/autowarefoundation/autoware-projects/wiki/Running-CARLA-with-Autoware)
   - [Reference Design WG](https://github.com/autowarefoundation/autoware-projects/wiki/Autoware-Reference-Design-Working-Group)
   - [Racing WG](Racing-working-group)
   - [Open AD Kit WG](Open-AD-Kit-working-group)
