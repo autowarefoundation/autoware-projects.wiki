@@ -43,6 +43,4 @@ The main difficulty of using the ROS2 interface lies with the requirement to bui
 
 https://github.com/tier4/carla-autoware-native
 
-The instruction on how to build the binary can be found below:
-
-https://carla-ue5.readthedocs.io/en/latest/build_linux_ue5/
+In order to build the binary and run a demo with Autoware, follow the instruction in [README.md](https://github.com/tier4/carla-autoware-native/blob/autoware-support/README.md).
