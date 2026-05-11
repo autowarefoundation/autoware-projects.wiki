@@ -66,8 +66,6 @@ In general, working groups will work via the GitHub Discussions, Issues and Pull
 
 Working groups can and do hold regular teleconferences as a way to speed up discussions and keep all interested parties up to date on recent activities.
 
-The [Work Group Best Practices](https://docs.google.com/document/d/1_2ydCI7j-9qEAmTBfrtKWPv4eo1yfzZbY3g7CJdfERs/edit?usp=sharing) document outlines a set of recommended best practices for running working groups. An initial overview of Autoware Core/Universe with useful links is available [here](https://docs.google.com/presentation/d/1ePcb9JCF0XMPBwqLzPZYUpfuEyvlsuwc-JdyOiptJdw/edit?usp=sharing).
-
 ## 👥 Working group list
 
 See [this page](working-group-leader-responsibilities) for a description of the responsibilities of working group leaders.
