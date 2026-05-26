@@ -1,12 +1,10 @@
-The Low Speed Autonomy WG is responsible to drive AWF toward...
+NOTE: Working group leaders to complete the sections below
 
 # Working group leaders
-- Placeholder 1
-- Placeholder 2
+- Daniel Shih (National Taiwan University/TIER IV)
+- David Shen(Turing Drive)
 
 # Scope of the WG
-
-The scope of this WG covers low speed driving in the context of...
 
 This WG will collaborate with other WGs to enable autonomous driving at low speeds.
 
@@ -15,15 +13,14 @@ This WG will collaborate with other WGs to enable autonomous driving at low spee
 The Low Speed Autonomy WG goals are as follows:
 
 ## Short-Term Goals (current ongoing work)
-- A
+- TBC
 
 ## Long-Term Goals (next 1-2 years)
-- E
+- TBC
 
 
 ## Future Work
-- Evaluate different strategies for a low speed monitoring system
-> * > Evaluate state of the art 
+- TBC
 
 
 # Repository
