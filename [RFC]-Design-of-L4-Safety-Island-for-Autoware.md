@@ -130,7 +130,7 @@ traceable to one of them.
 | **B1** | **Degrade the ADS when the ODD cannot be held** | When the operating envelope is no longer satisfied, progressively constrain the ADS — and demand that it constrain itself — before any authority is taken. |
 | **B2** | **Keep the vehicle in its lane after loss of the HPC** | When the HPC is unavailable and [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held) therefore cannot be used, take authority and hold the vehicle in its current lane — for a bounded window — while the lane is still observable, pending the HPC's return or escalation. |
 | **B3** | **Pull over if the ODD continues to fail** | When degradation does not restore the envelope within a declared deadline, bring the vehicle out of the running lane to a standstill in a nominated refuge. |
-| ==**B4**== | ==**Emergency stop when the island is blind**== | ==When the island has lost the sensing that [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) both depend on, decelerate to a standstill where the vehicle already is — no lane keeping, no refuge, no lateral manoeuvre.== |
+| **B4** | **Emergency stop when the island is blind** | When the island has lost the sensing that [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) both depend on, decelerate to a standstill where the vehicle already is — no lane keeping, no refuge, no lateral manoeuvre. |
 
 ---
 
