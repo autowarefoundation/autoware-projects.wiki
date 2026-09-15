@@ -130,7 +130,7 @@ traceable to one of them.
 | **B1** | **Degrade the ADS when the ODD cannot be held** | When the operating envelope is no longer satisfied, progressively constrain the ADS — and demand that it constrain itself — before any authority is taken. |
 | **B2** | **Keep the vehicle in its lane after loss of the HPC** | When the HPC is unavailable and [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held) therefore cannot be used, take authority and hold the vehicle in its current lane — for a bounded window — while the lane is still observable, pending the HPC's return or escalation. |
 | **B3** | **Pull over if the ODD continues to fail** | When degradation does not restore the envelope within a declared deadline, bring the vehicle out of the running lane to a standstill in a nominated refuge. |
-| **B4** | **Emergency stop when the island is blind** | When the island has lost the sensing that [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) both depend on, decelerate to a standstill where the vehicle already is — no lane keeping, no refuge, no lateral manoeuvre. |
+| <mark>**B4**</mark> | <mark>**Emergency stop when the island is blind**</mark> | <mark>When the island has lost the sensing that [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) both depend on, decelerate to a standstill where the vehicle already is — no lane keeping, no refuge, no lateral manoeuvre.</mark> |
 
 ---
 
@@ -178,7 +178,7 @@ what distinguishes [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)
 | **Success criterion** | Lateral deviation stays inside the threshold for the whole episode, **and** the episode ends in one of the two authorised exits below — never by `T_hold` simply lapsing into an undefined state |
 | **Exit — upward: the HPC resumes** | [`N2`](#61-supervision-state-and-fallback) observes the heartbeat restored **and** valid, in-envelope trajectories for a declared confirmation window. [`N3`](#61-supervision-state-and-fallback) then hands authority back through [`I3`](#41-migration-list)'s smooth-transition path and the island returns to supervision under [**B1**](#b1--degrade-the-ads-when-the-odd-cannot-be-held) — entering at `CONSTRAIN`, not `ALLOW`, and releasing only under the §6.4 hysteresis. **This is the only reversible transition in the ladder** |
 | **Exit — downward: the HPC stays lost** | `T_hold` expires with no confirmed recovery → escalate to [**B3**](#b3--pull-over-if-the-odd-continues-to-fail). If [`N18`](#63-pull-over-mrm-after-hpc-loss) reports `pull_over_available = false`, [B3](#b3--pull-over-if-the-odd-continues-to-fail) degenerates to an in-lane stop, executed under [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)'s own authority and control law |
-| **Failure** | Corridor lost mid-episode — all three sources invalid or expired → immediate in-lane stop on the heading tube, no waiting for `T_hold`. [`I19`](#41-migration-list) AEB fires, or [`N9`](#61-supervision-state-and-fallback) reports the actuators not tracking → **emergency stop ([B4](#b4--emergency-stop-when-the-island-is-blind))** |
+| **Failure** | Corridor lost mid-episode — all three sources invalid or expired → immediate in-lane stop on the heading tube, no waiting for `T_hold`. [`I19`](#41-migration-list) AEB fires, or [`N9`](#61-supervision-state-and-fallback) reports the actuators not tracking → <mark>emergency stop ([B4](#b4--emergency-stop-when-the-island-is-blind))</mark> |
 | **Optional enrichment** ([§3.5](#35-optional-enrichment-the-hpc-object-list)) | The last HPC object digest inside its carry-over budget, to lower `v_hold` or shorten [`N7`](#61-supervision-state-and-fallback)'s ramp. Never extends `T_hold` and never substitutes for the corridor |
 | **Minimum sensor rung** (§9.4) | **A** — 2D lidar plus island IMU and wheel speed. [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) is the behaviour that must survive on the smallest sensor set |
 
@@ -216,80 +216,80 @@ mission only through the authority hand-back above.
 | **Trigger** | [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held) escalation exhausted — the HPC did not comply, or the ODD was not restored within the deadline; **or** [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)'s hold window `T_hold` expired with the HPC still lost, while a valid refuge is buffered |
 | **Precondition** | [`N18`](#63-pull-over-mrm-after-hpc-loss) reports `pull_over_available = true`, and the nominated refuge is verified free against [`N16`](#62-island-safety-sensing)'s live free space |
 | **Authority** | **The island steers, brakes and signals.** [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) steers to stay where the vehicle already is; [B3](#b3--pull-over-if-the-odd-continues-to-fail) is the only behaviour in which the island initiates lateral *displacement* — deliberately leaving the running lane. |
-| **Response** | ==**Hazard lamps on the moment the manoeuvre is commanded**== → indicator on → bounded lateral displacement to the refuge → deceleration → standstill → secure (gear P, ==lamps stay on==) |
+| **Response** | <mark>**Hazard lamps on the moment the manoeuvre is commanded**</mark> → indicator on → bounded lateral displacement to the refuge → deceleration → standstill → secure (gear P, <mark>lamps stay on</mark>) |
 | **Observable output** | `MrmState` = `MRM_OPERATING`, behaviour = `PULL_OVER` (see open decision 10); [`N18`](#63-pull-over-mrm-after-hpc-loss) `MrmBehaviorStatus` |
 | **Success criterion** | Standstill within the refuge, near field clear, `MrmState` = `MRM_SUCCEEDED` |
-| **Abort** | Per the ladder in §6.3 — every rung degrades to an **in-lane stop under [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)'s authority and control law**, ==then to emergency stop ([B4](#b4--emergency-stop-when-the-island-is-blind))== |
-| ==**Exit**== | ==**`SAFE_STOP`, as [B4](#b4--emergency-stop-when-the-island-is-blind)'s is.** [B3](#b3--pull-over-if-the-odd-continues-to-fail) is terminal for the drive cycle: one successor, the secured standstill, and no edge back up. The two behaviours differ in *where* they leave the vehicle and in what they needed in order to get there, not in whether the drive continues afterwards (§3.2)== |
+| **Abort** | Per the ladder in §6.3 — every rung degrades to an **in-lane stop under [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)'s authority and control law**, <mark>then to emergency stop ([B4](#b4--emergency-stop-when-the-island-is-blind))</mark> |
+| <mark>**Exit**</mark> | <mark>**`SAFE_STOP`, as [B4](#b4--emergency-stop-when-the-island-is-blind)'s is.** [B3](#b3--pull-over-if-the-odd-continues-to-fail) is terminal for the drive cycle: one successor, the secured standstill, and no edge back up. The two behaviours differ in *where* they leave the vehicle and in what they needed in order to get there, not in whether the drive continues afterwards (§3.2)</mark> |
 | **Optional enrichment** ([§3.5](#35-optional-enrichment-the-hpc-object-list)) | The last HPC object digest, to **disqualify** a refuge. It may never qualify one |
 | **Minimum sensor rung** (§9.4) | **B** — rung A plus forward and rear-corner radar above ~30 km/h |
 
-==**Both terminal behaviours raise the hazard lamps on entry, not on arrival.**== ==[B3](#b3--pull-over-if-the-odd-continues-to-fail) raises them when
+<mark>**Both terminal behaviours raise the hazard lamps on entry, not on arrival.**</mark> <mark>[B3](#b3--pull-over-if-the-odd-continues-to-fail) raises them when
 the pull-over is commanded and [B4](#b4--emergency-stop-when-the-island-is-blind) when the blackout is declared, and in both cases they stay on
 through the manoeuvre, the standstill and the secure. The lamps exist for the traffic behind, and the
 traffic behind needs the warning *while* the vehicle is decelerating — and, under [B3](#b3--pull-over-if-the-odd-continues-to-fail), moving
 laterally — not once it has already stopped. [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) already behaves this way, so with this the whole of
-the island's authority becomes legible from outside within one lamp period of its being taken.==
+the island's authority becomes legible from outside within one lamp period of its being taken.</mark>
 
-==One integration conflict has to be decided rather than discovered.== ==On most production wiring the
+<mark>One integration conflict has to be decided rather than discovered.</mark> <mark>On most production wiring the
 hazard circuit overrides both direction indicators, so a [B3](#b3--pull-over-if-the-odd-continues-to-fail) that raises hazards at entry can no longer
 signal *which way* it is leaving the running lane — and the indicator is what the §6.3 ladder leans on
 below ~30 km/h, where a long indicator dwell is what buys back the rear-corner radar. The two
 candidate resolutions — indicator alone for a fixed dwell with hazards from the start of lateral
 motion, or hazards throughout and no directional signal at all — are a vehicle-integration question
 rather than a software one, and the WG should settle which. Nothing else in this design depends on
-the answer.==
+the answer.</mark>
 
 ---
 
 #### B4 — Emergency stop when the island is blind
 
-==[B4](#b4--emergency-stop-when-the-island-is-blind) is the **floor of the ladder**, and it exists because [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) are both
+<mark>[B4](#b4--emergency-stop-when-the-island-is-blind) is the **floor of the ladder**, and it exists because [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) are both
 conditional behaviours. [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) requires an observable lane; [B3](#b3--pull-over-if-the-odd-continues-to-fail) requires a refuge that can be
 verified free. Both are served by the same island sensing chain, so both are lost together when that
-chain is lost. When every exteroceptive source has gone — blocked, failed, saturated, or disagreeing==
+chain is lost. When every exteroceptive source has gone — blocked, failed, saturated, or disagreeing</mark>
 beyond what [`N16`](#62-island-safety-sensing)'s arbitration can resolve — neither behaviour has a defensible precondition
 left, and the island must not attempt either one on stale evidence. It stops instead, where it is.
 
-==Emergency stop is not new machinery. It is already step 3b of the §5.3 graded reaction and the
+<mark>Emergency stop is not new machinery. It is already step 3b of the §5.3 graded reaction and the
 bottom rung of the §6.3 abort ladder. What [B4](#b4--emergency-stop-when-the-island-is-blind) adds is **declaration**: the rung acquires a
 trigger, a deadline, a sensor rung and a traceability row like the other three, instead of being
 reached only as the residue of something else failing. A fallback that is only ever arrived at by
-accident cannot be argued for in a safety case.==
+accident cannot be argued for in a safety case.</mark>
 
 | | |
 | :-- | :-- |
-| ==**Trigger**== | ==[`N17`](#62-island-safety-sensing) declares **sensing blackout** — every exteroceptive island source (2D lidar, forward radar, forward camera, ultrasonic) is simultaneously invalid, blocked or stale, so [`N16`](#62-island-safety-sensing) can publish neither a valid corridor nor valid free space. Stated in behavioural terms, which is how [`N3`](#61-supervision-state-and-fallback) evaluates it: **[B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) has no corridor from any of its three sources *and* [B3](#b3--pull-over-if-the-odd-continues-to-fail) has no verifiable refuge.** Also entered directly on [`N9`](#61-supervision-state-and-fallback) (actuators not tracking) or [`I19`](#41-migration-list) (AEB fires), per the §6.3 ladder== |
-| ==**Precondition**== | ==**None, and deliberately none.** A fallback whose entry can be blocked is not a fallback. [B4](#b4--emergency-stop-when-the-island-is-blind) needs only the proprioceptive channels [`N4`](#61-supervision-state-and-fallback) already requires — wheel speed, IMU, steering report — and the actuation path to [`I16`](#41-migration-list)== |
-| ==**Authority**== | ==**The island brakes, and declines to steer.** Lateral authority is *surrendered, not exercised*: with no corridor there is nothing to steer against, so the steering command is held at its current angle under [`N7`](#61-supervision-state-and-fallback)'s rate limit and allowed to relax toward straight. [B4](#b4--emergency-stop-when-the-island-is-blind) is the only behaviour in which the island deliberately does not steer== |
-| ==**Response**== | ==**Hazard lamps on the moment the blackout is declared** → [`I6`](#41-migration-list) `mrm_emergency_stop_operator` publishes the control command directly → deceleration at the emergency rate `a_emg` → standstill → [`I5`](#41-migration-list) secures (gear P). No trajectory is planned, and none could be: planning needs a world model== |
-| ==**Deadlines**== | ==Authority transfer within the §9.2 fault-reaction budget (≤ 70 ms from the declaring fault). `a_emg` and the steering-relaxation rate are open decision 15== |
-| ==**Observable output**== | ==`MrmState` = `MRM_OPERATING`, behaviour = `EMERGENCY_STOP` — the one MRM behaviour the existing `MrmState` message can already name without extension (contrast open decision 10). [`N3`](#61-supervision-state-and-fallback) mode = `EMERGENCY_STOP`; `/si/out/state` carries the blackout fault code and which sources were lost== |
-| ==**Success criterion**== | ==Standstill, secured, hazard lamps on. **Nothing is claimed about *where*.** [B4](#b4--emergency-stop-when-the-island-is-blind) stops the vehicle in the running lane, and that is the honest statement of what a blind island can promise== |
-| ==**Failure**== | ==[`N9`](#61-supervision-state-and-fallback) reports the actuators still not tracking → the gate's built-in stop (§5.3 step 3c) and the FSI hardware fault line (§8.5), both of which sit outside the ROS-node path by construction== |
-| ==**Exit**== | ==**`SAFE_STOP`, and nothing else.** [B4](#b4--emergency-stop-when-the-island-is-blind) has exactly one successor — the secured standstill — and no edge back up the ladder. It stays terminal for the drive cycle even if sensing returns mid-stop: a source that has just been declared invalid has not earned authority back inside a stop that is already under way== |
-| ==**Optional enrichment** ([§3.5](#35-optional-enrichment-the-hpc-object-list))== | ==The last HPC object digest, to shape the ramp only. It may not delay entry, offer an exit, or count as a valid source — [`N20`](#62-island-safety-sensing) never contributes to the blackout determination== |
-| ==**Minimum sensor rung** (§9.4)== | ==**0 — none.** [B4](#b4--emergency-stop-when-the-island-is-blind) is the behaviour that must survive the loss of the entire sensor set. It is what makes rung A a *design* choice rather than a *safety* floor== |
+| <mark>**Trigger**</mark> | <mark>[`N17`](#62-island-safety-sensing) declares **sensing blackout** — every exteroceptive island source (2D lidar, forward radar, forward camera, ultrasonic) is simultaneously invalid, blocked or stale, so [`N16`](#62-island-safety-sensing) can publish neither a valid corridor nor valid free space. Stated in behavioural terms, which is how [`N3`](#61-supervision-state-and-fallback) evaluates it: **[B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) has no corridor from any of its three sources *and* [B3](#b3--pull-over-if-the-odd-continues-to-fail) has no verifiable refuge.** Also entered directly on [`N9`](#61-supervision-state-and-fallback) (actuators not tracking) or [`I19`](#41-migration-list) (AEB fires), per the §6.3 ladder</mark> |
+| <mark>**Precondition**</mark> | <mark>**None, and deliberately none.** A fallback whose entry can be blocked is not a fallback. [B4](#b4--emergency-stop-when-the-island-is-blind) needs only the proprioceptive channels [`N4`](#61-supervision-state-and-fallback) already requires — wheel speed, IMU, steering report — and the actuation path to [`I16`](#41-migration-list)</mark> |
+| <mark>**Authority**</mark> | <mark>**The island brakes, and declines to steer.** Lateral authority is *surrendered, not exercised*: with no corridor there is nothing to steer against, so the steering command is held at its current angle under [`N7`](#61-supervision-state-and-fallback)'s rate limit and allowed to relax toward straight. [B4](#b4--emergency-stop-when-the-island-is-blind) is the only behaviour in which the island deliberately does not steer</mark> |
+| <mark>**Response**</mark> | <mark>**Hazard lamps on the moment the blackout is declared** → [`I6`](#41-migration-list) `mrm_emergency_stop_operator` publishes the control command directly → deceleration at the emergency rate `a_emg` → standstill → [`I5`](#41-migration-list) secures (gear P). No trajectory is planned, and none could be: planning needs a world model</mark> |
+| <mark>**Deadlines**</mark> | <mark>Authority transfer within the §9.2 fault-reaction budget (≤ 70 ms from the declaring fault). `a_emg` and the steering-relaxation rate are open decision 15</mark> |
+| <mark>**Observable output**</mark> | <mark>`MrmState` = `MRM_OPERATING`, behaviour = `EMERGENCY_STOP` — the one MRM behaviour the existing `MrmState` message can already name without extension (contrast open decision 10). [`N3`](#61-supervision-state-and-fallback) mode = `EMERGENCY_STOP`; `/si/out/state` carries the blackout fault code and which sources were lost</mark> |
+| <mark>**Success criterion**</mark> | <mark>Standstill, secured, hazard lamps on. **Nothing is claimed about *where*.** [B4](#b4--emergency-stop-when-the-island-is-blind) stops the vehicle in the running lane, and that is the honest statement of what a blind island can promise</mark> |
+| <mark>**Failure**</mark> | <mark>[`N9`](#61-supervision-state-and-fallback) reports the actuators still not tracking → the gate's built-in stop (§5.3 step 3c) and the FSI hardware fault line (§8.5), both of which sit outside the ROS-node path by construction</mark> |
+| <mark>**Exit**</mark> | <mark>**`SAFE_STOP`, and nothing else.** [B4](#b4--emergency-stop-when-the-island-is-blind) has exactly one successor — the secured standstill — and no edge back up the ladder. It stays terminal for the drive cycle even if sensing returns mid-stop: a source that has just been declared invalid has not earned authority back inside a stop that is already under way</mark> |
+| <mark>**Optional enrichment** ([§3.5](#35-optional-enrichment-the-hpc-object-list))</mark> | <mark>The last HPC object digest, to shape the ramp only. It may not delay entry, offer an exit, or count as a valid source — [`N20`](#62-island-safety-sensing) never contributes to the blackout determination</mark> |
+| <mark>**Minimum sensor rung** (§9.4)</mark> | <mark>**0 — none.** [B4](#b4--emergency-stop-when-the-island-is-blind) is the behaviour that must survive the loss of the entire sensor set. It is what makes rung A a *design* choice rather than a *safety* floor</mark> |
 
-==**Why stopping in the lane is accepted.** Stopping in a running lane is dangerous, and no design
+<mark>**Why stopping in the lane is accepted.** Stopping in a running lane is dangerous, and no design
 should reach for it casually. The argument for [B4](#b4--emergency-stop-when-the-island-is-blind) is comparative rather than absolute: the only
 other things a blind island can do are continue on stale evidence, or attempt a lateral manoeuvre it
 cannot verify. Both are worse, and both fail *unboundedly* — the error grows with every metre
 travelled. A stop is bounded: the vehicle's own kinetic energy is the whole of it, and the manoeuvre
 is legible to everything around the vehicle through brake lights and hazard lamps. The residual risk
-is real, and it belongs in the Part-4 HARA as a **named accepted risk**, not as a gap.==
+is real, and it belongs in the Part-4 HARA as a **named accepted risk**, not as a gap.</mark>
 
-==**[B4](#b4--emergency-stop-when-the-island-is-blind) is not "AEB fired".** [`I19`](#41-migration-list) autonomous emergency braking is a *reflex* against a specific
+<mark>**[B4](#b4--emergency-stop-when-the-island-is-blind) is not "AEB fired".** [`I19`](#41-migration-list) autonomous emergency braking is a *reflex* against a specific
 detected obstacle, and it presupposes a working forward sensor. [B4](#b4--emergency-stop-when-the-island-is-blind) is a *state*: the island no
 longer knows what is ahead of it at all. The two share the actuator path ([`I6`](#41-migration-list)) and nothing else.
 An AEB event escalates *into* [B4](#b4--emergency-stop-when-the-island-is-blind) — the §6.3 ladder already says so — but the reverse is
-impossible, because a blind island cannot detect the obstacle that would trigger AEB.==
+impossible, because a blind island cannot detect the obstacle that would trigger AEB.</mark>
 
-==**[B4](#b4--emergency-stop-when-the-island-is-blind) is not the in-lane stop either.** The in-lane stop that [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) degrade to is
+<mark>**[B4](#b4--emergency-stop-when-the-island-is-blind) is not the in-lane stop either.** The in-lane stop that [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) and [B3](#b3--pull-over-if-the-odd-continues-to-fail) degrade to is
 *obstacle-aware*: it decelerates along a perceived corridor or a heading tube, shortening the ramp
 against [`N16`](#62-island-safety-sensing)'s free-space distance. It is a reduced behaviour, not a blind one. [B4](#b4--emergency-stop-when-the-island-is-blind) is what
 remains when even the heading tube has nothing to check against, and [`N8`](#61-supervision-state-and-fallback) distinguishes the two by
-fault code so the event recorder and the HARA can tell them apart.==
+fault code so the event recorder and the HARA can tell them apart.</mark>
 
 ### 3.2 Precedence: four episodes, one reversible edge
 
@@ -303,30 +303,30 @@ The four are episodes on a ladder, and what distinguishes them is **who holds au
   steers. [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) is admissible only while the lane remains observable.
 - **[B3](#b3--pull-over-if-the-odd-continues-to-fail) is the terminal response to a worsening *situation***, taken when the envelope cannot be
   restored: either [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held) exhausted its deadlines with the HPC alive but non-compliant, or [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)'s hold
-  window expired with the HPC still gone. ==It brings the vehicle to a standstill and does not give
-  it back.==
+  window expired with the HPC still gone. <mark>It brings the vehicle to a standstill and does not give
+  it back.</mark>
 - **[B4](#b4--emergency-stop-when-the-island-is-blind) is the floor**, taken when the island can no longer *see*. [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) needs a lane and [B3](#b3--pull-over-if-the-odd-continues-to-fail)
   needs a verifiable refuge; both are served by the same sensing chain, so both are lost together when
-  it fails. [B4](#b4--emergency-stop-when-the-island-is-blind) is what is left, ==and it too brings the vehicle to a standstill and does not give it
-  back==; it claims nothing about where the vehicle comes to rest.
+  it fails. [B4](#b4--emergency-stop-when-the-island-is-blind) is what is left, <mark>and it too brings the vehicle to a standstill and does not give it
+  back</mark>; it claims nothing about where the vehicle comes to rest.
 
-==**Two behaviours end the drive, not one.**== ==[B3](#b3--pull-over-if-the-odd-continues-to-fail) and [B4](#b4--emergency-stop-when-the-island-is-blind) are *both* terminal. Neither has an edge
+<mark>**Two behaviours end the drive, not one.**</mark> <mark>[B3](#b3--pull-over-if-the-odd-continues-to-fail) and [B4](#b4--emergency-stop-when-the-island-is-blind) are *both* terminal. Neither has an edge
 back up, and in the state diagram below each has exactly one successor, `SAFE_STOP`. What separates
 them is not *whether* the vehicle stops but **where it stops, and on what evidence it chose the
-place**:==
+place**:</mark>
 
-- ==[B3](#b3--pull-over-if-the-odd-continues-to-fail) is a **placed** stop. The island can still see, so it nominates a refuge, verifies it free
+- <mark>[B3](#b3--pull-over-if-the-odd-continues-to-fail) is a **placed** stop. The island can still see, so it nominates a refuge, verifies it free
   against [`N16`](#62-island-safety-sensing)'s live free space, leaves the running lane, and stops there. `MRM_SUCCEEDED` under [B3](#b3--pull-over-if-the-odd-continues-to-fail)
-  therefore asserts a *location*, and the claim is defensible because a sensor confirmed it.==
-- ==[B4](#b4--emergency-stop-when-the-island-is-blind) is an **unplaced** stop. The island cannot see, so the only thing it is entitled to promise is
+  therefore asserts a *location*, and the claim is defensible because a sensor confirmed it.</mark>
+- <mark>[B4](#b4--emergency-stop-when-the-island-is-blind) is an **unplaced** stop. The island cannot see, so the only thing it is entitled to promise is
   a standstill — in whichever lane the vehicle already occupies. §3.1's success criterion says exactly
-  that, and says nothing more.==
+  that, and says nothing more.</mark>
 
-==Reading [B3](#b3--pull-over-if-the-odd-continues-to-fail) as "the" terminal behaviour, and [B4](#b4--emergency-stop-when-the-island-is-blind) as an abort path that merely fell out of it, is the
+<mark>Reading [B3](#b3--pull-over-if-the-odd-continues-to-fail) as "the" terminal behaviour, and [B4](#b4--emergency-stop-when-the-island-is-blind) as an abort path that merely fell out of it, is the
 misreading this subsection exists to prevent. The island has **two** ways to end a drive, and they
 differ in precondition (a verified refuge against none), in minimum sensor rung (§9.4: **B** against
 **0**), and in residual risk — a stop in a refuge and a stop in a running lane are not the same event,
-and the Part-4 HARA must carry them as two.==
+and the Part-4 HARA must carry them as two.</mark>
 
 **The ladder is one-way, with a single exception.** [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held) → [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) → [B3](#b3--pull-over-if-the-odd-continues-to-fail) are entered on worsening evidence and
 are not undone by wishful thinking. The one reversible edge is **[B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) → [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held)**: if the HPC comes back and
@@ -334,14 +334,14 @@ proves itself over a confirmation window, the island hands authority back and re
 rather than driving. Nothing else climbs back up — in particular, [B3](#b3--pull-over-if-the-odd-continues-to-fail) never returns to [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) or [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held), because
 a pull-over commits the vehicle to leaving the running lane.
 
-==**[B4](#b4--emergency-stop-when-the-island-is-blind) is not a fourth rung of that ladder; it is underneath all of them.** [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held)–[B3](#b3--pull-over-if-the-odd-continues-to-fail) escalate on a
+<mark>**[B4](#b4--emergency-stop-when-the-island-is-blind) is not a fourth rung of that ladder; it is underneath all of them.** [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held)–[B3](#b3--pull-over-if-the-odd-continues-to-fail) escalate on a
 worsening *situation* — the envelope is not held, the HPC is gone, the deadline has run out. [B4](#b4--emergency-stop-when-the-island-is-blind) is
 entered on a loss of *capability*, and capability can be lost at any rung. The two axes are
 independent, and the design is easier to argue once they are drawn that way: every state in the
 island has an edge into [B4](#b4--emergency-stop-when-the-island-is-blind), including the in-lane stop, and [B4](#b4--emergency-stop-when-the-island-is-blind)'s **only** edge out is to
 `SAFE_STOP` — the secured standstill, which is a terminal *state*, not another behaviour. Nothing
 climbs back up out of it. That is why it carries no precondition. A floor with an entry condition is
-a trapdoor.==
+a trapdoor.</mark>
 
 ```mermaid
 stateDiagram-v2
@@ -400,7 +400,7 @@ belong on the island.
 | **B1** | [`N19`](#64-odd-degradation-on-weather-and-visibility) ODD monitor · [`N17`](#62-island-safety-sensing) sensor health · [`N6`](#61-supervision-state-and-fallback)/[`N13`](#62-island-safety-sensing)/[`N14`](#62-island-safety-sensing) ingest · [`N16`](#62-island-safety-sensing) world model | [`N10`](#61-supervision-state-and-fallback) envelope · [`N3`](#61-supervision-state-and-fallback) state machine · [`N8`](#61-supervision-state-and-fallback) fault manager | [`N1`](#61-supervision-state-and-fallback)/[`H1`](#7-new-nodes-to-add-on-the-hpc) constraint egress → HPC re-plans | Compliance supervision in [`N2`](#61-supervision-state-and-fallback); [`N11`](#61-supervision-state-and-fallback) records the SOTIF event |
 | **B2** | [`N2`](#61-supervision-state-and-fallback) HPC supervisor (entry and recovery) · [`N13`](#62-island-safety-sensing) scan · [`N14`](#62-island-safety-sensing) vision · [`N16`](#62-island-safety-sensing) world model · [`H3`](#7-new-nodes-to-add-on-the-hpc) corridor | [`N3`](#61-supervision-state-and-fallback) state machine (hold budget, hand-back) · [`N5`](#61-supervision-state-and-fallback) corridor monitor · [`I8`](#41-migration-list) validator · [`N10`](#61-supervision-state-and-fallback) envelope | [`I13`](#41-migration-list) pure_pursuit + [`N7`](#61-supervision-state-and-fallback) planner → [`I1`](#41-migration-list) gate → [`I16`](#41-migration-list); [`I3`](#41-migration-list) switcher for hand-back | [`N9`](#61-supervision-state-and-fallback) actuator supervisor; [`I19`](#41-migration-list)/[`I20`](#41-migration-list) as independent last line |
 | **B3** | [`N16`](#62-island-safety-sensing) free space · [`N6`](#61-supervision-state-and-fallback) rear-corner radar · [`H8`](#7-new-nodes-to-add-on-the-hpc) refuge | [`N18`](#63-pull-over-mrm-after-hpc-loss) pull-over manager · [`I7`](#41-migration-list) mrm_handler · [`N3`](#61-supervision-state-and-fallback) | [`N7`](#61-supervision-state-and-fallback) trajectory → [`I13`](#41-migration-list) → [`I1`](#41-migration-list) → [`I16`](#41-migration-list); [`I5`](#41-migration-list) secures at standstill | [`N9`](#61-supervision-state-and-fallback); abort ladder to [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) then [`I6`](#41-migration-list) |
-| ==**B4**== | ==[`N17`](#62-island-safety-sensing) blackout declaration · [`N16`](#62-island-safety-sensing) all source-validity flags false · [`N9`](#61-supervision-state-and-fallback) actuator supervisor · [`I19`](#41-migration-list) AEB== | ==[`N3`](#61-supervision-state-and-fallback) state machine (`EMERGENCY_STOP`, no exit) · [`N8`](#61-supervision-state-and-fallback) fault manager · [`I7`](#41-migration-list) mrm_handler== | ==[`I6`](#41-migration-list) emergency stop → [`I1`](#41-migration-list) gate → [`I16`](#41-migration-list); [`I5`](#41-migration-list) secures== | ==[`N4`](#61-supervision-state-and-fallback) proprioceptive ego state — the only assurance left; below the node path, the gate's built-in stop and the §8.5 FSI fault line== |
+| <mark>**B4**</mark> | <mark>[`N17`](#62-island-safety-sensing) blackout declaration · [`N16`](#62-island-safety-sensing) all source-validity flags false · [`N9`](#61-supervision-state-and-fallback) actuator supervisor · [`I19`](#41-migration-list) AEB</mark> | <mark>[`N3`](#61-supervision-state-and-fallback) state machine (`EMERGENCY_STOP`, no exit) · [`N8`](#61-supervision-state-and-fallback) fault manager · [`I7`](#41-migration-list) mrm_handler</mark> | <mark>[`I6`](#41-migration-list) emergency stop → [`I1`](#41-migration-list) gate → [`I16`](#41-migration-list); [`I5`](#41-migration-list) secures</mark> | <mark>[`N4`](#61-supervision-state-and-fallback) proprioceptive ego state — the only assurance left; below the node path, the gate's built-in stop and the §8.5 FSI fault line</mark> |
 
 Every **Detect** cell above may additionally carry the optional [§3.5](#35-optional-enrichment-the-hpc-object-list) object digest from [`N20`](#62-island-safety-sensing).
 It is left out of the table deliberately: a table that traces behaviours to the nodes they *require*
@@ -1309,7 +1309,7 @@ in `SaftyIsland_ReferenceDesign.md`:
 | 3a₀. Take authority — **lane-keep hold** ([B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)) | Island: fallback tier + `I13 pure_pursuit` on the corridor, held at `v_hold` for at most `T_hold` while awaiting HPC recovery | No |
 | 3a. Take authority — **obstacle-aware** in-lane stop | Island: fallback tier + `si_mrm_profile`, decelerating along the perceived corridor to a free-space target | No |
 | 3b′. Emergency braking on imminent collision | Island: `autoware_autonomous_emergency_braking` ([I19](#41-migration-list)) on island sensors | No |
-| ==3b. Take authority — **emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind))== | ==Island: `autoware_mrm_emergency_stop_operator` ([I6](#41-migration-list)), steering surrendered, no world model required== | ==No== |
+| <mark>3b. Take authority — **emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind))</mark> | <mark>Island: `autoware_mrm_emergency_stop_operator` ([I6](#41-migration-list)), steering surrendered, no world model required</mark> | <mark>No</mark> |
 | 3c. Last resort | Island: gate built-in stop (`autoware_control_command_gate`) | No |
 | 4. Audit | Island `si_event_recorder` + HPC log store | No |
 
@@ -1318,11 +1318,11 @@ on step 2 succeeding before it can reach step 3.** Step 3a₀ is the only rung t
 if the HPC recovers and is confirmed healthy during the hold, authority returns to it and the ladder
 resets to step 1. Every rung below 3a₀ is terminal for the drive cycle.
 
-==**Step 3b is [B4](#b4--emergency-stop-when-the-island-is-blind), and it is not only reached by falling through 3a.** Every rung from 1 to 3a has a
+<mark>**Step 3b is [B4](#b4--emergency-stop-when-the-island-is-blind), and it is not only reached by falling through 3a.** Every rung from 1 to 3a has a
 direct edge into it, because the condition that declares it — the island can no longer see — is
 independent of which rung the vehicle happens to be on (§3.2). Reading the table as a strict descent
 is the one misreading that matters: it would let an implementation guard 3b behind 3a, and a guarded
-floor is not a floor.==
+floor is not a floor.</mark>
 
 That ladder is for *HPC failure*. §6.4 defines a second, slower ladder for *ODD exit*, where the HPC is
 healthy and the correct first move is to constrain it rather than replace it.
@@ -1340,13 +1340,13 @@ island.
 | :-- | :-- | :-- | :-- | :-- |
 | **N1** | `si_safety_gateway` | In-house E2E ingress/egress (§8.4). Verifies Data ID, sequence counter, CRC, length and age on every message from the HPC before it reaches any island node; publishes island state outward. Rejects become **safety events**, not transport errors. | [T0](#22-criticality-tiers-on-the-island) | per-message |
 | **N2** | `si_hpc_supervisor` | HPC liveness and deadline supervision: heartbeat timeout, per-topic minimum rate, end-to-end latency against the declared budget. **Produces the island-local `OperationModeAvailability` that feeds [I7](#41-migration-list)** — this is what makes `mrm_handler` work when the HPC is silent. Also owns the **recovery verdict**: during a [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) hold it re-qualifies a returning HPC over the declared confirmation window — heartbeat restored *and* trajectories valid, fresh and in-envelope — and only then permits hand-back. | [T0](#22-criticality-tiers-on-the-island) | 100 Hz |
-| **N3** | `si_state_machine` | The island safety state machine: `BOOT → SELF_TEST → STANDBY → ADS_ACTIVE → {DEGRADED, LANE_KEEP_HOLD, MRM_PREPARE, MRM_EXECUTE, MRM_COMPLETE, EMERGENCY_STOP} → SAFE_STOP`. Single owner of island mode. `LANE_KEEP_HOLD` is [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) (§3.1): N3 owns its hold budget `T_hold`, is the only node that may authorise the hand-back edge `LANE_KEEP_HOLD → ADS_ACTIVE` on [N2](#61-supervision-state-and-fallback)'s recovery verdict, and escalates to `MRM_PREPARE` when the budget expires. ==`EMERGENCY_STOP` is [B4](#b4--emergency-stop-when-the-island-is-blind): it is entered from **every** other state including `LANE_KEEP_HOLD` and `MRM_EXECUTE`, it is the one transition with no guard and no precondition, and its only successor is `SAFE_STOP`.== Every other transition remains one-way. | [T0](#22-criticality-tiers-on-the-island) | 100 Hz |
+| **N3** | `si_state_machine` | The island safety state machine: `BOOT → SELF_TEST → STANDBY → ADS_ACTIVE → {DEGRADED, LANE_KEEP_HOLD, MRM_PREPARE, MRM_EXECUTE, MRM_COMPLETE, EMERGENCY_STOP} → SAFE_STOP`. Single owner of island mode. `LANE_KEEP_HOLD` is [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) (§3.1): N3 owns its hold budget `T_hold`, is the only node that may authorise the hand-back edge `LANE_KEEP_HOLD → ADS_ACTIVE` on [N2](#61-supervision-state-and-fallback)'s recovery verdict, and escalates to `MRM_PREPARE` when the budget expires. <mark>`EMERGENCY_STOP` is [B4](#b4--emergency-stop-when-the-island-is-blind): it is entered from **every** other state including `LANE_KEEP_HOLD` and `MRM_EXECUTE`, it is the one transition with no guard and no precondition, and its only successor is `SAFE_STOP`.</mark> Every other transition remains one-way. | [T0](#22-criticality-tiers-on-the-island) | 100 Hz |
 | **N4** | `si_vehicle_state_estimator` | **Island-local odometry.** Dead-reckons pose, twist and acceleration from wheel speed, steering angle and an island-attached IMU. Publishes island-domain `Odometry` and `AccelWithCovarianceStamped`. Resolves the [R2](#21-partitioning-rules) orphan-input problem for [I9](#41-migration-list)–[I13](#41-migration-list). | [T0](#22-criticality-tiers-on-the-island) | 100 Hz |
 | **N5** | `si_corridor_monitor` | Lateral containment. **Dual-sourced:** prefers the compact map-derived corridor from [H3](#7-new-nodes-to-add-on-the-hpc) while it is fresh, degrades to the island's own perceived lane boundaries from [N14](#62-island-safety-sensing) when it is not, and falls back to a heading/yaw-rate tube when neither is valid. Island-side equivalent of `lane_departure_checker`. | [T1](#22-criticality-tiers-on-the-island) | 50 Hz |
 | **N6** | `si_radar_guard` | Radar track ingest: range, range-rate, closing speed, conservative stopping-distance check. Weather-robust longitudinal channel; see §6.2. | [T1s](#22-criticality-tiers-on-the-island) | 20–50 Hz |
-| **N7** | `si_mrm_profile` | Generates the MRM motion profile when planning is unavailable: deceleration to the [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) hold speed `v_hold` or to standstill, target standstill point, hazard-lamp and gear sequencing — ==the lamps are raised when the manoeuvre is commanded, not when it completes (§3.1)==. **Obstacle-aware** — shortens the ramp against [N16](#62-island-safety-sensing)'s free-space distance and nearest-obstacle range, and reverts to a fixed conservative ramp when [N16](#62-island-safety-sensing) is stale (§2.2 staleness rule). Feeds the fallback tier. | [T1](#22-criticality-tiers-on-the-island) | 50 Hz |
-| **N8** | `si_fault_manager` | Static fault tree + DTC store + fault reaction table. Aggregates [N2](#61-supervision-state-and-fallback), [N5](#61-supervision-state-and-fallback), [N17](#62-island-safety-sensing), [I8](#41-migration-list), the [I19](#41-migration-list)/[I20](#41-migration-list) `/diagnostics` ERRORs, actuator faults, and the FSI hardware fault line into a single fault verdict for [N3](#61-supervision-state-and-fallback). ==Holds the distinct fault codes for **sensing blackout** ([B4](#b4--emergency-stop-when-the-island-is-blind)) and for a merely reduced corridor (in-lane stop under [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)), so the two are separable in the DTC store and in the HARA.== | [T0](#22-criticality-tiers-on-the-island) | 100 Hz |
-| **N9** | `si_actuator_supervisor` | Actuator-feedback plausibility: commanded vs. achieved steering/brake/torque, response-time check, brake-pressure and EPS availability. Confirms MRM is actually being executed; ==non-response is a direct [B4](#b4--emergency-stop-when-the-island-is-blind) trigger, and non-response *during* [B4](#b4--emergency-stop-when-the-island-is-blind) escalates below the node path to the gate's built-in stop and the §8.5 fault line.== | [T1](#22-criticality-tiers-on-the-island) | 100 Hz |
+| **N7** | `si_mrm_profile` | Generates the MRM motion profile when planning is unavailable: deceleration to the [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) hold speed `v_hold` or to standstill, target standstill point, hazard-lamp and gear sequencing — <mark>the lamps are raised when the manoeuvre is commanded, not when it completes (§3.1)</mark>. **Obstacle-aware** — shortens the ramp against [N16](#62-island-safety-sensing)'s free-space distance and nearest-obstacle range, and reverts to a fixed conservative ramp when [N16](#62-island-safety-sensing) is stale (§2.2 staleness rule). Feeds the fallback tier. | [T1](#22-criticality-tiers-on-the-island) | 50 Hz |
+| **N8** | `si_fault_manager` | Static fault tree + DTC store + fault reaction table. Aggregates [N2](#61-supervision-state-and-fallback), [N5](#61-supervision-state-and-fallback), [N17](#62-island-safety-sensing), [I8](#41-migration-list), the [I19](#41-migration-list)/[I20](#41-migration-list) `/diagnostics` ERRORs, actuator faults, and the FSI hardware fault line into a single fault verdict for [N3](#61-supervision-state-and-fallback). <mark>Holds the distinct fault codes for **sensing blackout** ([B4](#b4--emergency-stop-when-the-island-is-blind)) and for a merely reduced corridor (in-lane stop under [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)), so the two are separable in the DTC store and in the HARA.</mark> | [T0](#22-criticality-tiers-on-the-island) | 100 Hz |
+| **N9** | `si_actuator_supervisor` | Actuator-feedback plausibility: commanded vs. achieved steering/brake/torque, response-time check, brake-pressure and EPS availability. Confirms MRM is actually being executed; <mark>non-response is a direct [B4](#b4--emergency-stop-when-the-island-is-blind) trigger, and non-response *during* [B4](#b4--emergency-stop-when-the-island-is-blind) escalates below the node path to the gate's built-in stop and the §8.5 fault line.</mark> | [T1](#22-criticality-tiers-on-the-island) | 100 Hz |
 | **N10** | `si_envelope_monitor` | Kinematic/RSS safety envelope: bounds on acceleration, jerk, curvature, curvature rate, yaw rate, and **speed against [N16](#62-island-safety-sensing)'s stopping-distance result** — the island can now enforce a true RSS longitudinal envelope rather than a kinematic-only one. Emits the constraint/veto vector. | [T1](#22-criticality-tiers-on-the-island) | 50 Hz |
 | **N11** | `si_event_recorder` | Protected ring buffer of the pre/post-event window; UDS/DTC export (ISO 14229). Non-real-time, physically separated from the control path. | [T3](#22-criticality-tiers-on-the-island) | 1–10 Hz |
 | **N12** | `si_time_quality_monitor` | gPTP sync state and offset; declares message-freshness checking valid or invalid. A lost time base invalidates every age check in [N1](#61-supervision-state-and-fallback). | [T1](#22-criticality-tiers-on-the-island) | 1 Hz |
@@ -1388,8 +1388,8 @@ The processing chain adds five nodes, and one optional sixth:
 | **N13** | `si_scan_guard` | 2D lidar ingest. Fixed-size planar occupancy over the ego corridor; extracts free-space distance ahead and nearest in-path return. Publishes a bounded `PointCloud2` for [I19](#41-migration-list)/[I20](#41-migration-list). Classical, no learning, static memory. | [T1s](#22-criticality-tiers-on-the-island) | 10–40 Hz |
 | **N14** | `si_vision_guard` | Forward-camera ingest. Extracts left/right lane boundary polylines and a free-space edge. Feeds [N5](#61-supervision-state-and-fallback) as the fallback corridor source. Either classical IPM + line fitting, or pass-through of a certified smart camera's lane/object output. | [T1s](#22-criticality-tiers-on-the-island) | 10–20 Hz |
 | **N15** | `si_proximity_guard` | Ultrasonic ingest. Near-field clearance per sector; gates creep, standstill release and the final metres of a pull-over. Feeds [I20](#41-migration-list). | [T1s](#22-criticality-tiers-on-the-island) | 10–20 Hz |
-| **N16** | `si_safety_world_model` | **The fusion point.** Combines [N6](#61-supervision-state-and-fallback), [N13](#62-island-safety-sensing), [N14](#62-island-safety-sensing), [N15](#62-island-safety-sensing) into the single bounded safety world state defined in §2.2 — nearest in-path obstacle, range, range-rate, TTC, free-space distance, perceived corridor, validity per source. Conservative fusion: a hazard reported by *any* source is taken as present; a corridor is trusted only when sources agree. May additionally take [`N20`](#62-island-safety-sensing)'s optional digest as a **conservative-only** term — it can add a hazard or shorten a distance, never remove one and never make a corridor valid. ==Publishes the **no-valid-source** condition explicitly rather than an empty world state, so that a blackout is distinguishable from an empty road — the distinction [B4](#b4--emergency-stop-when-the-island-is-blind) turns on.== | [T1s](#22-criticality-tiers-on-the-island) | 20–50 Hz |
-| **N17** | `si_sensor_health` | Per-sensor availability, frame-rate, blockage and degradation detection — dirt, spray, fog, low sun, radar interference. Sets each source's validity flag for [N16](#62-island-safety-sensing) and drives the island's own ODD verdict. This is deck p.19's "monitoring sensor status, frame rates, weather conditions", now for island-attached sensors. ==**Declares sensing blackout** — every exteroceptive source invalid at once — which is the trigger for [B4](#b4--emergency-stop-when-the-island-is-blind); the declaration is debounced, and the debounce is open decision 15.== **[§3.5](#35-optional-enrichment-the-hpc-object-list)'s object digest is deliberately not an input to this determination:** an island that cannot see is blind whether or not the HPC is still publishing objects, and letting a live HPC mask a blackout would put a guard under [B4](#b4--emergency-stop-when-the-island-is-blind). | [T1s](#22-criticality-tiers-on-the-island) | 5–10 Hz |
+| **N16** | `si_safety_world_model` | **The fusion point.** Combines [N6](#61-supervision-state-and-fallback), [N13](#62-island-safety-sensing), [N14](#62-island-safety-sensing), [N15](#62-island-safety-sensing) into the single bounded safety world state defined in §2.2 — nearest in-path obstacle, range, range-rate, TTC, free-space distance, perceived corridor, validity per source. Conservative fusion: a hazard reported by *any* source is taken as present; a corridor is trusted only when sources agree. May additionally take [`N20`](#62-island-safety-sensing)'s optional digest as a **conservative-only** term — it can add a hazard or shorten a distance, never remove one and never make a corridor valid. <mark>Publishes the **no-valid-source** condition explicitly rather than an empty world state, so that a blackout is distinguishable from an empty road — the distinction [B4](#b4--emergency-stop-when-the-island-is-blind) turns on.</mark> | [T1s](#22-criticality-tiers-on-the-island) | 20–50 Hz |
+| **N17** | `si_sensor_health` | Per-sensor availability, frame-rate, blockage and degradation detection — dirt, spray, fog, low sun, radar interference. Sets each source's validity flag for [N16](#62-island-safety-sensing) and drives the island's own ODD verdict. This is deck p.19's "monitoring sensor status, frame rates, weather conditions", now for island-attached sensors. <mark>**Declares sensing blackout** — every exteroceptive source invalid at once — which is the trigger for [B4](#b4--emergency-stop-when-the-island-is-blind); the declaration is debounced, and the debounce is open decision 15.</mark> **[§3.5](#35-optional-enrichment-the-hpc-object-list)'s object digest is deliberately not an input to this determination:** an island that cannot see is blind whether or not the HPC is still publishing objects, and letting a live HPC mask a blackout would put a guard under [B4](#b4--emergency-stop-when-the-island-is-blind). | [T1s](#22-criticality-tiers-on-the-island) | 5–10 Hz |
 | **N20** | `si_object_digest` *(optional — [§3.5](#35-optional-enrichment-the-hpc-object-list))* | Bounded ingest of the HPC's `/perception/object_recognition/objects`, admitted through [`N1`](#61-supervision-state-and-fallback) like every other cross-domain message. Truncates to a fixed maximum object count ordered by threat, a fixed prediction horizon and a fixed field set; stamps age and distance travelled since receipt using [`N4`](#61-supervision-state-and-fallback); plausibility-checks against [`N16`](#62-island-safety-sensing) where the fields of view overlap; marks the digest invalid once either carry-over bound is exceeded. Publishes `SafetyObjectDigest` on `/si/obj/digest`. **Contributes a conservative term only, and never a validity flag.** Bounds and budgets are open decision 16. | [T1s](#22-criticality-tiers-on-the-island) | 10 Hz |
 
 **What this buys, stated precisely.** Without [D7](#1-inputs-already-fixed-by-the-wg) the island could execute a *blind* MRM: decelerate on
@@ -1472,10 +1472,10 @@ that makes it safe to attempt at all.
 | No usable window remains | Abandon pull-over → **in-lane stop** |
 | Rear-corner radar detects a closing vehicle on the pull-over side | Hold lateral position, continue decelerating → **in-lane stop** |
 | Lateral path bounds violated, or steering not tracking | Freeze lateral command → **in-lane stop** |
-| [`I19`](#41-migration-list) AEB fires | ==**Emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind)), abandon the manoeuvre== |
-| Actuator not responding ([`N9`](#61-supervision-state-and-fallback)) | ==**Emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind))== |
-| ==Sensing blackout ([`N17`](#62-island-safety-sensing)) — refuge can no longer be verified free== | ==**Emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind)); the in-lane stop is *not* available either, because it too needs a corridor== |
-| Standstill reached, near field not clear | Hold, do not release; ==hazard lamps stay on — they were raised at entry== |
+| [`I19`](#41-migration-list) AEB fires | <mark>**Emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind)), abandon the manoeuvre</mark> |
+| Actuator not responding ([`N9`](#61-supervision-state-and-fallback)) | <mark>**Emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind))</mark> |
+| <mark>Sensing blackout ([`N17`](#62-island-safety-sensing)) — refuge can no longer be verified free</mark> | <mark>**Emergency stop** ([B4](#b4--emergency-stop-when-the-island-is-blind)); the in-lane stop is *not* available either, because it too needs a corridor</mark> |
+| Standstill reached, near field not clear | Hold, do not release; <mark>hazard lamps stay on — they were raised at entry</mark> |
 
 Every rung degrades toward something the island can definitely do. The manoeuvre never escalates in
 complexity under fault.
@@ -1711,7 +1711,7 @@ is a hard dependency of the safety core** — and the last row is not a dependen
 
 | Signal | Topic | Type | Rate |
 | :-- | :-- | :-- | :-- |
-| Island safety state | `/si/out/state` | *new* `IslandState` (mode — including `LANE_KEEP_HOLD` for [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) ==and `EMERGENCY_STOP` for [B4](#b4--emergency-stop-when-the-island-is-blind)== — fault code, authority holder, corridor source in use ==*or the blackout flag when there is none*==, lateral deviation, remaining hold budget `T_hold`) | 50 Hz |
+| Island safety state | `/si/out/state` | *new* `IslandState` (mode — including `LANE_KEEP_HOLD` for [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc) <mark>and `EMERGENCY_STOP` for [B4](#b4--emergency-stop-when-the-island-is-blind)</mark> — fault code, authority holder, corridor source in use <mark>*or the blackout flag when there is none*</mark>, lateral deviation, remaining hold budget `T_hold`) | 50 Hz |
 | Safety world state | `/si/out/safety_world` | *new* `SafetyWorldState` (nearest in-path obstacle range and range-rate, TTC, free-space distance, perceived corridor, per-sensor validity) | 20 Hz |
 | Island sensor health | `/si/out/sensor_health` | *new* `IslandSensorHealth` (per-sensor availability, blockage, degradation cause) | 5 Hz |
 | **Island ODD verdict** | `/si/out/odd_verdict` | *new* `OddVerdict` (visibility range, precipitation class, friction estimate, ambient light, derived `v_max`, ODD margin) | 2–5 Hz |
@@ -1898,12 +1898,12 @@ HPC dies?**
 
 The set is a ladder, not a single answer, because it depends on the declared ODD. It has a floor —
 rung 0 — which is not a deployable configuration but the state the island degrades *into* when its
-==sensors are lost. Listing it makes the point that [B4](#b4--emergency-stop-when-the-island-is-blind) exists precisely so that the ladder cannot
-run out from under the design.==
+<mark>sensors are lost. Listing it makes the point that [B4](#b4--emergency-stop-when-the-island-is-blind) exists precisely so that the ladder cannot
+run out from under the design.</mark>
 
 | Rung | Sensors | Sufficient for |
 | :-- | :-- | :-- |
-| ==**0 — the floor**== | ==island IMU + wheel speed + steering report only; **no exteroceptive sensor**== | ==[B4](#b4--emergency-stop-when-the-island-is-blind) and nothing else: a blind emergency stop in the running lane. Not a configuration anyone deploys — it is what rungs A–C degrade to, and the reason [B4](#b4--emergency-stop-when-the-island-is-blind) carries no precondition== |
+| <mark>**0 — the floor**</mark> | <mark>island IMU + wheel speed + steering report only; **no exteroceptive sensor**</mark> | <mark>[B4](#b4--emergency-stop-when-the-island-is-blind) and nothing else: a blind emergency stop in the running lane. Not a configuration anyone deploys — it is what rungs A–C degrade to, and the reason [B4](#b4--emergency-stop-when-the-island-is-blind) carries no precondition</mark> |
 | **A — irreducible** | 2D lidar (forward, ≥180°) · island IMU + wheel speed | Fair-weather, low-speed pull-over on a road with a continuous physical edge. **This is what the NTU golf-cart prototype can start with.** |
 | **B — design point** | + forward radar · rear-corner radar on the pull-over side | A credible L4 ODD: weather robustness, closing-speed on traffic ahead, and awareness of the lateral space the manoeuvre crosses |
 | **C — full** | + forward camera · ultrasonic array | Roads without a continuous physical edge; tight-to-kerb termination; and §6.4 |
@@ -1935,14 +1935,14 @@ Reasoning behind each:
 | **Sensing** | [`N13`](#62-island-safety-sensing) scan_guard · [`N6`](#61-supervision-state-and-fallback) radar_guard · [`N16`](#62-island-safety-sensing) safety_world_model · [`N17`](#62-island-safety-sensing) sensor_health · [`I19`](#41-migration-list) autonomous_emergency_braking | 5 |
 | **Execution assurance** | [`N9`](#61-supervision-state-and-fallback) actuator_supervisor | 1 |
 
-==Of those 21, the subset that [B4](#b4--emergency-stop-when-the-island-is-blind) alone requires is small and worth naming, because it is the part
+<mark>Of those 21, the subset that [B4](#b4--emergency-stop-when-the-island-is-blind) alone requires is small and worth naming, because it is the part
 of the island that must keep working when everything else has stopped being trustworthy:
 [`N4`](#61-supervision-state-and-fallback) ego state · [`N3`](#61-supervision-state-and-fallback) state machine ·
 [`N8`](#61-supervision-state-and-fallback) fault manager · [`N17`](#62-island-safety-sensing) sensor health (to *declare* the blackout) ·
 [`I7`](#41-migration-list) mrm_handler · [`I6`](#41-migration-list) emergency-stop operator ·
 [`I1`](#41-migration-list) gate · [`I16`](#41-migration-list) vehicle interface · [`I5`](#41-migration-list) to secure at standstill —
 **nine nodes, none of which consume an exteroceptive topic.** That is the property to hold on to: the
-[B4](#b4--emergency-stop-when-the-island-is-blind) path shares no input with the sensing chain whose failure triggers it.==
+[B4](#b4--emergency-stop-when-the-island-is-blind) path shares no input with the sensing chain whose failure triggers it.</mark>
 
 **Recommended additions (+3): [`I9`](#41-migration-list) + [`I12`](#41-migration-list) + [`I11`](#41-migration-list).** The MRM needs a longitudinal law. Reusing
 Autoware's PID longitudinal controller — which means keeping the follower node and its plugin base —
@@ -1971,7 +1971,7 @@ A minimal set is only useful if the omissions are argued rather than overlooked.
 | [`I15`](#41-migration-list) raw_vehicle_cmd_converter | Only needed for vehicles with pedal/torque interfaces. **Not needed on the NTU golf cart**, whose interface is steering angle + velocity. | Vehicle-specific; re-add per platform. |
 | [`I20`](#41-migration-list) collision_detector, [`N15`](#62-island-safety-sensing) proximity_guard | Rung A and B have no ultrasonic. | No near-field guard for the final metres and standstill release. Pair with the "stop within the shoulder" terminal condition. |
 | [`N14`](#62-island-safety-sensing) vision_guard | Rung A and B have no camera. | **Only valid where a continuous physical edge exists** — and invalid the moment §6.4 is in scope. |
-| ==— *(no exclusion)*== | ==[B4](#b4--emergency-stop-when-the-island-is-blind) is unaffected by every row above: it consumes no exteroceptive topic.== | ==none — which is the point of declaring it. Each omission narrows what the island can *do*, never what it can *stop doing*.== |
+| <mark>— *(no exclusion)*</mark> | <mark>[B4](#b4--emergency-stop-when-the-island-is-blind) is unaffected by every row above: it consumes no exteroceptive topic.</mark> | <mark>none — which is the point of declaring it. Each omission narrows what the island can *do*, never what it can *stop doing*.</mark> |
 | [`N20`](#62-island-safety-sensing) object_digest | Optional by construction ([§3.5](#35-optional-enrichment-the-hpc-object-list)). It enriches [B1](#b1--degrade-the-ads-when-the-odd-cannot-be-held)–[B4](#b4--emergency-stop-when-the-island-is-blind) and gates none of them. | The island loses the HPC self-consistency veto and the conservative object term. **No capability is lost** — which is the test the option was designed to pass. |
 | [`N19`](#64-odd-degradation-on-weather-and-visibility) odd_monitor | Not required to execute an MRM. | The §6.4 feature is simply absent. |
 
@@ -2284,8 +2284,11 @@ sequenceDiagram
     end
 ```
 
-==Exit C is drawn last but is not last in precedence: it can preempt Exits A and B at any moment,
-including mid-hand-back. Note what is *absent* from it — no [`N16`](#62-island-safety-sensing) query, no corridor lookup, no [`N18`](#63-pull-over-mrm-after-hpc-loss) refuge check. [B4](#b4--emergency-stop-when-the-island-is-blind) is the only path in this diagram that completes without consulting a sensing node, which is what allows it to run when the sensing nodes are the thing that failed.==
+<mark>Exit C is drawn last but is not last in precedence: it can preempt Exits A and B at any moment,
+including mid-hand-back. Note what is *absent* from it — no [`N16`](#62-island-safety-sensing) query, no corridor
+lookup, no [`N18`](#63-pull-over-mrm-after-hpc-loss) refuge check. [B4](#b4--emergency-stop-when-the-island-is-blind) is the only path in this diagram that
+completes without consulting a sensing node, which is what allows it to run when the sensing nodes
+are the thing that failed.</mark>
 
 The critical span is detection to authority transfer: three missed heartbeats at 100 Hz, then two
 decision cycles. **Nothing in the shaded transfer band reads a topic the HPC produces** — and the
@@ -2297,7 +2300,7 @@ manoeuvre: it commits it to [**B2**](#b2--keep-the-vehicle-in-its-lane-after-los
 a re-qualified HPC and Exit B escalates to [B3](#b3--pull-over-if-the-odd-continues-to-fail). Note what Exit A does *not* do — it does not accept the
 first heartbeat that reappears, and it does not return to `ALLOW`. Note also that the corridor check
 sits at [B2](#b2--keep-the-vehicle-in-its-lane-after-loss-of-the-hpc)'s entry, not inside it: an island that cannot see the lane never enters the hold at all —
-==it goes to Exit C, which is [B4](#b4--emergency-stop-when-the-island-is-blind), directly.==
+<mark>it goes to Exit C, which is [B4](#b4--emergency-stop-when-the-island-is-blind), directly.</mark>
 
 ### 10.4 Command-source arbitration inside the island
 
@@ -2381,11 +2384,11 @@ flowchart TB
 ```
 
 Every branch out of the happy path lands on a *simpler* manoeuvre. Pull-over degrades to in-lane stop,
-==in-lane stop degrades to [B4](#b4--emergency-stop-when-the-island-is-blind) emergency stop==, emergency stop degrades to the gate's built-in stop.
+<mark>in-lane stop degrades to [B4](#b4--emergency-stop-when-the-island-is-blind) emergency stop</mark>, emergency stop degrades to the gate's built-in stop.
 The manoeuvre never escalates in complexity under fault — which is what makes attempting the harder
-==one acceptable. Note the two edges into [B4](#b4--emergency-stop-when-the-island-is-blind) that do not pass through the pull-over logic at all: a
+<mark>one acceptable. Note the two edges into [B4](#b4--emergency-stop-when-the-island-is-blind) that do not pass through the pull-over logic at all: a
 sensing blackout removes the *precondition* of every box above it at once, so it short-circuits the
-ladder rather than descending it.==
+ladder rather than descending it.</mark>
 
 ### 10.6 ODD degradation ladder
 
@@ -2512,7 +2515,7 @@ These change the allocation and should be settled before Part 2.
    treating every transient loss as terminal — makes the vehicle brittle in exactly the scenarios the
    island exists to survive. The conservative alternative (hold, then always pull over) is defensible
    and cheaper to argue for in the safety case. This is a WG decision, not a design one.
-15. ==**[B4](#b4--emergency-stop-when-the-island-is-blind)'s blackout declaration and stop rate (§3.1, §6.2).** [B4](#b4--emergency-stop-when-the-island-is-blind) is new in version
+15. <mark>**[B4](#b4--emergency-stop-when-the-island-is-blind)'s blackout declaration and stop rate (§3.1, §6.2).** [B4](#b4--emergency-stop-when-the-island-is-blind) is new in version
    20260903 and its parameters are unset. Three numbers and one policy question.
    *(a)* The **blackout debounce** — how long every exteroceptive source must be simultaneously
    invalid before [`N17`](#62-island-safety-sensing) declares it. Too short and a tunnel mouth, a spray burst
@@ -2529,7 +2532,7 @@ These change the allocation and should be settled before Part 2.
    *(d)* The policy question: **must [B4](#b4--emergency-stop-when-the-island-is-blind) also alert?** Hazard lamps are in the design already.
    Whether a blind stop additionally raises a remote-assistance request, a V2X hazard message, or the
    horn is an operational-concept decision the WG owns, and it interacts with whether the deployment
-   assumes a remote operator at all.==
+   assumes a remote operator at all.</mark>
 16. **The optional HPC object list ([§3.5](#35-optional-enrichment-the-hpc-object-list), §6.2, §8.1).** New in version 20260903, and the first
    question is whether to take it at all.
    *(a)* **Adopt, or not.** For: the self-consistency veto is the cheapest guardian function in the
@@ -2559,7 +2562,7 @@ These change the allocation and should be settled before Part 2.
 | :-- | :-- |
 | **2** | Timing and FTTI: worst-case chain latency per interface, fault-reaction budget derivation, RT contract files (`*.contract.yaml` + platform files) for both domains, checked against the nano-ros scheduling wiring matrix for the chosen target. |
 | **3** | Interaction specification: full message definitions for `autoware_safety_island_msgs`, per-signal E2E configuration, QoS table, and the complete island state machine with transition guards. |
-| **4** | Safety case skeleton: HARA extract, safety goals, ASIL allocation and decomposition argument, independence analysis, and the fault-injection test matrix (HPC hang, link flood, stale trajectory, E2E corruption, actuator non-response, power loss, ==**simultaneous blindness of every island sensor — the [B4](#b4--emergency-stop-when-the-island-is-blind) case**== — and, if [§3.5](#35-optional-enrichment-the-hpc-object-list) is adopted, a corrupted or phantom-object digest and a digest that goes silent mid-manoeuvre). |
+| **4** | Safety case skeleton: HARA extract, safety goals, ASIL allocation and decomposition argument, independence analysis, and the fault-injection test matrix (HPC hang, link flood, stale trajectory, E2E corruption, actuator non-response, power loss, <mark>**simultaneous blindness of every island sensor — the [B4](#b4--emergency-stop-when-the-island-is-blind) case**</mark> — and, if [§3.5](#35-optional-enrichment-the-hpc-object-list) is adopted, a corrupted or phantom-object digest and a digest that goes silent mid-manoeuvre). |
 
 Implementation sequencing follows the existing port. The current `autoware-safety-island` on nano-ros
 already covers [I9](#41-migration-list)–[I12](#41-migration-list).
