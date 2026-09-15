@@ -53,7 +53,7 @@ These are taken as given from `SafetyIsland_RefDesignWG.pdf` (p.18–20) and
 | D6 | Every safety-relevant payload carries **end-to-end protection** — CRC, sequence counter, data ID, age; gPTP provides the time base. **AUTOSAR is out of scope: this is an Autoware in-house design** | RFC §"Communication protocol stack"; WG, 2026-08-27 |
 | **D7** | **Low-resolution, high-robustness sensors are connected directly to the island** — 2D lidar, forward camera, ultrasonic, radar — so that the MRM nodes execute without the HPC | WG, 2026-08-27 |
 
-Two further facts come from work already completed at NEWSLab and are treated as the engineering
+Two further facts come from work already completed at NEWSLab at National Taiwan University and are treated as the engineering
 baseline rather than as assumptions:
 
 - **The Autoware trajectory follower already runs on an island.** `autoware-safety-island` (branch
