@@ -2285,10 +2285,7 @@ sequenceDiagram
 ```
 
 ==Exit C is drawn last but is not last in precedence: it can preempt Exits A and B at any moment,
-including mid-hand-back. Note what is *absent* from it — no [`N16`](#62-island-safety-sensing) query, no corridor
-lookup, no [`N18`](#63-pull-over-mrm-after-hpc-loss) refuge check. [B4](#b4--emergency-stop-when-the-island-is-blind) is the only path in this diagram that
-completes without consulting a sensing node, which is what allows it to run when the sensing nodes
-are the thing that failed.==
+including mid-hand-back. Note what is *absent* from it — no [`N16`](#62-island-safety-sensing) query, no corridor lookup, no [`N18`](#63-pull-over-mrm-after-hpc-loss) refuge check. [B4](#b4--emergency-stop-when-the-island-is-blind) is the only path in this diagram that completes without consulting a sensing node, which is what allows it to run when the sensing nodes are the thing that failed.==
 
 The critical span is detection to authority transfer: three missed heartbeats at 100 Hz, then two
 decision cycles. **Nothing in the shaded transfer band reads a topic the HPC produces** — and the
