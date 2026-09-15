@@ -5,6 +5,7 @@
 Reference Design WG · draft for WG review · **Version 20260912**
 
 > **Document version.** The version is a date-code, `YYYYMMDD`. 
+> The changes made in the latest version are highlighted for reading.
 
 **Revision history — major revisions only.**
 
