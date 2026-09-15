@@ -4,10 +4,7 @@
 
 Reference Design WG · draft for WG review · **Version 20260912**
 
-> **Document version.** The version is a date-code, `YYYYMMDD`. The four artefacts of this
-> deliverable — this Markdown source, the slide deck, the review edition and the discussion
-> document — carry the *same* code on their title page. A set that does not share one code is not
-> a coherent revision and should not be reviewed as one.
+> **Document version.** The version is a date-code, `YYYYMMDD`. 
 
 **Revision history — major revisions only.**
 
