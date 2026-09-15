@@ -520,7 +520,7 @@ decided; phase 4 is where it is justified node by node; phase 5 is what the isla
 
 Each phase is reproduced **whole, sideways, on its own page**, so that nothing is cropped and each
 step of the argument is a single picture rather than a pair to be assembled by eye. Every phase is
-also available at full size in `layers/L4SafetyIsland-Layers.pdf`.
+also available at full size in `layers/L4SafetyIsland-Layers.pdf`[link](https://drive.google.com/file/d/1MyjUyfB0pH8h42pxAc9fnWyqfs5F0Si2/view?usp=drive_link).
 
 Colour is the **Autoware stack** a node belongs to, taken from the legend of `ArchitectureMain.pdf`,
 and it means the same thing on all five. What changes between phases is only how far the picture is
@@ -1164,9 +1164,8 @@ flowchart LR
     class HPCOFF,FSI2,ISEN3,ACT3 vehc;
 ```
 
-All five are built from `layers/` (`make` there, or `latexmk -pdf` per file); `layers/L4SafetyIsland-Layers.pdf`
-collects them onto uniform landscape pages for presentation, and `layers/L4SafetyIsland-Layers.md`
-records the drawing conventions.
+All five are built from `layers/` (`make` there, or `latexmk -pdf` per file); `layers/L4SafetyIsland-Layers.pdf`[link](https://drive.google.com/file/d/1MyjUyfB0pH8h42pxAc9fnWyqfs5F0Si2/view?usp=drive_link)
+collects them onto uniform landscape pages for presentation.
 
 ### 4.1 Migration list
 
